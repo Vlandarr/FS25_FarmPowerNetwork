@@ -1,0 +1,172 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<modDesc descVersion="114">
+    <author>Vlandarr</author>
+    <version>0.1.0.41</version>
+    <title>
+        <en>Farm Power Network (ADS)</en>
+        <de>Farm Power Network (ADS)</de>
+        <fr>Farm Power Network (ADS)</fr>
+    </title>
+    <description>
+        <en><![CDATA[Put the electricity your farm generates during the day to work after sunset. Charge an electric vehicle, run your ADS workshop equipment or pump water for your greenhouses. You can even turn the used oil from your last service into electricity.
+
+Start with a 90 kWh battery cabinet and a 12 kW hybrid inverter. For a larger yard, choose a 400 kWh cabinet or a 2 MWh battery skid. Charge your batteries from wind and solar, run the Heizo-ePower on wood chips or straw, or buy electricity at the lower overnight rate. A 350 kW inverter lets you sell surplus power you generate.
+
+Open Farm Power Network in the shop to see where your electricity comes from and which machines and buildings use it. The inverter map shows how your yards are connected. Linked inverters share stored power without loss. When you draw from a separate network on your farm, 20% of the transferred electricity is lost in transmission.
+
+Turn on Enhanced power usage to cover up to 90% of a production facility’s running costs with stored electricity. Boost runs eligible recipes 20% faster for twice the hourly electricity use. Boost pauses when batteries run low and resumes automatically once enough charge is available. Electricity producers cannot use Boost.
+
+Find the equipment under Power in the shop and construction menu.
+Requires Advanced Damage System (FS25_AdvancedDamageSystem).]]></en>
+        <de><![CDATA[Nutze den Solarstrom vom Mittag, um abends dein Elektrofahrzeug zu laden. Mit dem Strom vom eigenen Hof kannst du auch deine ADS-Werkstattgeräte betreiben oder Wasser für deine Gewächshäuser pumpen. Selbst das Altöl vom letzten Ölwechsel lässt sich noch verstromen.
+
+Für den Einstieg reichen ein Batterieschrank mit 90 kWh und ein Hybrid-Wechselrichter mit 12 kW. Für größere Höfe gibt es einen Batterieschrank mit 400 kWh und einen Batteriecontainer mit 2 MWh. Lade die Batterien mit Wind- und Solarstrom oder nutze den Heizo-ePower, der Hackschnitzel und Stroh verstromt. Nachts kannst du günstig Strom zukaufen. Mit einem 350-kW-Wechselrichter kannst du überschüssigen Strom aus eigener Erzeugung verkaufen.
+
+Öffne Farm Power Network im Shop, um zu sehen, woher dein Strom kommt und welche Geräte und Gebäude ihn verbrauchen. Die Karte zeigt dir, welche Wechselrichter miteinander verbunden sind. Innerhalb eines Netzes wird der Strom verlustfrei übertragen. Beziehst du gespeicherten Strom aus einem anderen Netz deines Hofs, gehen bei der Übertragung 20 % verloren.
+
+Mit der Option „Erweiterte Stromnutzung“ kannst du bis zu 90 % der Betriebskosten deiner Produktionsstätten mit gespeichertem Strom decken. Mit Boost produzieren geeignete Betriebe 20 % schneller und verbrauchen dabei pro Stunde doppelt so viel Strom. Bei zu geringer Ladung pausiert der Boost. Sobald wieder genug Strom verfügbar ist, setzt er automatisch ein. Stromerzeuger sind vom Boost ausgeschlossen.
+
+Die Geräte findest du im Shop und im Baumenü unter „Strom“.
+Benötigt Advanced Damage System (FS25_AdvancedDamageSystem).]]></de>
+        <fr><![CDATA[Utilisez le courant produit par vos panneaux solaires à midi pour recharger votre véhicule électrique le soir. Vous pouvez aussi alimenter les équipements ADS de votre atelier ou pomper de l’eau pour vos serres. Même l’huile usagée de votre dernière vidange peut servir à produire de l’électricité.
+
+Pour commencer, il suffit d’une armoire à batteries de 90 kWh et d’un onduleur hybride de 12 kW. Pour une exploitation plus importante, optez pour une armoire de 400 kWh ou un conteneur à batteries de 2 MWh. Rechargez vos batteries grâce au vent et au soleil, alimentez le Heizo-ePower en copeaux de bois ou en paille, ou profitez du tarif de nuit. Un onduleur de 350 kW permet de vendre le surplus de votre production.
+
+Ouvrez Farm Power Network dans le magasin pour voir d’où vient votre électricité et quels équipements et bâtiments la consomment. La carte indique les liaisons entre les onduleurs. Le courant circule sans perte entre les onduleurs reliés. Si vous puisez dans les batteries d’un réseau distinct de votre ferme, les pertes en ligne s’élèvent à 20 %.
+
+Activez « Utilisation étendue de l'électricité » pour couvrir jusqu’à 90 % des frais de fonctionnement de vos sites de production avec l’électricité stockée. Le mode Boost accélère les productions compatibles de 20 % et double leur consommation horaire. Il se met en pause quand la charge est trop faible et reprend automatiquement dès qu’elle est suffisante. Les sites qui produisent de l’électricité ne peuvent pas utiliser le Boost.
+
+Retrouvez les équipements dans la catégorie « Électricité » du magasin et du menu de construction.
+Nécessite Advanced Damage System (FS25_AdvancedDamageSystem).]]></fr>
+    </description>
+    <iconFilename>icon_powerStorage.dds</iconFilename>
+    <multiplayer supported="true"/>
+
+    <!-- Loads after ADS: mods load by name, and the name starts with P -->
+    <dependencies>
+        <dependency>FS25_AdvancedDamageSystem</dependency>
+    </dependencies>
+
+    <extraSourceFiles>
+        <sourceFile filename="scripts/main.lua"/>
+    </extraSourceFiles>
+
+    <specializations>
+        <specialization name="batteryPackHolder" className="BatteryPackHolder" filename="scripts/BatteryPackHolder.lua"/>
+<!-- VARIO V2 off
+        <specialization name="mobileStorage" className="MobileBatteryStorage" filename="scripts/MobileBatteryStorage.lua"/>
+VARIO V2 end -->
+        <specialization name="storageDelivery" className="StorageDelivery" filename="scripts/StorageDelivery.lua"/>
+        <specialization name="plantTransport" className="PlantTransport" filename="scripts/PlantTransport.lua"/>
+    </specializations>
+
+    <!-- "portable" in the name keeps ADS from treating these as machines with wear and service -->
+    <vehicleTypes>
+        <type name="portableBatteryPack" filename="$dataS/scripts/vehicles/Vehicle.lua" parent="base">
+            <specialization name="batteryPackHolder"/>
+        </type>
+        <type name="portableBatteryPackPallet" filename="$dataS/scripts/vehicles/Vehicle.lua" parent="base">
+            <specialization name="batteryPackHolder"/>
+        </type>
+        <type name="portableBatteryTransport" filename="$dataS/scripts/vehicles/Vehicle.lua" parent="base">
+            <specialization name="batteryPackHolder"/>
+<!-- VARIO V2 off
+            <specialization name="mobileStorage"/>
+VARIO V2 end -->
+            <specialization name="storageDelivery"/>
+        </type>
+        <type name="portableInverterTransport" filename="$dataS/scripts/vehicles/Vehicle.lua" parent="base">
+            <specialization name="storageDelivery"/>
+        </type>
+        <type name="portablePlantTransport" filename="$dataS/scripts/vehicles/Vehicle.lua" parent="base">
+            <specialization name="plantTransport"/>
+            <specialization name="storageDelivery"/>
+        </type>
+    </vehicleTypes>
+
+    <placeableSpecializations>
+        <specialization name="batteryStorage" className="PlaceableBatteryStorage" filename="scripts/PlaceableBatteryStorage.lua"/>
+        <specialization name="storageChargingStation" className="StorageChargingStation" filename="scripts/StorageChargingStation.lua"/>
+        <specialization name="waterPump" className="WaterPump" filename="scripts/WaterPump.lua"/>
+        <specialization name="powerInverter" className="PowerInverter" filename="scripts/PowerInverter.lua"/>
+        <specialization name="storagePowerPlant" className="StoragePowerPlant" filename="scripts/StoragePowerPlant.lua"/>
+        <specialization name="powerMonitor" className="PowerMonitor" filename="scripts/PowerMonitor.lua"/>
+    </placeableSpecializations>
+
+    <placeableTypes>
+        <type name="batteryStorage" parent="simplePlaceable" filename="$dataS/scripts/placeables/Placeable.lua">
+            <specialization name="infoTrigger"/>
+            <specialization name="batteryStorage"/>
+        </type>
+        <type name="storageChargingStation" parent="chargingStation" filename="$dataS/scripts/placeables/Placeable.lua">
+            <specialization name="storageChargingStation"/>
+        </type>
+        <type name="waterPump" parent="buyingStation" filename="$dataS/scripts/placeables/Placeable.lua">
+            <specialization name="storageChargingStation"/>
+            <specialization name="waterPump"/>
+        </type>
+        <type name="powerInverter" parent="placeable" filename="$dataS/scripts/placeables/Placeable.lua">
+            <specialization name="placement"/>
+            <specialization name="infoTrigger"/>
+            <specialization name="powerInverter"/>
+        </type>
+        <type name="powerInverterGround" parent="simplePlaceable" filename="$dataS/scripts/placeables/Placeable.lua">
+            <specialization name="infoTrigger"/>
+            <specialization name="powerInverter"/>
+        </type>
+        <type name="powerMonitor" parent="placeable" filename="$dataS/scripts/placeables/Placeable.lua">
+            <specialization name="placement"/>
+            <specialization name="powerMonitor"/>
+        </type>
+        <type name="storagePowerPlant" parent="productionPoint" filename="$dataS/scripts/placeables/Placeable.lua">
+            <specialization name="storagePowerPlant"/>
+        </type>
+    </placeableTypes>
+
+    <actions>
+        <action name="PSA_ROTATE" category="ONFOOT" axisType="FULL" displayCategory="PLAYER_INTERACTIVE"/>
+        <action name="PSA_SNAP" category="ONFOOT" axisType="HALF" displayCategory="PLAYER_INTERACTIVE"/>
+    </actions>
+    <inputBinding>
+        <actionBinding action="PSA_ROTATE">
+            <binding device="KB_MOUSE_DEFAULT" input="KEY_comma" axisComponent="+"/>
+            <binding device="KB_MOUSE_DEFAULT" input="KEY_semicolon" axisComponent="-"/>
+        </actionBinding>
+        <actionBinding action="PSA_SNAP">
+            <binding device="KB_MOUSE_DEFAULT" input="KEY_quote"/>
+        </actionBinding>
+    </inputBinding>
+
+    <l10n filenamePrefix="translations/l10n"/>
+
+    <storeItems>
+        <storeItem xmlFilename="packs/batteryPackPallet.xml"/>
+        <storeItem xmlFilename="packs/batteryPackSmallPallet.xml"/>
+        <storeItem xmlFilename="storage/batteryCabinetSmallTransport.xml"/>
+        <storeItem xmlFilename="storage/batteryCabinetTransport.xml"/>
+        <storeItem xmlFilename="storage/batterySkidTransport.xml"/>
+        <storeItem xmlFilename="storage/hybridInverterTransport.xml"/>
+        <storeItem xmlFilename="storage/inverterTransport.xml"/>
+        <storeItem xmlFilename="storage/inverterLargeTransport.xml"/>
+        <storeItem xmlFilename="storage/em150Transport.xml"/>
+        <storeItem xmlFilename="productions/heizoEPower.xml"/>
+        <storeItem xmlFilename="productions/usedOilGenerator.xml"/>
+        <storeItem xmlFilename="productions/usedOilGeneratorTransport.xml"/>
+        <storeItem xmlFilename="storage/chargingStation.xml"/>
+        <storeItem xmlFilename="storage/chargerFast.xml"/>
+        <storeItem xmlFilename="storage/chargerUltra.xml"/>
+        <storeItem xmlFilename="storage/waterPump.xml"/>
+        <!-- not in the shop: they come out of those above -->
+        <storeItem xmlFilename="packs/batteryPack.xml"/>
+        <storeItem xmlFilename="packs/batteryPackSmall.xml"/>
+        <storeItem xmlFilename="storage/batteryCabinet.xml"/>
+        <storeItem xmlFilename="storage/batteryCabinetSmall.xml"/>
+        <storeItem xmlFilename="storage/batterySkid.xml"/>
+        <storeItem xmlFilename="storage/hybridInverter.xml"/>
+        <storeItem xmlFilename="storage/hybridInverterGround.xml"/>
+        <storeItem xmlFilename="storage/inverter.xml"/>
+        <storeItem xmlFilename="storage/inverterLarge.xml"/>
+        <storeItem xmlFilename="storage/inverterLargeGround.xml"/>
+        <storeItem xmlFilename="storage/em150.xml"/>
+    </storeItems>
+</modDesc>
