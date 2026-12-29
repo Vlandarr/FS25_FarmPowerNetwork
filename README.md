@@ -131,3 +131,9 @@ Check the air filter, coolant and battery balance at least once a year. Clean th
 Packs lose capacity with age and use. The weakest pack behind a door limits the others in that group, so replacing one worn pack can restore capacity. Replacement packs come on pallets of one to three. A 15 kWh pack costs $500 and fits the small cabinet. A 50 kWh pack costs $1,500 and fits the larger cabinet or skid.
 
 Packs keep their charge and wear when moved. You can dismantle and relocate a cabinet or skid with its packs installed. **Use up the oil and distribute or sell the electricity before packing up the Used Oil Generator.** Any oil and electricity left inside will be lost.
+
+## License and credits
+
+Farm Power Network is released under the [GNU General Public License v3.0](LICENSE).
+
+The EM-150 Power Monitor is a modified version of the EM-100 from [Advanced Damage System](https://github.com/id577/FS25_AdvancedDamageSystem) by id577 and contributors, also under GPL-3.0. Its model, textures and display were enlarged and changed in December 2026. The files `adsPaintMaskShader.xml` and `em100LcdShader.xml` come from the same project.

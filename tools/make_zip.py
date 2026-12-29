@@ -2,7 +2,7 @@
 The name of the zip is the name of the mod. FS25_FarmPowerNetwork.zip since 0.1.0.31, FS25_PowerStorageADS.zip before."""
 import os, sys, zipfile
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-PARTS = ("gui", "icons", "materials", "models", "packs", "productions", "scripts", "storage", "store", "textures", "translations", "modDesc.xml", "icon_powerStorage.dds")
+PARTS = ("gui", "icons", "materials", "models", "packs", "productions", "scripts", "storage", "store", "textures", "translations", "modDesc.xml", "icon_powerStorage.dds", "LICENSE", "README.md")
 with zipfile.ZipFile(sys.argv[1], "w", zipfile.ZIP_DEFLATED) as target:
     for part in PARTS:
         path = os.path.join(ROOT, part)
