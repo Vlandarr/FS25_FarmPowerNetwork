@@ -2,6 +2,8 @@
 
 **Farming Simulator 25 · Version 0.1.0.41 · Requires Advanced Damage System**
 
+*Multiplayer is enabled but not tested in-game yet*
+
 Store the electricity your solar panels produce during the day, then use it to charge a vehicle when it returns to the yard at night. You can also run workshop equipment, water greenhouses, offset production costs or sell surplus power.
 
 A small battery cabinet and a hybrid inverter are enough to get started. As your farm grows, you can link inverters to extend coverage or draw on batteries at another yard.
