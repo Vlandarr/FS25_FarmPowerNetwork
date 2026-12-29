@@ -1,0 +1,141 @@
+<?xml version="1.0" encoding="utf-8" standalone="no" ?>
+<!-- Heizo-ePower 50/120: wood chips and straw to electric charge. Model by Vlandarr.
+     The litres of the inputs are worked out while loading, from the prices of the map: scripts/StoragePowerPlant.lua.
+     What is written here is the result for the base game's prices.
+     The price: 24 hours at full load a month pay it back in 36 months on Easy, against selling the fuel. -->
+<placeable type="storagePowerPlant">
+    <storeData>
+        <name>Heizo-ePower</name>
+        <functions>
+            <function>$l10n_psa_heizo_function</function>
+        </functions>
+        <image>store/heizoEPower.dds</image>
+        <price>14000</price>
+        <canBeSold>true</canBeSold>
+        <showInStore>true</showInStore>
+        <lifetime>1000</lifetime>
+        <!-- none, or the electricity would no longer be worth 10 % more than the input -->
+        <dailyUpkeep>0</dailyUpkeep>
+        <rotation>0</rotation>
+        <brand>NONE</brand>
+        <species>PLACEABLE</species>
+        <category>productionPoints</category>
+        <brush>
+            <type>placeable</type>
+            <category>psaPower</category>
+            <tab>psaPower</tab>
+        </brush>
+    </storeData>
+
+    <base>
+        <filename>models/heizoEPower.i3d</filename>
+        <canBeRenamed>true</canBeRenamed>
+        <boughtWithFarmland>false</boughtWithFarmland>
+    </base>
+
+    <placement useRandomYRotation="false" useManualYRotation="true">
+        <testAreas>
+            <testArea startNode="testArea" endNode="testAreaEnd"/>
+        </testAreas>
+        <sounds>
+            <place template="smallImp"/>
+        </sounds>
+    </placement>
+    <clearAreas>
+        <clearArea startNode="clearArea" widthNode="clearAreaWidth" heightNode="clearAreaHeight"/>
+    </clearAreas>
+    <leveling requireLeveling="true" maxSmoothDistance="10" maxSlope="75" maxEdgeAngle="30">
+        <levelAreas>
+            <levelArea startNode="levelArea" widthNode="levelAreaWidth" heightNode="levelAreaHeight" groundType="gravel"/>
+        </levelAreas>
+    </leveling>
+    <tipOcclusionUpdateAreas>
+        <tipOcclusionUpdateArea startNode="tipOcclusionArea" endNode="tipOcclusionAreaEnd"/>
+    </tipOcclusionUpdateAreas>
+    <indoorAreas/>
+
+    <ai>
+        <updateAreas>
+            <updateArea startNode="tipOcclusionArea" endNode="tipOcclusionAreaEnd"/>
+        </updateAreas>
+    </ai>
+    <infoTrigger triggerNode="infoTrigger"/>
+    <hotspots>
+        <hotspot type="UNLOADING" linkNode="unloadTriggerMarker" teleportNode="teleportNode"/>
+    </hotspots>
+    <triggerMarkers>
+        <triggerMarker node="unloadTriggerMarker" adjustToGround="true" filename="$data/shared/assets/marker/markerIconUnload.i3d"/>
+        <triggerMarker node="playerTriggerMarker" adjustToGround="true" filename="$data/shared/assets/marker/markerIconWrench.i3d"/>
+        <triggerMarker node="warningStripes"/>
+    </triggerMarkers>
+    <dynamicallyLoadedParts>
+        <dynamicallyLoadedPart filename="$data/effects/chimneySmoke/smokeTrailSubUV.i3d" node="0" linkNode="smoke" shaderParameterName="colorAlpha" shaderParameter="1 1 1 0.5"/>
+    </dynamicallyLoadedParts>
+
+    <storagePowerPlant smokeNode="smoke" matchPrices="true"/>
+
+    <productionPoint name="Heizo-ePower">
+        <!-- 168 kWh in a game hour, whichever of the two runs. Both together: half of each. -->
+        <productions sharedThroughputCapacity="true">
+            <production id="woodChips" name="$l10n_fillType_woodChips" cyclesPerHour="2" costsPerActiveHour="0">
+                <inputs>
+                    <input fillType="WOODCHIPS" amount="84"/>
+                </inputs>
+                <outputs>
+                    <output fillType="ELECTRICCHARGE" amount="84"/>
+                </outputs>
+            </production>
+            <production id="straw" name="$l10n_fillType_straw" cyclesPerHour="2" costsPerActiveHour="0">
+                <inputs>
+                    <input fillType="STRAW" amount="651"/>
+                </inputs>
+                <outputs>
+                    <output fillType="ELECTRICCHARGE" amount="84"/>
+                </outputs>
+            </production>
+        </productions>
+        <sellingStation node="sellingStation" appearsOnStats="true" supportsExtension="false" allowMissions="false">
+            <unloadTrigger exactFillRootNode="exactFillRootNode" fillTypes="WOODCHIPS STRAW" aiNode="unloadTriggerAINode"/>
+            <palletTrigger triggerNode="palletTrigger" fillTypes="WOODCHIPS"/>
+            <baleTrigger triggerNode="baleTrigger" deleteLitersPerSecond="10000" fillTypes="WOODCHIPS STRAW"/>
+        </sellingStation>
+        <loadingStation fillTypes="WOODCHIPS STRAW"/>
+        <storage isExtension="false" fillLevelSyncThreshold="10">
+            <capacity fillType="WOODCHIPS" capacity="25000"/>
+            <capacity fillType="STRAW" capacity="100000"/>
+            <!-- one hour of output, worked out by the script -->
+            <capacity fillType="ELECTRICCHARGE" capacity="168"/>
+        </storage>
+        <playerTrigger node="playerTrigger"/>
+        <sounds>
+            <idle template="sugarMillIdle" linkNode="soundNode" innerRadius="5" outerRadius="15" volumeScale="0.4" fadeOut="0.1" pitchScale="1.3"/>
+            <active template="biomassPlantActive" linkNode="soundNode" innerRadius="5" outerRadius="20" fadeOut="0.1"/>
+        </sounds>
+    </productionPoint>
+
+    <i3dMappings>
+        <i3dMapping id="testArea" node="0&gt;21"/>
+        <i3dMapping id="testAreaEnd" node="0&gt;21|0"/>
+        <i3dMapping id="clearArea" node="0&gt;6"/>
+        <i3dMapping id="clearAreaWidth" node="0&gt;6|1"/>
+        <i3dMapping id="clearAreaHeight" node="0&gt;6|0"/>
+        <i3dMapping id="levelArea" node="0&gt;11"/>
+        <i3dMapping id="levelAreaWidth" node="0&gt;11|1"/>
+        <i3dMapping id="levelAreaHeight" node="0&gt;11|0"/>
+        <i3dMapping id="tipOcclusionArea" node="0&gt;23"/>
+        <i3dMapping id="tipOcclusionAreaEnd" node="0&gt;23|0"/>
+        <i3dMapping id="infoTrigger" node="0&gt;9"/>
+        <i3dMapping id="unloadTriggerMarker" node="0&gt;17|4"/>
+        <i3dMapping id="teleportNode" node="0&gt;20"/>
+        <i3dMapping id="playerTriggerMarker" node="0&gt;15"/>
+        <i3dMapping id="warningStripes" node="0&gt;24"/>
+        <i3dMapping id="smoke" node="0&gt;18"/>
+        <i3dMapping id="sellingStation" node="0&gt;17"/>
+        <i3dMapping id="exactFillRootNode" node="0&gt;17|1"/>
+        <i3dMapping id="unloadTriggerAINode" node="0&gt;17|3"/>
+        <i3dMapping id="palletTrigger" node="0&gt;17|2"/>
+        <i3dMapping id="baleTrigger" node="0&gt;17|0"/>
+        <i3dMapping id="playerTrigger" node="0&gt;14"/>
+        <i3dMapping id="soundNode" node="0&gt;19"/>
+    </i3dMappings>
+</placeable>

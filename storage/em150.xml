@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!-- Power Monitor EM-150, its origin is the middle of its back on the wall. ADS's EM-100, 50 % wider and taller (tools/make_em150.py).
+     Hung up from storage/em150Transport.xml, not in the construction menu. -->
+<placeable type="powerMonitor">
+    <storeData>
+        <name>$l10n_psa_monitor_name</name>
+        <functions>
+            <function>$l10n_psa_monitor_function</function>
+        </functions>
+        <image>store/em150.dds</image>
+        <price>300</price>
+        <canBeSold>true</canBeSold>
+        <showInStore>false</showInStore>
+        <lifetime>1000</lifetime>
+        <dailyUpkeep>0</dailyUpkeep>
+        <rotation>0</rotation>
+        <brand>NONE</brand>
+        <species>PLACEABLE</species>
+        <category>placeableMisc</category>
+        <brush>
+            <type>placeable</type>
+            <category>psaPower</category>
+            <tab>psaPower</tab>
+        </brush>
+    </storeData>
+
+    <base>
+        <filename>models/em150.i3d</filename>
+        <canBeRenamed>true</canBeRenamed>
+    </base>
+
+    <!-- The paints of ADS's equipment, the graphite of the EM-100 first -->
+    <colorConfigurations title="$l10n_configuration_baseColor">
+        <colorConfiguration name="$l10n_psa_color_graphite" color="0.047 0.054 0.067" saveId="GRAPHITE" isDefault="true"/>
+        <colorConfiguration name="$l10n_psa_color_navy" color="0.017 0.043 0.119" saveId="NAVY"/>
+        <colorConfiguration name="$l10n_psa_color_olive" color="0.073 0.084 0.030" saveId="OLIVE"/>
+        <colorConfiguration name="$l10n_ui_colorBlueDark" color="0.070 0.135 0.200" saveId="SLATE_BLUE"/>
+        <colorConfiguration name="$l10n_ui_colorRedCrimson" color="0.178 0.059 0.061" saveId="OXBLOOD"/>
+        <colorConfiguration name="$l10n_ui_colorBeige" color="0.290 0.236 0.172" saveId="WARM_SAND"/>
+        <colorConfiguration name="$l10n_ui_colorBlack" color="0.024 0.027 0.032" saveId="BLACK"/>
+        <colorConfiguration name="$l10n_ui_colorSilver" color="0.360 0.390 0.420" saveId="SILVER"/>
+        <colorConfiguration name="$l10n_ui_colorTurquoise" color="0.026 0.165 0.157" saveId="PETROL"/>
+        <colorConfiguration name="$l10n_ui_colorNatureGreen" color="0.123 0.178 0.101" saveId="MOSS"/>
+        <colorConfiguration name="$l10n_ui_colorOrange" color="0.315 0.137 0.084" saveId="COPPER"/>
+        <colorConfiguration name="$l10n_ui_colorPurple" color="0.168 0.098 0.172" saveId="PLUM"/>
+        <colorConfiguration name="$l10n_ui_colorGold" color="0.360 0.237 0.066" saveId="OCHRE"/>
+        <colorConfiguration name="$l10n_ui_colorWhite" color="0.590 0.553 0.470" saveId="IVORY"/>
+    </colorConfigurations>
+
+    <placement useRandomYRotation="false" useManualYRotation="false" alignToWorldY="true"/>
+
+    <!-- first box: the cabinet, needs wall behind it. Second: the cable glands below it. Third: the lugs above it -->
+    <powerMonitor pallet="storage/em150Transport.xml" paintSlot="ads_em100"
+        doorPivot="doorPivot" latchPivot="latchPivot" menuButton="menuButton" resetButton="resetButton"
+        displayNow="displayNow" displayMore="displayMore" displayLevel="displayLevel" displaySums="displaySums">
+        <delivery>
+            <box min="-0.2325 -0.29625 0" max="0.2325 0.29625 0.156"/>
+            <box min="-0.12 -0.343 0.02" max="0.12 -0.29625 0.12"/>
+            <box min="-0.16 0.29625 0" max="0.16 0.325 0.03"/>
+        </delivery>
+    </powerMonitor>
+
+    <i3dMappings>
+        <i3dMapping id="doorPivot" node="0&gt;0|0|1"/>
+        <i3dMapping id="latchPivot" node="0&gt;0|0|1|0"/>
+        <i3dMapping id="menuButton" node="0&gt;0|0|2"/>
+        <i3dMapping id="resetButton" node="0&gt;0|0|3"/>
+        <i3dMapping id="displayNow" node="0&gt;0|0|4"/>
+        <i3dMapping id="displayMore" node="0&gt;0|0|5"/>
+        <i3dMapping id="displayLevel" node="0&gt;0|0|6"/>
+        <i3dMapping id="displaySums" node="0&gt;0|0|7"/>
+    </i3dMappings>
+</placeable>

@@ -1,0 +1,116 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!-- One, two or three 15 kWh packs on a pallet, chosen when buying. Packs are taken off one
+     by one with the ADS marker, as grease from its cartons. No discount for more packs.
+     A pack that has been taken off can only go into the 90 kWh cabinet, not back on the pallet. -->
+<vehicle type="portableBatteryPackPallet">
+    <storeData>
+        <name>$l10n_psa_packSmallPallet_name</name>
+        <functions>
+            <function>$l10n_psa_packSmallPallet_function</function>
+        </functions>
+        <image>store/batteryPackSmallPallet.dds</image>
+        <price>500</price>
+        <allowLeasing>false</allowLeasing>
+        <canBeSold>true</canBeSold>
+        <showInStore>true</showInStore>
+        <lifetime>240</lifetime>
+        <dailyUpkeep>0</dailyUpkeep>
+        <rotation>0</rotation>
+        <brand>NONE</brand>
+        <category>psaPower</category>
+        <financeCategory>OTHER</financeCategory>
+        <shopHeight>0.76</shopHeight>
+    </storeData>
+
+    <base>
+        <typeDesc>$l10n_psa_packSmallPallet_name</typeDesc>
+        <filename>models/packPalletSmall.i3d</filename>
+        <size width="0.82" length="1.2" height="0.36"/>
+        <input allowed="false"/>
+        <supportsPickUp>false</supportsPickUp>
+        <canBeReset>true</canBeReset>
+        <components>
+            <component centerOfMass="0 0.2 0" solverIterationCount="10" mass="25"/>
+        </components>
+    </base>
+
+    <!-- Number of packs. The same order as batteryPackHolder.amount. The weight comes from the packs. -->
+    <designConfigurations title="$l10n_psa_config_amount">
+        <designConfiguration name="$l10n_psa_amount_1" saveId="packs1" price="0" isDefault="true">
+            <size height="0.36"/>
+            <objectChange node="pack01" visibilityActive="true" visibilityInactive="false"/>
+            <objectChange node="pack02" visibilityActive="false" visibilityInactive="false"/>
+            <objectChange node="pack03" visibilityActive="false" visibilityInactive="false"/>
+            <objectChange node="wrap1" visibilityActive="true" visibilityInactive="false"/>
+            <objectChange node="wrap2" visibilityActive="false" visibilityInactive="false"/>
+            <objectChange node="wrap3" visibilityActive="false" visibilityInactive="false"/>
+            <objectChange node="spacers2" visibilityActive="false" visibilityInactive="false"/>
+            <objectChange node="spacers3" visibilityActive="false" visibilityInactive="false"/>
+            <objectChange node="col_pack2" compoundChildActive="false" compoundChildInactive="false"/>
+            <objectChange node="col_pack3" compoundChildActive="false" compoundChildInactive="false"/>
+        </designConfiguration>
+        <designConfiguration name="$l10n_psa_amount_2" saveId="packs2" price="500">
+            <size height="0.56"/>
+            <objectChange node="pack01" visibilityActive="true" visibilityInactive="false"/>
+            <objectChange node="pack02" visibilityActive="true" visibilityInactive="false"/>
+            <objectChange node="pack03" visibilityActive="false" visibilityInactive="false"/>
+            <objectChange node="wrap1" visibilityActive="false" visibilityInactive="false"/>
+            <objectChange node="wrap2" visibilityActive="true" visibilityInactive="false"/>
+            <objectChange node="wrap3" visibilityActive="false" visibilityInactive="false"/>
+            <objectChange node="spacers2" visibilityActive="true" visibilityInactive="false"/>
+            <objectChange node="spacers3" visibilityActive="false" visibilityInactive="false"/>
+            <objectChange node="col_pack2" compoundChildActive="true" compoundChildInactive="false"/>
+            <objectChange node="col_pack3" compoundChildActive="false" compoundChildInactive="false"/>
+        </designConfiguration>
+        <designConfiguration name="$l10n_psa_amount_3" saveId="packs3" price="1000">
+            <size height="0.76"/>
+            <objectChange node="pack01" visibilityActive="true" visibilityInactive="false"/>
+            <objectChange node="pack02" visibilityActive="true" visibilityInactive="false"/>
+            <objectChange node="pack03" visibilityActive="true" visibilityInactive="false"/>
+            <objectChange node="wrap1" visibilityActive="false" visibilityInactive="false"/>
+            <objectChange node="wrap2" visibilityActive="false" visibilityInactive="false"/>
+            <objectChange node="wrap3" visibilityActive="true" visibilityInactive="false"/>
+            <objectChange node="spacers2" visibilityActive="false" visibilityInactive="false"/>
+            <objectChange node="spacers3" visibilityActive="true" visibilityInactive="false"/>
+            <objectChange node="col_pack2" compoundChildActive="true" compoundChildInactive="false"/>
+            <objectChange node="col_pack3" compoundChildActive="true" compoundChildInactive="false"/>
+        </designConfiguration>
+    </designConfigurations>
+
+    <batteryPackHolder kind="pallet" packKind="BP15" numSlots="3" sharePackMass="true">
+        <slot node="pack01" collision="col_pack1"/>
+        <slot node="pack02" collision="col_pack2"/>
+        <slot node="pack03" collision="col_pack3"/>
+        <amount packs="1" wrap="wrap1" beltMesh="beltPackage1"/>
+        <amount packs="2" wrap="wrap2" spacers="spacers2" beltMesh="beltPackage2"/>
+        <amount packs="3" wrap="wrap3" spacers="spacers3" beltMesh="beltPackage3"/>
+    </batteryPackHolder>
+
+    <!-- jointTransY: top of the forks, just below the deck (0.101 m) -->
+    <dynamicMount triggerNode="dynamicMountTrigger" triggerForceAcceleration="4" additionalMountDistance="0.75" jointTransY="0.096" jointLimitToRotY="true"/>
+    <tensionBeltObject>
+        <meshNodes>
+            <meshNode node="beltPackage1"/>
+            <meshNode node="beltPackage2"/>
+            <meshNode node="beltPackage3"/>
+        </meshNodes>
+    </tensionBeltObject>
+
+    <i3dMappings>
+        <i3dMapping id="pack01" node="0&gt;9"/>
+        <i3dMapping id="pack02" node="0&gt;10"/>
+        <i3dMapping id="pack03" node="0&gt;11"/>
+        <i3dMapping id="wrap1" node="0&gt;15"/>
+        <i3dMapping id="wrap2" node="0&gt;16"/>
+        <i3dMapping id="wrap3" node="0&gt;17"/>
+        <i3dMapping id="spacers2" node="0&gt;13"/>
+        <i3dMapping id="spacers3" node="0&gt;14"/>
+        <i3dMapping id="col_pack2" node="0&gt;4"/>
+        <i3dMapping id="col_pack3" node="0&gt;5"/>
+        <i3dMapping id="col_pack1" node="0&gt;3"/>
+        <i3dMapping id="beltPackage1" node="0&gt;0"/>
+        <i3dMapping id="beltPackage2" node="0&gt;1"/>
+        <i3dMapping id="beltPackage3" node="0&gt;2"/>
+        <i3dMapping id="dynamicMountTrigger" node="0&gt;6"/>
+    </i3dMappings>
+</vehicle>

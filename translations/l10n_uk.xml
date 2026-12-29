@@ -1,0 +1,307 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<l10n>
+    <texts>
+        <text name="psa_pack_name" text="Акумуляторний модуль 50 kWh"/>
+        <text name="psa_pack_function" text="Модуль на 50 kWh для акумуляторної шафи або контейнера. Заряд і знос зберігаються за будь-якого переміщення."/>
+        <text name="psa_packPallet_name" text="Акумуляторні модулі 50 kWh (палета)"/>
+        <text name="psa_packPallet_function" text="Від одного до трьох модулів по 50 kWh, постачаються незарядженими. Знімайте їх із палети по одному та вставляйте у вільні комірки акумуляторної шафи або контейнера."/>
+        <text name="psa_packSmall_name" text="Акумуляторний модуль 15 kWh"/>
+        <text name="psa_packSmall_function" text="Модуль на 15 kWh для акумуляторної шафи на 90 kWh. Заряд і знос зберігаються за будь-якого переміщення."/>
+        <text name="psa_packSmallPallet_name" text="Акумуляторні модулі 15 kWh (палета)"/>
+        <text name="psa_packSmallPallet_function" text="Від одного до трьох модулів по 15 kWh, постачаються незарядженими. Знімайте їх із палети по одному та вставляйте у вільні комірки акумуляторної шафи на 90 kWh. До більших накопичувачів вони не підходять."/>
+        <text name="psa_cabinet_name" text="Акумуляторна шафа 400 kWh"/>
+        <text name="psa_cabinet_function" text="Накопичує електроенергію від вітру, сонця, Heizo-ePower та Used Oil Generator: 8 модулів по 50 kWh, постачаються незарядженими. Привезіть шафу на вилах у потрібне місце та встановіть її, вийшовши з техніки. З інвертором живить обладнання ADS та електрозарядні станції. Раз на рік потрібно очистити повітряний фільтр (розмір S), перевірити 30 л антифризу та виконати балансування акумуляторів."/>
+        <text name="psa_cabinetSmall_name" text="Акумуляторна шафа 90 kWh"/>
+        <text name="psa_cabinetSmall_function" text="Мала шафа для початку. Накопичує електроенергію від вітру, сонця, Heizo-ePower та Used Oil Generator: 6 модулів по 15 kWh, постачаються незарядженими. Привезіть шафу на вилах у потрібне місце та встановіть її, вийшовши з техніки. Їй достатньо гібридного інвертора на 12 kW. Раз на рік потрібно очистити повітряний фільтр (розмір S), перевірити 10 л антифризу та виконати балансування акумуляторів."/>
+        <text name="psa_skid_name" text="Акумуляторний контейнер 2 MWh"/>
+        <text name="psa_skid_function" text="Накопичує електроенергію від вітру, сонця, Heizo-ePower та Used Oil Generator: 40 модулів по 50 kWh, постачаються незарядженими. Привезіть контейнер на місце та встановіть його, вийшовши з техніки. З інвертором живить обладнання ADS та електрозарядні станції. Вітер і сонце заряджають його лише через інвертор на 350 kW. Раз на рік потрібно очистити повітряний фільтр (розмір M), перевірити 150 л антифризу та виконати балансування акумуляторів."/>
+        <text name="psa_config_amount" text="Кількість"/>
+        <text name="psa_amount_1" text="1 модуль"/>
+        <text name="psa_amount_2" text="2 модулі"/>
+        <text name="psa_amount_3" text="3 модулі"/>
+        <text name="psa_info_packs" text="Модулі"/>
+        <text name="psa_info_stored" text="Накопичено"/>
+        <text name="psa_info_capacity" text="Ємність зараз / нова"/>
+        <text name="psa_info_replace" text="Модулів до заміни"/>
+        <text name="psa_info_weakest" text="Модуль гальмує решту"/>
+        <text name="psa_info_weakestDoor" text="DC %02d, № %d знизу (%.0f %%)"/>
+        <text name="psa_info_weakestPack" text="№ %d знизу (%.0f %%)"/>
+        <text name="psa_advice_good" text="Добре"/>
+        <text name="psa_advice_plan" text="Запланувати заміну"/>
+        <text name="psa_advice_replace" text="Замінити"/>
+        <text name="psa_advice_worn" text="Зношений"/>
+        <text name="psa_screen_discharged" text="Discharged %s"/>
+        <text name="psa_screen_off" text="Off"/>
+        <text name="psa_screen_coolantLow" text="Coolant low"/>
+        <text name="psa_screen_noCoolant" text="No coolant"/>
+        <text name="psa_screen_coolantOld" text="Coolant old"/>
+        <text name="psa_screen_filterClogged" text="Filter clogged"/>
+        <text name="psa_screen_filterMissing" text="Air filter missing"/>
+        <text name="psa_screen_unbalanced" text="Packs out of balance"/>
+        <text name="psa_info_health" text="Стан модулів"/>
+        <text name="psa_info_generators" text="Вітер і сонце, остання година"/>
+        <text name="psa_care_filter" text="Повітряний фільтр"/>
+        <text name="psa_care_coolant" text="Антифриз"/>
+        <text name="psa_care_balancing" text="Балансування"/>
+        <text name="psa_care_fine" text="у нормі"/>
+        <text name="psa_care_due" text="пора"/>
+        <text name="psa_care_overdue" text="прострочено"/>
+        <text name="psa_care_attention" text="Потребує уваги"/>
+        <text name="psa_care_wearHigher" text="Більший знос"/>
+        <text name="psa_care_coolantLow" text="Мало антифризу"/>
+        <text name="psa_care_noCoolant" text="Немає антифризу"/>
+        <text name="psa_care_coolantOld" text="Старий антифриз"/>
+        <text name="psa_care_filterClogged" text="Фільтр забитий"/>
+        <text name="psa_care_filterMissing" text="Немає фільтра повітря"/>
+        <text name="psa_care_unbalanced" text="Модулі розбалансовані"/>
+        <text name="psa_care_switchOff" text="Спочатку вимкніть установку"/>
+        <text name="psa_care_level" text="Антифриз: %.1f з %.0f л"/>
+        <text name="psa_care_filterTake" text="Вийняти повітряний фільтр (забитий на %.0f %%)"/>
+        <text name="psa_care_filterInsert" text="Вставити повітряний фільтр"/>
+        <text name="psa_care_filterSize" text="Потрібен повітряний фільтр розміру %s"/>
+        <text name="psa_care_balance" text="Збалансувати модулі"/>
+        <text name="psa_care_balanceRunning" text="Балансування, не відходьте"/>
+        <text name="psa_care_balanceNone" text="Модулі збалансовані"/>
+        <text name="psa_care_service" text="Обслужити все: %s"/>
+        <text name="psa_care_show" text="Показати стан"/>
+        <text name="psa_care_serviceNone" text="Обслуговування не потрібне"/>
+        <text name="psa_care_serviceTitle" text="Обслуговування майстернею"/>
+        <text name="psa_care_exactFilter" text="Повітряний фільтр: забитий на %.0f %%"/>
+        <text name="psa_care_exactCoolant" text="Антифриз: %.1f з %.0f л"/>
+        <text name="psa_care_exactBalance" text="Після балансування: %.0f повних циклів"/>
+        <text name="psa_care_exactWear" text="Додатковий знос модулів: %.0f %%"/>
+        <text name="psa_care_jobFilter" text="Новий повітряний фільтр: %s"/>
+        <text name="psa_care_jobTopUp" text="Долити антифриз: %s"/>
+        <text name="psa_care_jobChange" text="Замінити антифриз: %s"/>
+        <text name="psa_care_jobBalance" text="Збалансувати модулі: %s"/>
+        <text name="psa_care_total" text="Разом: %s"/>
+        <text name="psa_care_noMoney" text="Недостатньо грошей."/>
+        <text name="psa_switch_on" text="Увімкнути"/>
+        <text name="psa_switch_off" text="Вимкнути"/>
+        <text name="psa_set_gridMode" text="Змінити заряджання з мережі: %s"/>
+        <text name="psa_set_gridLimit" text="Змінити межу заряджання з мережі: %d %%"/>
+        <text name="psa_set_sourceLimit" text="Змінити межу заряджання від сонця, вітру й виробництв: %d %%"/>
+        <text name="psa_set_reserve" text="Змінити резерв: %d %%"/>
+        <text name="psa_grid_off" text="вимк."/>
+        <text name="psa_grid_night" text="вночі"/>
+        <text name="psa_grid_always" text="будь-коли"/>
+        <text name="psa_info_switch" text="Головний вимикач"/>
+        <text name="psa_info_off" text="Вимк."/>
+        <text name="psa_info_grid" text="Заряджання з мережі"/>
+        <text name="psa_info_sourceLimit" text="Межа: сонце, вітер, виробництва"/>
+        <text name="psa_info_reserve" text="Резерв"/>
+        <text name="psa_production_store" text="Спершу заряджати накопичувачі"/>
+        <text name="psa_production_sell" text="Одразу продавати енергію"/>
+        <text name="psa_set_sellOff" text="Продаж накопиченої енергії: вимк."/>
+        <text name="psa_set_sell" text="Продавати накопичену енергію понад %d %%"/>
+        <text name="psa_info_sell" text="Продаж"/>
+        <text name="psa_info_sellAbove" text="Понад %d %%"/>
+        <text name="psa_info_sellNoInverter" text="Понад %d %%, потрібен інвертор на 350 kW"/>
+        <text name="psa_power_title" text="Електрика"/>
+        <text name="psa_power_noInverter" text="Втрачається: немає інвертора в радіусі дії"/>
+        <text name="psa_power_noStorage" text="Втрачається: тут немає накопичувача, а для продажу потрібен інвертор на 350 kW у радіусі дії"/>
+        <text name="psa_power_tooLarge" text="Втрачається: накопичувач тут завеликий для заряджання, потрібен інвертор на 350 kW"/>
+        <text name="psa_power_stored" text="Заряджає накопичувачі"/>
+        <text name="psa_power_storedSold" text="Заряджає накопичувачі, решта продається"/>
+        <text name="psa_power_storedLost" text="Заряджає накопичувачі, решта втрачається без інвертора на 350 kW у радіусі дії"/>
+        <text name="psa_power_sold" text="Продається"/>
+        <text name="psa_waste_noInverter" text="%s: енергія втрачається. Щоб її накопичувати, потрібен інвертор у радіусі дії, а щоб продавати — інвертор на 350 kW."/>
+        <text name="psa_waste_noSale" text="%s: частина енергії втрачається. Усе, що не накопичено, можна продати лише з інвертором на 350 kW у радіусі дії."/>
+        <text name="psa_place_noInverter" text="Немає інвертора в радіусі дії: енергія втрачатиметься"/>
+        <text name="psa_station_name" text="Електрозарядна станція"/>
+        <text name="psa_station_function" text="Farm Power Network (ADS): безкоштовно заряджає електротехніку від акумуляторних накопичувачів, якщо станція та накопичувач розташовані кожен у радіусі дії будь-якого інвертора. Без накопиченої енергії працює від мережі, якщо в радіусі 100 м є EM-100 або EM-150; рахунок виставляє ADS."/>
+        <text name="psa_fastCharger_name" text="Швидка зарядна станція 270 kW"/>
+        <text name="psa_fastCharger_function" text="Farm Power Network (ADS): заряджає електротехніку в 5 разів швидше за електрозарядну станцію, але 5 % енергії втрачається. Безкоштовно використовує накопичену енергію, якщо станція та накопичувач розташовані кожен у радіусі дії будь-якого інвертора. Без накопиченої енергії працює від мережі, якщо в радіусі 100 м є EM-100 або EM-150; рахунок виставляє ADS."/>
+        <text name="psa_ultraCharger_name" text="Надшвидка зарядна станція 1080 kW"/>
+        <text name="psa_ultraCharger_function" text="Farm Power Network (ADS): заряджає електротехніку в 20 разів швидше за електрозарядну станцію, але 10 % енергії втрачається. Безкоштовно використовує накопичену енергію, якщо станція та накопичувач розташовані кожен у радіусі дії будь-якого інвертора. Без накопиченої енергії працює від мережі, якщо в радіусі 100 м є EM-100 або EM-150; рахунок виставляє ADS."/>
+        <text name="psa_station_noPower" text="Немає живлення: немає накопиченої енергії та EM-100 або EM-150 у радіусі %d м"/>
+        <text name="psa_station_storage" text="Заряджання з накопичувача (безкоштовно)"/>
+        <text name="psa_station_grid" text="Заряджання з мережі (рахунок виставляє ADS)"/>
+        <text name="psa_info_network" text="Усі накопичувачі біля цих інверторів"/>
+        <text name="psa_category" text="Електрика"/>
+        <text name="psa_wheel_title" text="Налаштування енергії"/>
+        <text name="psa_wheel_close" text="Закрити"/>
+        <text name="psa_wheel_hint" text="Клік: далі, правий клік: назад"/>
+        <text name="psa_dismantle_ask" text="Демонтувати й упакувати?"/>
+        <text name="psa_door_open" text="Відчинити дверцята"/>
+        <text name="psa_door_close" text="Зачинити дверцята"/>
+        <text name="psa_pack_insert" text="Вставити модуль"/>
+        <text name="psa_pack_insertAction" text="Вставити модуль"/>
+        <text name="psa_pack_wrongKind" text="Не підходить: сюди вставляються модулі на %d kWh"/>
+        <text name="psa_pack_take" text="Взяти модуль (%.0f kWh, стан %.0f %%)"/>
+        <text name="psa_pack_takeWeakest" text="Взяти модуль (%.0f kWh, стан %.0f %%, гальмує решту)"/>
+        <text name="psa_shopFull" text="Біля магазину немає вільного місця"/>
+        <text name="psa_inventory_contents" text="%d з %d модулів, %.0f kWh, стан %.0f %%"/>
+        <text name="psa_reset_loses" text="Масло в баку та накопичену енергію буде втрачено."/>
+        <text name="psa_inventory_plant" text="Вироблення енергії"/>
+        <text name="psa_inventory_purpose" text="Накопичення енергії"/>
+        <text name="psa_delivery_install" text="Встановити"/>
+        <text name="psa_delivery_confirm" text="Встановити тут"/>
+        <text name="psa_delivery_cancel" text="Скасувати встановлення"/>
+        <text name="psa_delivery_noRoom" text="Тут не поміщається"/>
+        <text name="psa_delivery_needsWrench" text="Для встановлення візьміть гайковерт"/>
+        <text name="psa_delivery_blocked" text="Тут встановити не можна"/>
+        <text name="psa_delivery_otherFarm" text="Це належить іншій фермі"/>
+        <text name="psa_delivery_notYourLand" text="Ця земля має бути вашою"/>
+        <text name="psa_delivery_notFlat" text="Тут нерівна поверхня"/>
+        <text name="psa_delivery_snap" text="Крок 15°"/>
+        <text name="psa_snap_turnOn" text="Прив'язка кута: увімкнути"/>
+        <text name="psa_snap_turnOff" text="Прив'язка кута: вимкнути"/>
+        <text name="input_PSA_ROTATE" text="Повернути накопичувач"/>
+        <text name="input_PSA_ROTATE_1" text="Накопичувач ліворуч"/>
+        <text name="input_PSA_ROTATE_2" text="Накопичувач праворуч"/>
+        <text name="input_PSA_SNAP" text="Прив'язка кута накопичувача"/>
+        <text name="psa_station_noInverter" text="Немає живлення: немає інвертора в радіусі дії та EM-100 або EM-150 у радіусі %d м"/>
+        <text name="psa_info_inverter" text="Інвертор"/>
+        <text name="psa_info_noInverter" text="Немає в радіусі дії, лише накопичення"/>
+        <text name="psa_inverter_name" text="Стринговий інвертор 100 kW"/>
+        <text name="psa_inverter_function" text="Підключає акумуляторні шафи та контейнери: обладнання ADS та електрозарядні станції використовують накопичену енергію, а вітрогенератори, сонячні панелі й виробництва заряджають накопичувачі, якщо все це розташовано не далі ніж за 100 м від інвертора. Заряджати контейнери не може. Продавати не може: енергія, якій забракло місця в накопичувачах, втрачається. Постачається на палеті. Привезіть його до будівлі на вилах і, вийшовши з техніки, повісьте на стіну."/>
+        <text name="psa_inverter_range" text="Радіус дії"/>
+        <text name="psa_inverter_link" text="Інвертори, що стоять у радіусі дії один одного, працюють як одна мережа. У його радіусі дії теплиці отримують воду, якщо в мережі є водяна помпа, 20 kWh на 1000 літрів, а за розширеного використання енергії (налаштування гри) виробництва оплачують 90 % поточних витрат накопиченою енергією. З порожніми руками можна показати його радіус дії кільцем на землі. З'єднані інвертори передають накопичену енергію без втрат. Вона надходить і з інших мереж ферми, з будь-якої відстані: через загальну електромережу, із втратою 20 % дорогою. Теплицям допомагає загальна електромережа, якщо накопиченої енергії бракує, а в радіусі 100 м від помпи є EM-100 або EM-150; рахунок виставляє ADS."/>
+        <text name="psa_inverter_storage" text="Накопичувачі в його мережі"/>
+        <text name="psa_inverter_others" text="З інших мереж"/>
+        <text name="psa_inverter_none" text="Немає"/>
+        <text name="psa_info_smallInverter" text="Віддає енергію, завеликий для заряджання тут"/>
+        <text name="psa_inverter_tooLarge" text="Завеликі для заряджання"/>
+        <text name="psa_inverterLarge_name" text="Стринговий інвертор 350 kW"/>
+        <text name="psa_inverterLarge_function" text="Підключає акумуляторні шафи та контейнери: обладнання ADS та електрозарядні станції використовують накопичену енергію, а вітрогенератори, сонячні панелі й виробництва заряджають накопичувачі, якщо все це розташовано не далі ніж за 150 м від інвертора. Він також продає їхню енергію. Постачається на палеті. Привезіть його на вилах у потрібне місце і, вийшовши з техніки, встановіть на землю."/>
+        <text name="psa_hybrid_name" text="Гібридний інвертор 12 kW"/>
+        <text name="psa_hybrid_function" text="Інвертор для акумуляторної шафи на 90 kWh, продавати не може. Він передає енергію і з більших накопичувачів, але заряджати їх не може. Радіус дії 50 м. Постачається на палеті, для стіни або зі стійкою. Встановлюйте, вийшовши з техніки."/>
+        <text name="psa_config_mounting" text="Кріплення"/>
+        <text name="psa_mounting_wall" text="На стіну"/>
+        <text name="psa_mounting_stand" text="Зі стійкою"/>
+        <text name="psa_box_water" text="Вода для теплиць"/>
+        <text name="psa_box_hasPump" text="Готово"/>
+        <text name="psa_box_noPower" text="Немає енергії"/>
+        <text name="psa_box_grid" text="Від мережі"/>
+        <text name="psa_menu_title" text="Farm Power Network"/>
+        <text name="psa_menu_enhanced" text="Розширене використання енергії"/>
+        <text name="psa_menu_enhancedHelp" text="%.0f %% поточних витрат виробництв у радіусі дії інвертора оплачуються накопиченою енергією замість грошей. Те, чого не покривають накопичувачі, і далі оплачується грошима."/>
+        <text name="psa_menu_ring" text="Показувати радіус інвертора"/>
+        <text name="psa_menu_ringHelp" text="Як довго залишається кільце навколо інвертора, якщо показати його радіус дії з порожніми руками. Біля інвертора його можна сховати й раніше. Кільце бачите лише ви."/>
+        <text name="psa_menu_minutes" text="%d хв"/>
+        <text name="psa_ring_show" text="Показати радіус дії (%.0f м)"/>
+        <text name="psa_ring_hide" text="Сховати радіус дії"/>
+        <text name="psa_heizo_function" text="Виробляє з деревної тріски або соломи 168 kWh електроенергії на годину, якщо місяць триває один день, і стільки ж за місяць, якщо він довший. Це приблизно на 10 % вигідніше за продаж палива. Якщо працюють обидві лінії, кожна дає половину. Увімкніть у меню виробництва розподіл електроенергії, щоб заряджати акумуляторні шафи та контейнери по всій карті. Висипайте насипний матеріал або скидайте тюки соломи на решітку ззаду."/>
+        <text name="psa_usedOil_line" text="Відпрацьоване масло"/>
+        <text name="psa_monitor_name" text="Монітор електроенергії EM-150"/>
+        <text name="psa_monitor_function" text="Показує на екрані електрику вашої ферми: скільки зараз накопичено, надходить, витрачається і продається, а також суми за сьогодні, вчора і цей місяць. Враховує всі накопичувачі, де б він не висів. Постачається в коробці, яку можна нести в руках. Повісьте його на стіну пішки. За дверцятами MENU переходить до наступного періоду, а RESET повертає до сьогоднішнього дня. Як і EM-100, він підключає до мережі зарядні станції та водяні помпи в радіусі 100 м. Теплиці в радіусі 100 м теж отримують воду від такої помпи."/>
+        <text name="psa_pump_name" text="Електричний водяний насос VPT 750"/>
+        <text name="psa_pump_function" text="Farm Power Network (ADS): свердловина, яка наповнює цистерни водою, 800 літрів на секунду, за електрику замість грошей: 10 kWh на 1000 літрів. Безкоштовно використовує накопичену енергію, якщо свердловина та накопичувач розташовані кожен у радіусі дії будь-якого інвертора. Без накопиченої енергії працює від мережі, якщо в радіусі 100 м є EM-100 або EM-150; рахунок виставляє ADS. Раз на годину вона дає воду й теплицям, які розташовані в мережі найближчого інвертора або в радіусі 100 м від того самого EM-100 чи EM-150."/>
+        <text name="psa_pump_storage" text="Качає на накопиченій енергії (безкоштовно)"/>
+        <text name="psa_pump_grid" text="Качає на енергії з мережі (рахунок виставляє ADS)"/>
+        <text name="psa_usedOil_function" text="Виробляє 95 kWh електроенергії з 8 літрів відпрацьованого масла: за годину, якщо місяць триває один день, і стільки ж за місяць, якщо він довший. Бак вміщує 946 літрів і заправляється вручну: пістолетом роздавального візка, каністрою, ручним насосом LP-200 із бочки поруч із горловиною або просто зі зливної ванни, пересувної зливної ванни чи через шланг для відпрацювання сервісної вантажівки. Відпрацьований антифриз і суміші рідин не приймаються. Увімкніть у меню виробництва розподіл електроенергії, щоб заряджати акумуляторні шафи та контейнери по всій карті."/>
+        <text name="psa_usedOil_install" text="З магазину постачається цілим: привезіть його на вилах або на причепі в потрібне місце та встановіть, вийшовши з техніки. Працює лише після встановлення. Порожній важить 850 кг, із повним баком — близько 1,7 т."/>
+        <text name="psa_color_graphite" text="Графітовий"/>
+        <text name="psa_color_navy" text="Темно-синій"/>
+        <text name="psa_color_olive" text="Оливковий"/>
+        <text name="psa_usedOil_level" text="Бак відпрацьованого масла: %.0f з %.0f л"/>
+        <text name="psa_usedOil_pump" text="Перекачати з бочки"/>
+        <text name="psa_usedOil_stop" text="Зупинити перекачування"/>
+        <text name="psa_delivery_noWall" text="Наведіться на стіну поруч"/>
+<!-- VARIO V2 off
+        <text name="psa_info_operation" text="На причепі"/>
+        <text name="psa_operation_on" text="Подає енергію"/>
+        <text name="psa_operation_driving" text="Під час руху лише накопичує"/>
+        <text name="psa_skid_vario" text="Може також залишатися закріпленим на Fliegl Vario V2 і працювати на ньому під час стоянки."/>
+VARIO V2 end -->
+        <!-- Farm Power Network shop -->
+        <text name="psa_shop_overview" text="Огляд"/>
+        <text name="psa_shop_inverters" text="Інвертори"/>
+        <text name="psa_shop_productions" text="Виробництва"/>
+        <text name="psa_shop_today" text="Сьогодні"/>
+        <text name="psa_shop_yesterday" text="Вчора"/>
+        <text name="psa_shop_month" text="Цей місяць"/>
+        <text name="psa_shop_last" text="Остання повна година"/>
+        <text name="psa_shop_stored" text="Накопичено зараз"/>
+        <text name="psa_shop_capacity" text="Ємність  %s"/>
+        <text name="psa_shop_bought" text="З мережі  %s"/>
+        <text name="psa_shop_soldDirect" text="Прямий продаж  %s"/>
+        <text name="psa_shop_charged" text="Заряджено"/>
+        <text name="psa_shop_used" text="Спожито"/>
+        <text name="psa_shop_sold" text="Продано"/>
+        <text name="psa_shop_where" text="Куди йде енергія"/>
+        <text name="psa_shop_destination" text="Споживач"/>
+        <text name="psa_shop_share" text="Частка"/>
+        <text name="psa_shop_energy" text="Витрата"/>
+        <text name="psa_shop_charger" text="Зарядні станції"/>
+        <text name="psa_shop_ads" text="Обладнання ADS"/>
+        <text name="psa_shop_pump" text="Водяний насос"/>
+        <text name="psa_shop_irrigation" text="Полив теплиць"/>
+        <text name="psa_shop_transmission" text="Втрати під час передачі"/>
+        <text name="psa_shop_empty" text="Немає даних за цей період"/>
+        <text name="psa_shop_totalUse" text="Загальна витрата з накопичувачів   %s"/>
+        <text name="psa_shop_ofTotal" text="%s витрати з накопичувачів"/>
+        <text name="psa_shop_partial" text="Попередні підсумки містять енергію, враховану до детальних вимірювань."/>
+        <text name="psa_shop_useNote" text="Із втратами під час заряджання та передачі. Без енергії, взятої прямо з мережі."/>
+        <text name="psa_shop_net" text="Баланс накопичувачів   %s"/>
+        <text name="psa_shop_batteries" text="Накопичувачі зараз"/>
+        <text name="psa_shop_reserve" text="Резерв %s"/>
+        <text name="psa_shop_onMap" text="На мапі"/>
+        <text name="psa_shop_incoming" text="Вхідна енергія"/>
+        <text name="psa_shop_source" text="Джерело"/>
+        <text name="psa_shop_type" text="Тип"/>
+        <text name="psa_shop_network" text="Мережа"/>
+        <text name="psa_shop_made" text="Вироблено"/>
+        <text name="psa_shop_direct" text="Продано напряму"/>
+        <text name="psa_shop_lost" text="Не використано"/>
+        <text name="psa_shop_distribution" text="Енергія цього джерела"/>
+        <text name="psa_shop_solar" text="Сонце"/>
+        <text name="psa_shop_wind" text="Вітер"/>
+        <text name="psa_shop_plant" text="Вироблення енергії"/>
+        <text name="psa_shop_grid" text="Електромережа ADS"/>
+        <text name="psa_shop_purchase" text="Купівля з мережі"/>
+        <text name="psa_shop_farm" text="Уся ферма"/>
+        <text name="psa_shop_genTotal" text="Вироблено  %s      Накопичено з власного вироблення  %s      Куплено з мережі  %s      Не використано  %s"/>
+        <text name="psa_shop_sales" text="Прямий продаж  %s      Продаж із накопичувачів  %s"/>
+        <text name="psa_shop_power" text="Потужність"/>
+        <text name="psa_shop_networks" text="Мережі  %d"/>
+        <text name="psa_shop_members" text="Мережа %s     Інвертори %d     Накопичувачі %d"/>
+        <text name="psa_shop_arriving" text="З інших мереж  %s     Накопичувачі %d"/>
+        <text name="psa_shop_saleYes" text="Може продавати надлишки"/>
+        <text name="psa_shop_saleNo" text="У цій мережі немає інвертора для продажу"/>
+        <text name="psa_shop_usable" text="Доступно зараз  %s     Заданий резерв  %s"/>
+        <text name="psa_shop_max" text="Найпотужніший інвертор  %d kW"/>
+        <text name="psa_shop_excluded" text="Накопичувачі, завеликі для заряджання  %d"/>
+        <text name="psa_shop_legend" text="Помаранчевий  12 kW / 50 м       Зелений  100 kW / 100 м       Синій  350 kW / 150 м"/>
+        <text name="psa_shop_map" text="Мапа ферми"/>
+        <text name="psa_shop_ranges" text="Радіуси"/>
+        <text name="psa_shop_links" text="Зв'язки"/>
+        <text name="psa_shop_fit" text="Показати все"/>
+        <text name="psa_shop_focus" text="До центру"/>
+        <text name="psa_shop_expand" text="Збільшити"/>
+        <text name="psa_shop_collapse" text="Зменшити"/>
+        <text name="psa_shop_noInverters" text="Інвертори не встановлено"/>
+        <text name="psa_shop_site" text="Підприємство"/>
+        <text name="psa_shop_product" text="Активні рецепти"/>
+        <text name="psa_shop_status" text="Живлення"/>
+        <text name="psa_shop_draw" text="Споживання"/>
+        <text name="psa_shop_speed" text="Швидкість виробництва"/>
+        <text name="psa_shop_normal" text="Звичайна"/>
+        <text name="psa_shop_boost" text="Прискорення"/>
+        <text name="psa_shop_generator" text="Виробник енергії"/>
+        <text name="psa_shop_off" text="Розширене використання вимк."/>
+        <text name="psa_shop_range" text="Поза радіусом дії інвертора"/>
+        <text name="psa_shop_idle" text="Простоює"/>
+        <text name="psa_shop_inputs" text="Бракує сировини"/>
+        <text name="psa_shop_outputs" text="Склад продукції заповнений"/>
+        <text name="psa_shop_low" text="Мало енергії понад резерв"/>
+        <text name="psa_shop_switchedOff" text="Накопичувач вимкнено"/>
+        <text name="psa_shop_noBattery" text="Немає підключеного накопичувача"/>
+        <text name="psa_shop_noBilling" text="Розрахунок за енергію недоступний"/>
+        <text name="psa_shop_paused" text="Прискорення чекає на енергію"/>
+        <text name="psa_shop_ready" text="Працює від накопичувачів"/>
+        <text name="psa_shop_active" text="Прискорення ввімкнено"/>
+        <text name="psa_shop_prodTotal" text="Підприємства  %d      З прискоренням  %d      Витрата з накопичувачів  %s"/>
+        <text name="psa_shop_siteUse" text="Зараз  %s      Період  %s"/>
+        <text name="psa_shop_estimate" text="Розрахункове споживання під час роботи"/>
+        <text name="psa_shop_blocked" text="Підприємства, що виробляють енергію, не можна прискорити."/>
+        <text name="psa_shop_enableHint" text="Хост або адміністратор може ввімкнути розширене використання енергії для всіх ферм."/>
+        <text name="psa_shop_permission" text="Для керування виробництвами потрібен дозвіл ферми."/>
+        <text name="psa_shop_boostHint" text="Прискорення виконує активні рецепти на %.0f %% швидше за %.0f× звичайної витрати енергії на годину. Коли енергії мало, воно призупиняється й триває далі після заряджання накопичувачів."/>
+        <text name="psa_shop_turnOn" text="Увімкнути розширене використання енергії для всіх ферм? Відповідні виробництва покриватимуть поточні витрати накопиченою енергією."/>
+        <text name="psa_shop_turnOff" text="Вимкнути розширене використання енергії для всіх ферм і повернути прискореним підприємствам звичайну швидкість?"/>
+        <text name="psa_shop_waiting" text="Зчитуються лічильники ферми…"/>
+        <text name="psa_shop_join" text="Приєднайтеся до ферми, щоб побачити її електромережу."/>
+    </texts>
+</l10n>

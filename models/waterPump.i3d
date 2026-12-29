@@ -1,0 +1,66 @@
+<?xml version='1.0' encoding='iso-8859-1'?>
+<i3D xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" name="waterPump" version="1.6" xsi:noNamespaceSchemaLocation="http://i3d.giants.ch/schema/i3d-1.6.xsd">
+  <Asset>
+    <Export program="i3dConverter" version="1.0" />
+  </Asset>
+  <Files>
+    <File fileId="1" filename="../textures/waterPump_diffuse.dds" />
+    <File fileId="2" filename="../textures/waterPump_specular.dds" />
+  </Files>
+  <Materials>
+    <Material name="psaWaterPump" materialId="1">
+      <Texture fileId="1" />
+      <Glossmap fileId="2" />
+    </Material>
+    <Material name="psaHelper" materialId="2" />
+  </Materials>
+  <Shapes externalShapesFile="waterPump.i3d.shapes">
+  </Shapes>
+  <Scene>
+    <TransformGroup name="waterPump" nodeId="10">
+      <TransformGroup name="clearArea" translation="-1.1 0 -0.8" nodeId="11">
+        <TransformGroup name="clearAreaWidth" translation="0 0 1.6" nodeId="12" />
+        <TransformGroup name="clearAreaHeight" translation="2.2 0 0" nodeId="13" />
+      </TransformGroup>
+      <TransformGroup name="levelArea" translation="-1.1 0 -0.8" nodeId="14">
+        <TransformGroup name="levelAreaWidth" translation="0 0 1.6" nodeId="15" />
+        <TransformGroup name="levelAreaHeight" translation="2.2 0 0" nodeId="16" />
+      </TransformGroup>
+      <TransformGroup name="testArea" translation="-0.75 0 -0.4" nodeId="17">
+        <TransformGroup name="testAreaEnd" translation="1.45 2 0.8" nodeId="18" />
+      </TransformGroup>
+      <TransformGroup name="tipOcclusionArea" translation="-0.75 0 -0.4" nodeId="19">
+        <TransformGroup name="tipOcclusionAreaEnd" translation="1.45 0 0.8" nodeId="20" />
+      </TransformGroup>
+      <TransformGroup name="loading" nodeId="21">
+        <Shape name="fillTrigger" shapeId="9" static="true" trigger="true" collisionFilterGroup="0x20000000" collisionFilterMask="0x40000000" nodeId="22" castsShadows="false" receiveShadows="false" nonRenderable="true" materialIds="2" />
+        <TransformGroup name="aiNode" translation="0 0 2.8" rotation="0 90 0" nodeId="23" />
+        <TransformGroup name="loadingMarker" translation="0 0 1.2" nodeId="24" />
+        <TransformGroup name="teleportNode" translation="-1.4 0 1.4" rotation="0 90 0" nodeId="25" />
+        <TransformGroup name="soundNode" translation="0 1 0" nodeId="26" />
+      </TransformGroup>
+      <TransformGroup name="pump" lodDistance="0 24 70" clipDistance="250" nodeId="30">
+        <TransformGroup name="pump_lod0" nodeId="31">
+          <Shape name="tank" shapeId="1" nodeId="32" castsShadows="true" receiveShadows="true" materialIds="1" />
+          <TransformGroup name="spindle" translation="-0.648028 0.548436 0.0995466" rotation="0 -9.70665 0" nodeId="33">
+            <TransformGroup name="spindleTilt" rotation="-39.5621 0 0" nodeId="34">
+              <Shape name="handwheel" shapeId="2" nodeId="35" castsShadows="true" receiveShadows="true" materialIds="1" />
+            </TransformGroup>
+          </TransformGroup>
+          <Shape name="needle" translation="-0.486 0.606 0.018" rotation="0 0 24.3" shapeId="3" nodeId="36" clipDistance="30" castsShadows="true" receiveShadows="true" materialIds="1" />
+        </TransformGroup>
+        <Shape name="pump_lod1" shapeId="4" nodeId="37" castsShadows="true" receiveShadows="true" materialIds="1" />
+        <Shape name="pump_lod2" shapeId="5" nodeId="38" castsShadows="true" receiveShadows="true" materialIds="1" />
+      </TransformGroup>
+      <TransformGroup name="collisions" nodeId="50">
+        <Shape name="tankCollision1" rotation="0 0 0" shapeId="6" static="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" nodeId="60" castsShadows="false" receiveShadows="false" nonRenderable="true" materialIds="2" />
+        <Shape name="tankCollision2" rotation="0 45 0" shapeId="6" static="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" nodeId="61" castsShadows="false" receiveShadows="false" nonRenderable="true" materialIds="2" />
+        <Shape name="tankCollision3" rotation="0 90 0" shapeId="6" static="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" nodeId="62" castsShadows="false" receiveShadows="false" nonRenderable="true" materialIds="2" />
+        <Shape name="tankCollision4" rotation="0 135 0" shapeId="6" static="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" nodeId="63" castsShadows="false" receiveShadows="false" nonRenderable="true" materialIds="2" />
+        <Shape name="valveCollision" shapeId="7" static="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" nodeId="64" castsShadows="false" receiveShadows="false" nonRenderable="true" materialIds="2" />
+        <Shape name="pipeCollision" shapeId="8" static="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" nodeId="65" castsShadows="false" receiveShadows="false" nonRenderable="true" materialIds="2" />
+        <Shape name="tipCollision" shapeId="10" static="true" collisionFilterGroup="0x8" collisionFilterMask="0x1" nodeId="66" castsShadows="false" receiveShadows="false" nonRenderable="true" materialIds="2" />
+      </TransformGroup>
+    </TransformGroup>
+  </Scene>
+</i3D>

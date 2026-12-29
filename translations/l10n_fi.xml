@@ -1,0 +1,307 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<l10n>
+    <texts>
+        <text name="psa_pack_name" text="Akkupaketti 50 kWh"/>
+        <text name="psa_pack_function" text="50 kWh:n paketti akkukaappiin tai akkukonttiin. Säilyttää varauksensa ja kulumansa, minne tahansa sen siirrätkin."/>
+        <text name="psa_packPallet_name" text="Akkupaketit 50 kWh (lava)"/>
+        <text name="psa_packPallet_function" text="Yhdestä kolmeen 50 kWh:n pakettia, toimitetaan lataamattomina. Ota ne lavalta yksitellen ja aseta akkukaapin tai akkukontin tyhjään paikkaan."/>
+        <text name="psa_packSmall_name" text="Akkupaketti 15 kWh"/>
+        <text name="psa_packSmall_function" text="15 kWh:n paketti 90 kWh:n akkukaappiin. Säilyttää varauksensa ja kulumansa, minne tahansa sen siirrätkin."/>
+        <text name="psa_packSmallPallet_name" text="Akkupaketit 15 kWh (lava)"/>
+        <text name="psa_packSmallPallet_function" text="Yhdestä kolmeen 15 kWh:n pakettia, toimitetaan lataamattomina. Ota ne lavalta yksitellen ja aseta 90 kWh:n akkukaapin tyhjään paikkaan. Ne eivät sovi suurempiin varastoihin."/>
+        <text name="psa_cabinet_name" text="Akkukaappi 400 kWh"/>
+        <text name="psa_cabinet_function" text="Varastoi sähköä tuulesta, auringosta, Heizo-ePowerista ja Used Oil Generatorista: 8 kappaletta 50 kWh:n paketteja, toimitetaan lataamattomina. Vie paikalleen trukkipiikeillä ja asenna jalkaisin. Syöttää invertterin kanssa sähköä ADS-laitteille ja sähköajoneuvojen latausasemille. Kerran vuodessa ilmansuodatin (koko S) on puhdistettava, 30 l jäähdytysnestettä tarkistettava ja akut tasapainotettava."/>
+        <text name="psa_cabinetSmall_name" text="Akkukaappi 90 kWh"/>
+        <text name="psa_cabinetSmall_function" text="Pieni kaappi alkuun. Varastoi sähköä tuulesta, auringosta, Heizo-ePowerista ja Used Oil Generatorista: 6 kappaletta 15 kWh:n paketteja, toimitetaan lataamattomina. Vie paikalleen trukkipiikeillä ja asenna jalkaisin. Sille riittää 12 kW:n hybridi-invertteri. Kerran vuodessa ilmansuodatin (koko S) on puhdistettava, 10 l jäähdytysnestettä tarkistettava ja akut tasapainotettava."/>
+        <text name="psa_skid_name" text="Akkukontti 2 MWh"/>
+        <text name="psa_skid_function" text="Varastoi sähköä tuulesta, auringosta, Heizo-ePowerista ja Used Oil Generatorista: 40 kappaletta 50 kWh:n paketteja, toimitetaan lataamattomina. Vie paikalleen ja asenna jalkaisin. Syöttää invertterin kanssa sähköä ADS-laitteille ja sähköajoneuvojen latausasemille. Tuuli ja aurinko lataavat sitä vain 350 kW:n invertterin kautta. Kerran vuodessa ilmansuodatin (koko M) on puhdistettava, 150 l jäähdytysnestettä tarkistettava ja akut tasapainotettava."/>
+        <text name="psa_config_amount" text="Määrä"/>
+        <text name="psa_amount_1" text="1 paketti"/>
+        <text name="psa_amount_2" text="2 pakettia"/>
+        <text name="psa_amount_3" text="3 pakettia"/>
+        <text name="psa_info_packs" text="Akkupaketit"/>
+        <text name="psa_info_stored" text="Varastoitu"/>
+        <text name="psa_info_capacity" text="Kapasiteetti nyt / uutena"/>
+        <text name="psa_info_replace" text="Vaihdettavat paketit"/>
+        <text name="psa_info_weakest" text="Muita rajoittava paketti"/>
+        <text name="psa_info_weakestDoor" text="DC %02d, nro %d alhaalta (%.0f %%)"/>
+        <text name="psa_info_weakestPack" text="Nro %d alhaalta (%.0f %%)"/>
+        <text name="psa_advice_good" text="Hyvä"/>
+        <text name="psa_advice_plan" text="Suunnittele vaihto"/>
+        <text name="psa_advice_replace" text="Vaihda"/>
+        <text name="psa_advice_worn" text="Loppuun kulunut"/>
+        <text name="psa_screen_discharged" text="Purettu %s"/>
+        <text name="psa_screen_off" text="Pois"/>
+        <text name="psa_screen_coolantLow" text="Jaahdytysneste vahissa"/>
+        <text name="psa_screen_noCoolant" text="Ei jaahdytysnestetta"/>
+        <text name="psa_screen_coolantOld" text="Jaahdytysneste vanhaa"/>
+        <text name="psa_screen_filterClogged" text="Suodatin tukossa"/>
+        <text name="psa_screen_filterMissing" text="Ilmansuodatin puuttuu"/>
+        <text name="psa_screen_unbalanced" text="Paketit epatasapainossa"/>
+        <text name="psa_info_health" text="Akkujen kunto"/>
+        <text name="psa_info_generators" text="Tuuli ja aurinko, viime tunti"/>
+        <text name="psa_care_filter" text="Ilmansuodatin"/>
+        <text name="psa_care_coolant" text="Jäähdytysneste"/>
+        <text name="psa_care_balancing" text="Tasapainotus"/>
+        <text name="psa_care_fine" text="kunnossa"/>
+        <text name="psa_care_due" text="ajankohtainen"/>
+        <text name="psa_care_overdue" text="myöhässä"/>
+        <text name="psa_care_attention" text="Huolla pian"/>
+        <text name="psa_care_wearHigher" text="Kuluu enemmän"/>
+        <text name="psa_care_coolantLow" text="Jäähdytysneste vähissä"/>
+        <text name="psa_care_noCoolant" text="Ei jäähdytysnestettä"/>
+        <text name="psa_care_coolantOld" text="Jäähdytysneste vanhaa"/>
+        <text name="psa_care_filterClogged" text="Suodatin tukossa"/>
+        <text name="psa_care_filterMissing" text="Ilmansuodatin puuttuu"/>
+        <text name="psa_care_unbalanced" text="Paketit epätasapainossa"/>
+        <text name="psa_care_switchOff" text="Kytke laite ensin pois päältä"/>
+        <text name="psa_care_level" text="Jäähdytysneste: %.1f / %.0f l"/>
+        <text name="psa_care_filterTake" text="Ota ilmansuodatin pois (%.0f %% tukossa)"/>
+        <text name="psa_care_filterInsert" text="Aseta ilmansuodatin"/>
+        <text name="psa_care_filterSize" text="Tarvitsee ilmansuodattimen, koko %s"/>
+        <text name="psa_care_balance" text="Tasapainota akkupaketit"/>
+        <text name="psa_care_balanceRunning" text="Tasapainotetaan, pysy tässä"/>
+        <text name="psa_care_balanceNone" text="Paketit ovat tasapainossa"/>
+        <text name="psa_care_service" text="Huollata kaikki: %s"/>
+        <text name="psa_care_show" text="Näytä kunto"/>
+        <text name="psa_care_serviceNone" text="Ei huollettavaa"/>
+        <text name="psa_care_serviceTitle" text="Korjaamohuolto"/>
+        <text name="psa_care_exactFilter" text="Ilmansuodatin: %.0f %% tukossa"/>
+        <text name="psa_care_exactCoolant" text="Jäähdytysneste: %.1f / %.0f l"/>
+        <text name="psa_care_exactBalance" text="Tasapainotettu %.0f täyttä sykliä sitten"/>
+        <text name="psa_care_exactWear" text="Akkujen lisäkuluminen: %.0f %%"/>
+        <text name="psa_care_jobFilter" text="Uusi ilmansuodatin: %s"/>
+        <text name="psa_care_jobTopUp" text="Lisää jäähdytysnestettä: %s"/>
+        <text name="psa_care_jobChange" text="Vaihda jäähdytysneste: %s"/>
+        <text name="psa_care_jobBalance" text="Tasapainota paketit: %s"/>
+        <text name="psa_care_total" text="Yhteensä: %s"/>
+        <text name="psa_care_noMoney" text="Rahaa ei ole tarpeeksi."/>
+        <text name="psa_switch_on" text="Kytke päälle"/>
+        <text name="psa_switch_off" text="Kytke pois"/>
+        <text name="psa_set_gridMode" text="Muuta verkkolatausta: %s"/>
+        <text name="psa_set_gridLimit" text="Muuta verkkolatauksen rajaa: %d %%"/>
+        <text name="psa_set_sourceLimit" text="Muuta auringon, tuulen ja tuotannon latausrajaa: %d %%"/>
+        <text name="psa_set_reserve" text="Muuta reserviä: %d %%"/>
+        <text name="psa_grid_off" text="pois"/>
+        <text name="psa_grid_night" text="öisin"/>
+        <text name="psa_grid_always" text="milloin vain"/>
+        <text name="psa_info_switch" text="Pääkytkin"/>
+        <text name="psa_info_off" text="Pois"/>
+        <text name="psa_info_grid" text="Lataa verkosta"/>
+        <text name="psa_info_sourceLimit" text="Raja: aurinko, tuuli, tuotanto"/>
+        <text name="psa_info_reserve" text="Reservi"/>
+        <text name="psa_production_store" text="Lataa ensin sähkövarastot"/>
+        <text name="psa_production_sell" text="Myy sähkö suoraan"/>
+        <text name="psa_set_sellOff" text="Myy varastoitua sähköä: pois"/>
+        <text name="psa_set_sell" text="Myy varastoitua sähköä, kun yli %d %%"/>
+        <text name="psa_info_sell" text="Myynti"/>
+        <text name="psa_info_sellAbove" text="Yli %d %%"/>
+        <text name="psa_info_sellNoInverter" text="Yli %d %%, vaatii 350 kW:n invertterin"/>
+        <text name="psa_power_title" text="Sähkö"/>
+        <text name="psa_power_noInverter" text="Hukkaan: ei invertteriä kantamalla"/>
+        <text name="psa_power_noStorage" text="Hukkaan: ei sähkövarastoa, myynti vaatii 350 kW:n invertterin kantamalla"/>
+        <text name="psa_power_tooLarge" text="Hukkaan: varasto on täällä liian suuri ladattavaksi, siihen tarvitaan 350 kW:n invertteri"/>
+        <text name="psa_power_stored" text="Lataa sähkövarastoa"/>
+        <text name="psa_power_storedSold" text="Lataa sähkövarastoa, loput myydään"/>
+        <text name="psa_power_storedLost" text="Lataa sähkövarastoa, loput menee hukkaan ilman 350 kW:n invertteriä kantamalla"/>
+        <text name="psa_power_sold" text="Myydään"/>
+        <text name="psa_waste_noInverter" text="%s: sähköä menee hukkaan. Varastointi vaatii invertterin kantamalla ja myynti 350 kW:n invertterin."/>
+        <text name="psa_waste_noSale" text="%s: osa sähköstä menee hukkaan. Varastoimatta jäävän sähkön voi myydä vain, jos 350 kW:n invertteri on kantamalla."/>
+        <text name="psa_place_noInverter" text="Ei invertteriä kantamalla: sähkö menee hukkaan"/>
+        <text name="psa_station_name" text="Sähköajoneuvojen latausasema"/>
+        <text name="psa_station_function" text="Farm Power Network (ADS): lataa sähköajoneuvoja akkuvarastosta maksutta, kun asema ja varasto ovat kumpikin jonkin invertterin kantamalla. Jos varastoitua sähköä ei ole, asema käyttää verkkosähköä, kun EM-100 tai EM-150 on 100 m:n säteellä. Verkkosähkön laskuttaa ADS."/>
+        <text name="psa_fastCharger_name" text="Pikalaturi 270 kW"/>
+        <text name="psa_fastCharger_function" text="Farm Power Network (ADS): lataa sähköajoneuvoja 5 kertaa nopeammin kuin sähköajoneuvojen latausasema, mutta 5 % sähköstä menetetään. Se käyttää varastoitua sähköä maksutta, kun laturi ja varasto ovat kumpikin jonkin invertterin kantamalla. Jos varastoitua sähköä ei ole, se käyttää verkkosähköä, kun EM-100 tai EM-150 on 100 m:n säteellä. Verkkosähkön laskuttaa ADS."/>
+        <text name="psa_ultraCharger_name" text="Ultrapikalaturi 1080 kW"/>
+        <text name="psa_ultraCharger_function" text="Farm Power Network (ADS): lataa sähköajoneuvoja 20 kertaa nopeammin kuin sähköajoneuvojen latausasema, mutta 10 % sähköstä menetetään. Se käyttää varastoitua sähköä maksutta, kun laturi ja varasto ovat kumpikin jonkin invertterin kantamalla. Jos varastoitua sähköä ei ole, se käyttää verkkosähköä, kun EM-100 tai EM-150 on 100 m:n säteellä. Verkkosähkön laskuttaa ADS."/>
+        <text name="psa_station_noPower" text="Ei virtaa: ei varastoitua sähköä eikä EM-100- tai EM-150-mittaria %d m:n säteellä"/>
+        <text name="psa_station_storage" text="Lataa sähkövarastosta (maksuton)"/>
+        <text name="psa_station_grid" text="Lataa verkosta (ADS laskuttaa)"/>
+        <text name="psa_info_network" text="Kaikki näiden invertterien varastot"/>
+        <text name="psa_category" text="Sähkö"/>
+        <text name="psa_wheel_title" text="Sähköasetukset"/>
+        <text name="psa_wheel_close" text="Sulje"/>
+        <text name="psa_wheel_hint" text="Klikkaus: seuraava, oikea: edellinen"/>
+        <text name="psa_dismantle_ask" text="Irrotetaanko ja pakataanko se?"/>
+        <text name="psa_door_open" text="Avaa ovi"/>
+        <text name="psa_door_close" text="Sulje ovi"/>
+        <text name="psa_pack_insert" text="Aseta akkupaketti"/>
+        <text name="psa_pack_insertAction" text="Aseta akkupaketti"/>
+        <text name="psa_pack_wrongKind" text="Ei sovi: tähän käyvät %d kWh:n paketit"/>
+        <text name="psa_pack_take" text="Ota akkupaketti (%.0f kWh, kunto %.0f %%)"/>
+        <text name="psa_pack_takeWeakest" text="Ota akkupaketti (%.0f kWh, kunto %.0f %%, rajoittaa muita)"/>
+        <text name="psa_shopFull" text="Kaupalla ei ole vapaata tilaa"/>
+        <text name="psa_inventory_contents" text="%d / %d pakettia, %.0f kWh, kunto %.0f %%"/>
+        <text name="psa_reset_loses" text="Säiliössä oleva öljy ja varastoitu sähkö menetetään."/>
+        <text name="psa_inventory_plant" text="Sähköntuotanto"/>
+        <text name="psa_inventory_purpose" text="Sähkövarasto"/>
+        <text name="psa_delivery_install" text="Asenna"/>
+        <text name="psa_delivery_confirm" text="Asenna tähän"/>
+        <text name="psa_delivery_cancel" text="Peruuta asennus"/>
+        <text name="psa_delivery_noRoom" text="Ei mahdu tähän"/>
+        <text name="psa_delivery_needsWrench" text="Ota iskuväännin käteen asennusta varten"/>
+        <text name="psa_delivery_blocked" text="Tähän ei voi asentaa"/>
+        <text name="psa_delivery_otherFarm" text="Tämä kuuluu toiselle tilalle"/>
+        <text name="psa_delivery_notYourLand" text="Maan pitää olla omaasi"/>
+        <text name="psa_delivery_notFlat" text="Maa ei ole tässä tasainen"/>
+        <text name="psa_delivery_snap" text="15°:n askeleet"/>
+        <text name="psa_snap_turnOn" text="Kulman lukitus: päälle"/>
+        <text name="psa_snap_turnOff" text="Kulman lukitus: pois"/>
+        <text name="input_PSA_ROTATE" text="Käännä varastoa"/>
+        <text name="input_PSA_ROTATE_1" text="Käännä varastoa vasemmalle"/>
+        <text name="input_PSA_ROTATE_2" text="Käännä varastoa oikealle"/>
+        <text name="input_PSA_SNAP" text="Lukitse varaston kulma"/>
+        <text name="psa_station_noInverter" text="Ei virtaa: ei invertteriä kantamalla eikä EM-100- tai EM-150-mittaria %d m:n säteellä"/>
+        <text name="psa_info_inverter" text="Invertteri"/>
+        <text name="psa_info_noInverter" text="Ei kantamalla, vain varastoi"/>
+        <text name="psa_inverter_name" text="String-invertteri 100 kW"/>
+        <text name="psa_inverter_function" text="Yhdistää akkukaapit ja akkukontit: ADS-laitteet ja sähköajoneuvojen latausasemat käyttävät varastoitua sähköä, ja tuulivoimalat, aurinkopaneelit ja tuotantolaitokset lataavat varastoa, kun ne ja varasto ovat enintään 100 m:n päässä invertteristä. Se ei voi ladata akkukontteja. Se ei voi myydä: sähkö, joka ei mahdu varastoon, menetetään. Toimitetaan lavalla. Vie rakennuksen luo trukkipiikeillä ja ripusta seinälle jalkaisin."/>
+        <text name="psa_inverter_range" text="Kantama"/>
+        <text name="psa_inverter_link" text="Toistensa kantamalla olevat invertterit toimivat yhtenä verkkona. Sen kantamalla kasvihuoneet saavat vettä, kun verkossa on vesipumppu, 20 kWh tuhatta litraa kohti, ja kun laajennettu sähkönkäyttö on päällä (pelin asetukset), tuotantolaitokset maksavat 90 % käyttökuluistaan varastoidulla sähköllä. Tyhjin käsin voit näyttää sen kantaman renkaana maassa. Yhdistetyt invertterit välittävät varastoidun sähkön ilman hävikkiä. Sähköä tulee myös tilan muista verkoista miltä etäisyydeltä tahansa: se lähetetään sähköverkon kautta, ja matkalla häviää 20 %. Kasvihuoneita varten sähköverkko auttaa, kun varastoitu sähkö ei riitä ja EM-100 tai EM-150 on 100 m:n säteellä pumpusta. Sen laskuttaa ADS."/>
+        <text name="psa_inverter_storage" text="Sähkövarastot sen verkossa"/>
+        <text name="psa_inverter_others" text="Muista verkoista"/>
+        <text name="psa_inverter_none" text="Ei yhtään"/>
+        <text name="psa_info_smallInverter" text="Syöttää sähköä, liian suuri ladattavaksi täällä"/>
+        <text name="psa_inverter_tooLarge" text="Liian suuret ladattaviksi"/>
+        <text name="psa_inverterLarge_name" text="String-invertteri 350 kW"/>
+        <text name="psa_inverterLarge_function" text="Yhdistää akkukaapit ja akkukontit: ADS-laitteet ja sähköajoneuvojen latausasemat käyttävät varastoitua sähköä, ja tuulivoimalat, aurinkopaneelit ja tuotantolaitokset lataavat varastoa, kun ne ja varasto ovat enintään 150 m:n päässä invertteristä. Se myös myy niiden sähköä. Toimitetaan lavalla. Vie paikalleen trukkipiikeillä ja pystytä maahan jalkaisin."/>
+        <text name="psa_hybrid_name" text="Hybridi-invertteri 12 kW"/>
+        <text name="psa_hybrid_function" text="Invertteri 90 kWh:n akkukaapille, se ei voi myydä. Se syöttää sähköä myös suuremmista varastoista, mutta ei voi ladata niitä. Sen kantama on 50 m. Toimitetaan lavalla, seinälle tai jalustalla. Asenna jalkaisin."/>
+        <text name="psa_config_mounting" text="Kiinnitys"/>
+        <text name="psa_mounting_wall" text="Seinälle"/>
+        <text name="psa_mounting_stand" text="Jalustalla"/>
+        <text name="psa_box_water" text="Kasvihuoneiden vesi"/>
+        <text name="psa_box_hasPump" text="Valmis"/>
+        <text name="psa_box_noPower" text="Ei virtaa"/>
+        <text name="psa_box_grid" text="Verkkosähkö"/>
+        <text name="psa_menu_title" text="Farm Power Network"/>
+        <text name="psa_menu_enhanced" text="Laajennettu sähkönkäyttö"/>
+        <text name="psa_menu_enhancedHelp" text="%.0f %% invertterin kantamalla olevien tuotantolaitosten käyttökuluista maksetaan varastoidulla sähköllä rahan sijaan. Minkä varasto ei kata, maksetaan yhä rahalla."/>
+        <text name="psa_menu_ring" text="Näytä invertterin kantama"/>
+        <text name="psa_menu_ringHelp" text="Kuinka kauan rengas invertterin ympärillä näkyy, kun näytät sen kantaman tyhjin käsin. Voit piilottaa sen invertterillä myös aiemmin. Vain sinä näet renkaan."/>
+        <text name="psa_menu_minutes" text="%d minuuttia"/>
+        <text name="psa_ring_show" text="Näytä kantama (%.0f m)"/>
+        <text name="psa_ring_hide" text="Piilota kantama"/>
+        <text name="psa_heizo_function" text="Tuottaa puuhakkeesta tai oljesta 168 kWh sähköä tunnissa, kun kuukausi kestää yhden päivän, ja pidemmissä kuukausissa saman määrän kuukaudessa. Sähkö tuottaa noin 10 % enemmän kuin polttoaineen myynti. Kun molemmat ovat käynnissä, kummastakin syntyy puolet. Aseta sähkö tuotantovalikossa jaettavaksi, niin se täyttää akkukaappeja ja akkukontteja missä tahansa kartalla. Kippaa irtotavara tai pudota olkipaalit takana olevalle ritilälle."/>
+        <text name="psa_usedOil_line" text="Jäteöljy"/>
+        <text name="psa_monitor_name" text="Sähkömonitori EM-150"/>
+        <text name="psa_monitor_function" text="Näyttää ruudullaan tilasi sähkön: paljonko sitä on nyt varastossa, tulee sisään, menee ulos ja myydään, sekä tämän päivän, eilisen ja tämän kuukauden summat. Se laskee kaikki varastot, riippuipa se missä tahansa. Toimitetaan laatikossa, jonka voi kantaa käsin. Ripusta se seinälle jalan. Oven takana MENU siirtyy seuraavaan jaksoon ja RESET palaa tähän päivään. Se myös liittää 100 m:n säteellä olevat latausasemat ja vesipumput sähköverkkoon, kuten EM-100. Myös 100 m:n säteellä olevat kasvihuoneet saavat vettä tällaisesta pumpusta."/>
+        <text name="psa_pump_name" text="Sähköinen vesipumppu VPT 750"/>
+        <text name="psa_pump_function" text="Farm Power Network (ADS): kaivo, joka täyttää säiliövaunuja vedellä 800 litraa sekunnissa, sähköllä rahan sijaan: 10 kWh tuhatta litraa kohti. Se käyttää varastoitua sähköä maksutta, kun kaivo ja varasto ovat kumpikin jonkin invertterin kantamalla. Jos varastoitua sähköä ei ole, se käyttää verkkosähköä, kun EM-100 tai EM-150 on 100 m:n säteellä. Verkkosähkön laskuttaa ADS. Kerran tunnissa se antaa vettä myös kasvihuoneille, jotka ovat sen lähellä olevan invertterin verkossa tai 100 m:n säteellä samasta EM-100- tai EM-150-mittarista."/>
+        <text name="psa_pump_storage" text="Pumppaa varastoidulla sähköllä (maksuton)"/>
+        <text name="psa_pump_grid" text="Pumppaa verkkosähköllä (ADS laskuttaa)"/>
+        <text name="psa_usedOil_function" text="Tuottaa 8 litrasta jäteöljyä 95 kWh sähköä tunnissa, kun kuukausi kestää yhden päivän, ja pidemmissä kuukausissa saman määrän kuukaudessa. Säiliöön mahtuu 946 litraa, ja se täytetään käsin: öljynjakelukärryn pistoolilla, kanisterilla, LP-200-käsipumpulla täyttöaukon vieressä olevasta tynnyristä tai suoraan valutusaltaasta, siirrettävästä valutusaltaasta tai huoltoauton jäteöljyletkusta. Käytettyä jäähdytysnestettä ja sekoittuneita nesteitä ei hyväksytä. Aseta sähkö tuotantovalikossa jaettavaksi, niin se täyttää akkukaappeja ja akkukontteja missä tahansa kartalla."/>
+        <text name="psa_usedOil_install" text="Saapuu kaupasta yhtenä kappaleena: vie paikalleen trukkipiikeillä tai perävaunulla ja asenna jalkaisin. Toimii vasta asennettuna. Tyhjänä 850 kg, säiliö täynnä noin 1,7 t."/>
+        <text name="psa_color_graphite" text="Grafiitti"/>
+        <text name="psa_color_navy" text="Tummansininen"/>
+        <text name="psa_color_olive" text="Oliivi"/>
+        <text name="psa_usedOil_level" text="Jäteöljysäiliö: %.0f / %.0f l"/>
+        <text name="psa_usedOil_pump" text="Pumppaa tynnyristä"/>
+        <text name="psa_usedOil_stop" text="Lopeta pumppaus"/>
+        <text name="psa_delivery_noWall" text="Tähtää lähellä olevaan seinään"/>
+<!-- VARIO V2 off
+        <text name="psa_info_operation" text="Perävaunussa"/>
+        <text name="psa_operation_on" text="Syöttää sähköä"/>
+        <text name="psa_operation_driving" text="Ajossa vain varastoi"/>
+        <text name="psa_skid_vario" text="Se voi myös jäädä lukittuna Fliegl Vario V2:n päälle ja toimii siinä paikallaan seistessä."/>
+VARIO V2 end -->
+        <!-- Farm Power Network shop -->
+        <text name="psa_shop_overview" text="Yleiskuva"/>
+        <text name="psa_shop_inverters" text="Invertterit"/>
+        <text name="psa_shop_productions" text="Tuotannot"/>
+        <text name="psa_shop_today" text="Tänään"/>
+        <text name="psa_shop_yesterday" text="Eilen"/>
+        <text name="psa_shop_month" text="Tässä kuussa"/>
+        <text name="psa_shop_last" text="Viime täysi tunti"/>
+        <text name="psa_shop_stored" text="Varastossa nyt"/>
+        <text name="psa_shop_capacity" text="Kapasiteetti  %s"/>
+        <text name="psa_shop_bought" text="Verkosta  %s"/>
+        <text name="psa_shop_soldDirect" text="Suora myynti  %s"/>
+        <text name="psa_shop_charged" text="Ladattu"/>
+        <text name="psa_shop_used" text="Kulutettu"/>
+        <text name="psa_shop_sold" text="Myyty"/>
+        <text name="psa_shop_where" text="Mihin sähkö menee"/>
+        <text name="psa_shop_destination" text="Kohde"/>
+        <text name="psa_shop_share" text="Osuus"/>
+        <text name="psa_shop_energy" text="Kulutus"/>
+        <text name="psa_shop_charger" text="Latausasemat"/>
+        <text name="psa_shop_ads" text="ADS-laitteet"/>
+        <text name="psa_shop_pump" text="Vesipumppu"/>
+        <text name="psa_shop_irrigation" text="Kasvihuoneiden kastelu"/>
+        <text name="psa_shop_transmission" text="Siirtohäviöt"/>
+        <text name="psa_shop_empty" text="Ei tietoja tältä jaksolta"/>
+        <text name="psa_shop_totalUse" text="Kulutus sähkövarastoista yhteensä   %s"/>
+        <text name="psa_shop_ofTotal" text="%s sähkövarastojen kulutuksesta"/>
+        <text name="psa_shop_partial" text="Aiemmissa summissa on energiaa ajalta ennen tarkkaa mittausta."/>
+        <text name="psa_shop_useNote" text="Sisältää lataus- ja siirtohäviöt. Suoraan verkosta käytetty sähkö ei ole mukana."/>
+        <text name="psa_shop_net" text="Sähkövarastojen tase   %s"/>
+        <text name="psa_shop_batteries" text="Sähkövarastot nyt"/>
+        <text name="psa_shop_reserve" text="Reservi %s"/>
+        <text name="psa_shop_onMap" text="Kartalla"/>
+        <text name="psa_shop_incoming" text="Tuleva sähkö"/>
+        <text name="psa_shop_source" text="Lähde"/>
+        <text name="psa_shop_type" text="Tyyppi"/>
+        <text name="psa_shop_network" text="Verkko"/>
+        <text name="psa_shop_made" text="Tuotettu"/>
+        <text name="psa_shop_direct" text="Suoraan myyty"/>
+        <text name="psa_shop_lost" text="Käyttämättä"/>
+        <text name="psa_shop_distribution" text="Energia tästä lähteestä"/>
+        <text name="psa_shop_solar" text="Aurinko"/>
+        <text name="psa_shop_wind" text="Tuuli"/>
+        <text name="psa_shop_plant" text="Sähköntuotanto"/>
+        <text name="psa_shop_grid" text="ADS-verkkosähkö"/>
+        <text name="psa_shop_purchase" text="Osto verkosta"/>
+        <text name="psa_shop_farm" text="Koko tila"/>
+        <text name="psa_shop_genTotal" text="Tuotettu  %s      Omaa sähköä varastoitu  %s      Ostot verkosta  %s      Käyttämättä  %s"/>
+        <text name="psa_shop_sales" text="Suora myynti  %s      Myynti varastoista  %s"/>
+        <text name="psa_shop_power" text="Teho"/>
+        <text name="psa_shop_networks" text="Verkot  %d"/>
+        <text name="psa_shop_members" text="Verkko %s     Invertterit %d     Sähkövarastot %d"/>
+        <text name="psa_shop_arriving" text="Muista verkoista  %s     Sähkövarastot %d"/>
+        <text name="psa_shop_saleYes" text="Voi myydä ylijäämän"/>
+        <text name="psa_shop_saleNo" text="Verkossa ei ole myyvää invertteriä"/>
+        <text name="psa_shop_usable" text="Käytettävissä nyt  %s     Asetettu reservi  %s"/>
+        <text name="psa_shop_max" text="Suurin invertteri  %d kW"/>
+        <text name="psa_shop_excluded" text="Liian suuret varastot ladattaviksi  %d"/>
+        <text name="psa_shop_legend" text="Oranssi  12 kW / 50 m       Vihreä  100 kW / 100 m       Sininen  350 kW / 150 m"/>
+        <text name="psa_shop_map" text="Tilan kartta"/>
+        <text name="psa_shop_ranges" text="Kantamat"/>
+        <text name="psa_shop_links" text="Linkit"/>
+        <text name="psa_shop_fit" text="Näytä kaikki"/>
+        <text name="psa_shop_focus" text="Keskitä"/>
+        <text name="psa_shop_expand" text="Suurenna"/>
+        <text name="psa_shop_collapse" text="Pienennä"/>
+        <text name="psa_shop_noInverters" text="Ei asennettuja inverttereitä"/>
+        <text name="psa_shop_site" text="Laitos"/>
+        <text name="psa_shop_product" text="Aktiiviset reseptit"/>
+        <text name="psa_shop_status" text="Sähkön tila"/>
+        <text name="psa_shop_draw" text="Tehontarve"/>
+        <text name="psa_shop_speed" text="Tuotantonopeus"/>
+        <text name="psa_shop_normal" text="Normaali"/>
+        <text name="psa_shop_boost" text="Boost"/>
+        <text name="psa_shop_generator" text="Sähköntuottaja"/>
+        <text name="psa_shop_off" text="Laajennettu sähkönkäyttö pois"/>
+        <text name="psa_shop_range" text="Invertterin kantaman ulkopuolella"/>
+        <text name="psa_shop_idle" text="Toimeton"/>
+        <text name="psa_shop_inputs" text="Raaka-aineita puuttuu"/>
+        <text name="psa_shop_outputs" text="Tuotevarasto täynnä"/>
+        <text name="psa_shop_low" text="Liian vähän sähköä yli reservin"/>
+        <text name="psa_shop_switchedOff" text="Sähkövarasto pois päältä"/>
+        <text name="psa_shop_noBattery" text="Ei liitettyä sähkövarastoa"/>
+        <text name="psa_shop_noBilling" text="Sähkön laskutus ei käytettävissä"/>
+        <text name="psa_shop_paused" text="Boost odottaa sähköä"/>
+        <text name="psa_shop_ready" text="Käyttää varastoitua sähköä"/>
+        <text name="psa_shop_active" text="Boost käytössä"/>
+        <text name="psa_shop_prodTotal" text="Laitokset  %d      Boost käytössä  %d      Kulutus varastoista  %s"/>
+        <text name="psa_shop_siteUse" text="Nyt  %s      Jakso  %s"/>
+        <text name="psa_shop_estimate" text="Arvioitu tarve käynnissä"/>
+        <text name="psa_shop_blocked" text="Sähköä tuottavat laitokset eivät voi käyttää Boostia."/>
+        <text name="psa_shop_enableHint" text="Isäntä tai ylläpitäjä voi ottaa laajennetun sähkönkäytön käyttöön kaikille tiloille."/>
+        <text name="psa_shop_permission" text="Tuotantojen hallinta vaatii tilan luvan."/>
+        <text name="psa_shop_boostHint" text="Boost nopeuttaa aktiivisia reseptejä %.0f %% ja kuluttaa tunnissa %.0f× tavallisen määrän sähköä. Sähkön vähetessä se keskeytyy ja jatkuu, kun varastot on ladattu."/>
+        <text name="psa_shop_turnOn" text="Otetaanko laajennettu sähkönkäyttö käyttöön kaikille tiloille? Sopivat tuotannot kattavat käyttökulunsa varastoidulla sähköllä."/>
+        <text name="psa_shop_turnOff" text="Poistetaanko laajennettu sähkönkäyttö käytöstä kaikilta tiloilta ja palautetaanko Boost-laitokset normaaliin nopeuteen?"/>
+        <text name="psa_shop_waiting" text="Luetaan tilan mittareita…"/>
+        <text name="psa_shop_join" text="Liity tilaan nähdäksesi sen sähköverkon."/>
+    </texts>
+</l10n>

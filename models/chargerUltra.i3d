@@ -1,0 +1,65 @@
+<?xml version='1.0' encoding='iso-8859-1'?>
+<i3D xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" name="chargerUltra" version="1.6" xsi:noNamespaceSchemaLocation="http://i3d.giants.ch/schema/i3d-1.6.xsd">
+  <Asset>
+    <Export program="i3dConverter" version="1.0" />
+  </Asset>
+  <Files>
+    <File fileId="1" filename="../textures/charger_diffuse.dds" />
+    <File fileId="2" filename="../textures/charger_specular.dds" />
+    <File fileId="3" filename="$data/shared/default_normal.png" />
+    <File fileId="4" filename="$data/shaders/glowShader.xml" />
+  </Files>
+  <Materials>
+    <Material name="psaCharger" materialId="1">
+      <Texture fileId="1" />
+      <Glossmap fileId="2" />
+    </Material>
+    <Material name="psaChargerLight" materialId="2" diffuseColor="0.5 0.5 0.5 1" customShaderId="4" customShaderVariation="baseMap_colorScale_blink">
+      <CustomParameter name="colorScale" value="0.0 1.0 0.0" />
+      <CustomParameter name="lightControl" value="1.0" />
+      <Normalmap fileId="3" />
+      <Glossmap fileId="2" />
+    </Material>
+    <Material name="psaHelper" materialId="3" />
+  </Materials>
+  <Shapes externalShapesFile="chargerUltra.i3d.shapes">
+  </Shapes>
+  <Scene>
+    <TransformGroup name="chargerUltra" nodeId="10">
+      <TransformGroup name="clearArea" translation="-1 0 -0.9" nodeId="11">
+        <TransformGroup name="clearAreaWidth" translation="0 0 1.8" nodeId="12" />
+        <TransformGroup name="clearAreaHeight" translation="2 0 0" nodeId="13" />
+      </TransformGroup>
+      <TransformGroup name="levelArea" translation="-1.5 0 -1.4" nodeId="14">
+        <TransformGroup name="levelAreaWidth" translation="0 0 2.8" nodeId="15" />
+        <TransformGroup name="levelAreaHeight" translation="3 0 0" nodeId="16" />
+      </TransformGroup>
+      <TransformGroup name="testArea" translation="-1 0 -0.9" nodeId="17">
+        <TransformGroup name="testAreaEnd" translation="2 2.2 1.8" nodeId="18" />
+      </TransformGroup>
+      <TransformGroup name="tipOcclusionArea" translation="-1 0 -0.9" nodeId="19">
+        <TransformGroup name="tipOcclusionAreaEnd" translation="2 0 1.8" nodeId="20" />
+      </TransformGroup>
+      <TransformGroup name="charging" nodeId="21">
+        <Shape name="chargeTrigger" shapeId="5" static="true" trigger="true" collisionFilterGroup="0x20000000" collisionFilterMask="0x40000000" nodeId="22" castsShadows="false" receiveShadows="false" nonRenderable="true" materialIds="3" />
+        <Light name="chargeLight" translation="0 1.18925 1.05419" type="point" color="0 1 0" emitDiffuse="true" emitSpecular="true" range="2" clipDistance="75" nodeId="23" />
+        <TransformGroup name="aiNode" translation="0 0 2.6" rotation="0 90 0" nodeId="24" />
+        <TransformGroup name="hotspotNode" translation="0 0 1.3" nodeId="25" />
+        <TransformGroup name="teleportNode" translation="-1.8 0 1.7" rotation="0 90 0" nodeId="26" />
+      </TransformGroup>
+      <TransformGroup name="charger" nodeId="30">
+        <TransformGroup name="body" lodDistance="0 24 70" clipDistance="250" nodeId="31">
+          <Shape name="body_lod0" shapeId="1" nodeId="32" castsShadows="true" receiveShadows="true" materialIds="1" />
+          <Shape name="body_lod1" shapeId="2" nodeId="33" castsShadows="true" receiveShadows="true" materialIds="1" />
+          <Shape name="body_lod2" shapeId="3" nodeId="34" castsShadows="true" receiveShadows="true" materialIds="1" />
+        </TransformGroup>
+        <Shape name="readyLight" shapeId="4" nodeId="35" castsShadows="false" receiveShadows="true" materialIds="2" clipDistance="150" />
+      </TransformGroup>
+      <TransformGroup name="collisions" nodeId="50">
+        <Shape name="collision1" shapeId="7" static="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" nodeId="51" castsShadows="false" receiveShadows="false" nonRenderable="true" materialIds="3" />
+        <Shape name="collision2" shapeId="8" static="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" nodeId="52" castsShadows="false" receiveShadows="false" nonRenderable="true" materialIds="3" />
+        <Shape name="tipCollision" shapeId="6" static="true" collisionFilterGroup="0x8" collisionFilterMask="0x1" nodeId="60" castsShadows="false" receiveShadows="false" nonRenderable="true" materialIds="3" />
+      </TransformGroup>
+    </TransformGroup>
+  </Scene>
+</i3D>

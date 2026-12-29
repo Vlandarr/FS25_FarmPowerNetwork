@@ -1,0 +1,307 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<l10n>
+    <texts>
+        <text name="psa_pack_name" text="Batteriepack 50 kWh"/>
+        <text name="psa_pack_function" text="Ein 50-kWh-Pack für Batterieschrank oder Batteriecontainer. Ladung und Verschleiß bleiben immer erhalten."/>
+        <text name="psa_packPallet_name" text="Batteriepacks 50 kWh (Palette)"/>
+        <text name="psa_packPallet_function" text="Ein bis drei 50-kWh-Packs, ungeladen geliefert. Einzeln von der Palette nehmen und in einen freien Platz von Batterieschrank oder Batteriecontainer einsetzen."/>
+        <text name="psa_packSmall_name" text="Batteriepack 15 kWh"/>
+        <text name="psa_packSmall_function" text="Ein 15-kWh-Pack für den Batterieschrank mit 90 kWh. Ladung und Verschleiß bleiben immer erhalten."/>
+        <text name="psa_packSmallPallet_name" text="Batteriepacks 15 kWh (Palette)"/>
+        <text name="psa_packSmallPallet_function" text="Ein bis drei 15-kWh-Packs, ungeladen geliefert. Einzeln von der Palette nehmen und in einen freien Platz eines Batterieschranks mit 90 kWh einsetzen. In die größeren Speicher passen sie nicht."/>
+        <text name="psa_cabinet_name" text="Batterieschrank 400 kWh"/>
+        <text name="psa_cabinet_function" text="Speichert Strom aus Wind, Sonne, Heizo-ePower und Used Oil Generator: 8 Packs mit je 50 kWh, ungeladen geliefert. Mit der Gabel zum Platz bringen und zu Fuß aufstellen. Versorgt mit einem Wechselrichter ADS-Geräte und Elektro-Ladestationen. Einmal im Jahr: Luftfilter (Größe S) reinigen, 30 l Kühlmittel prüfen und Batterien ausgleichen."/>
+        <text name="psa_cabinetSmall_name" text="Batterieschrank 90 kWh"/>
+        <text name="psa_cabinetSmall_function" text="Der kleine für den Anfang. Speichert Strom aus Wind, Sonne, Heizo-ePower und Used Oil Generator: 6 Packs mit je 15 kWh, ungeladen geliefert. Mit der Gabel zum Platz bringen und zu Fuß aufstellen. Der Hybrid-Wechselrichter mit 12 kW reicht für ihn. Einmal im Jahr: Luftfilter (Größe S) reinigen, 10 l Kühlmittel prüfen und Batterien ausgleichen."/>
+        <text name="psa_skid_name" text="Batteriecontainer 2 MWh"/>
+        <text name="psa_skid_function" text="Speichert Strom aus Wind, Sonne, Heizo-ePower und Used Oil Generator: 40 Packs mit je 50 kWh, ungeladen geliefert. Zum Platz bringen und zu Fuß aufstellen. Versorgt mit einem Wechselrichter ADS-Geräte und Elektro-Ladestationen. Wind und Sonne laden ihn nur über einen 350-kW-Wechselrichter. Einmal im Jahr: Luftfilter (Größe M) reinigen, 150 l Kühlmittel prüfen und Batterien ausgleichen."/>
+        <text name="psa_config_amount" text="Anzahl"/>
+        <text name="psa_amount_1" text="1 Pack"/>
+        <text name="psa_amount_2" text="2 Packs"/>
+        <text name="psa_amount_3" text="3 Packs"/>
+        <text name="psa_info_packs" text="Batteriepacks"/>
+        <text name="psa_info_stored" text="Gespeichert"/>
+        <text name="psa_info_capacity" text="Kapazität jetzt / neu"/>
+        <text name="psa_info_replace" text="Packs zu ersetzen"/>
+        <text name="psa_info_weakest" text="Pack bremst andere"/>
+        <text name="psa_info_weakestDoor" text="DC %02d, Nr. %d von unten (%.0f %%)"/>
+        <text name="psa_info_weakestPack" text="Nr. %d von unten (%.0f %%)"/>
+        <text name="psa_advice_good" text="Gut"/>
+        <text name="psa_advice_plan" text="Ersatz einplanen"/>
+        <text name="psa_advice_replace" text="Ersetzen"/>
+        <text name="psa_advice_worn" text="Verschlissen"/>
+        <text name="psa_screen_discharged" text="Entladen %s"/>
+        <text name="psa_screen_off" text="Aus"/>
+        <text name="psa_screen_coolantLow" text="Kuehlmittel niedrig"/>
+        <text name="psa_screen_noCoolant" text="Kein Kuehlmittel"/>
+        <text name="psa_screen_coolantOld" text="Kuehlmittel alt"/>
+        <text name="psa_screen_filterClogged" text="Filter verstopft"/>
+        <text name="psa_screen_filterMissing" text="Luftfilter fehlt"/>
+        <text name="psa_screen_unbalanced" text="Packs nicht balanciert"/>
+        <text name="psa_info_health" text="Batteriezustand"/>
+        <text name="psa_info_generators" text="Wind und Sonne, letzte Stunde"/>
+        <text name="psa_care_filter" text="Luftfilter"/>
+        <text name="psa_care_coolant" text="Kühlmittel"/>
+        <text name="psa_care_balancing" text="Balancieren"/>
+        <text name="psa_care_fine" text="in Ordnung"/>
+        <text name="psa_care_due" text="fällig"/>
+        <text name="psa_care_overdue" text="überfällig"/>
+        <text name="psa_care_attention" text="Braucht Pflege"/>
+        <text name="psa_care_wearHigher" text="Altert schnell"/>
+        <text name="psa_care_coolantLow" text="Kühlmittel niedrig"/>
+        <text name="psa_care_noCoolant" text="Kein Kühlmittel"/>
+        <text name="psa_care_coolantOld" text="Kühlmittel alt"/>
+        <text name="psa_care_filterClogged" text="Filter verstopft"/>
+        <text name="psa_care_filterMissing" text="Luftfilter fehlt"/>
+        <text name="psa_care_unbalanced" text="Packs nicht balanciert"/>
+        <text name="psa_care_switchOff" text="Zuerst das Gerät ausschalten"/>
+        <text name="psa_care_level" text="Kühlmittel: %.1f von %.0f l"/>
+        <text name="psa_care_filterTake" text="Luftfilter herausnehmen (%.0f %% verstopft)"/>
+        <text name="psa_care_filterInsert" text="Luftfilter einsetzen"/>
+        <text name="psa_care_filterSize" text="Braucht einen Luftfilter der Größe %s"/>
+        <text name="psa_care_balance" text="Batteriepacks balancieren"/>
+        <text name="psa_care_balanceRunning" text="Balanciert, bitte hier bleiben"/>
+        <text name="psa_care_balanceNone" text="Packs sind balanciert"/>
+        <text name="psa_care_service" text="Alles warten lassen: %s"/>
+        <text name="psa_care_show" text="Zustand anzeigen"/>
+        <text name="psa_care_serviceNone" text="Nichts zu warten"/>
+        <text name="psa_care_serviceTitle" text="Wartung durch die Werkstatt"/>
+        <text name="psa_care_exactFilter" text="Luftfilter: %.0f %% verstopft"/>
+        <text name="psa_care_exactCoolant" text="Kühlmittel: %.1f von %.0f l"/>
+        <text name="psa_care_exactBalance" text="Balanciert vor %.0f vollen Zyklen"/>
+        <text name="psa_care_exactWear" text="Zusätzliche Alterung der Batterien: %.0f %%"/>
+        <text name="psa_care_jobFilter" text="Neuer Luftfilter: %s"/>
+        <text name="psa_care_jobTopUp" text="Kühlmittel nachfüllen: %s"/>
+        <text name="psa_care_jobChange" text="Kühlmittel wechseln: %s"/>
+        <text name="psa_care_jobBalance" text="Packs balancieren: %s"/>
+        <text name="psa_care_total" text="Gesamt: %s"/>
+        <text name="psa_care_noMoney" text="Nicht genug Geld."/>
+        <text name="psa_switch_on" text="Einschalten"/>
+        <text name="psa_switch_off" text="Ausschalten"/>
+        <text name="psa_set_gridMode" text="Laden aus dem Netz ändern: %s"/>
+        <text name="psa_set_gridLimit" text="Ladegrenze für das Netz ändern: %d %%"/>
+        <text name="psa_set_sourceLimit" text="Ladegrenze für Sonne, Wind und Produktionen ändern: %d %%"/>
+        <text name="psa_set_reserve" text="Reserve ändern: %d %%"/>
+        <text name="psa_grid_off" text="aus"/>
+        <text name="psa_grid_night" text="nachts"/>
+        <text name="psa_grid_always" text="jederzeit"/>
+        <text name="psa_info_switch" text="Hauptschalter"/>
+        <text name="psa_info_off" text="Aus"/>
+        <text name="psa_info_grid" text="Lädt aus dem Netz"/>
+        <text name="psa_info_sourceLimit" text="Grenze: Sonne, Wind, Produktionen"/>
+        <text name="psa_info_reserve" text="Reserve"/>
+        <text name="psa_production_store" text="Zuerst Speicher laden"/>
+        <text name="psa_production_sell" text="Strom direkt verkaufen"/>
+        <text name="psa_set_sellOff" text="Gespeicherten Strom verkaufen: aus"/>
+        <text name="psa_set_sell" text="Gespeicherten Strom verkaufen über %d %%"/>
+        <text name="psa_info_sell" text="Verkauf"/>
+        <text name="psa_info_sellAbove" text="Über %d %%"/>
+        <text name="psa_info_sellNoInverter" text="Über %d %%, braucht einen 350-kW-Wechselrichter"/>
+        <text name="psa_power_title" text="Strom"/>
+        <text name="psa_power_noInverter" text="Verloren: kein Wechselrichter in Reichweite"/>
+        <text name="psa_power_noStorage" text="Verloren: hier kein Speicher, Verkauf braucht einen 350-kW-Wechselrichter in Reichweite"/>
+        <text name="psa_power_tooLarge" text="Verloren: Der Speicher ist hier zum Laden zu groß, das braucht einen 350-kW-Wechselrichter"/>
+        <text name="psa_power_stored" text="Lädt Speicher"/>
+        <text name="psa_power_storedSold" text="Lädt Speicher, der Rest wird verkauft"/>
+        <text name="psa_power_storedLost" text="Lädt Speicher, der Rest geht ohne 350-kW-Wechselrichter in Reichweite verloren"/>
+        <text name="psa_power_sold" text="Wird verkauft"/>
+        <text name="psa_waste_noInverter" text="%s: Strom geht verloren. Zum Speichern braucht er einen Wechselrichter in Reichweite, zum Verkaufen einen mit 350 kW."/>
+        <text name="psa_waste_noSale" text="%s: Ein Teil des Stroms geht verloren. Was nicht gespeichert wird, lässt sich nur mit einem 350-kW-Wechselrichter in Reichweite verkaufen."/>
+        <text name="psa_place_noInverter" text="Kein Wechselrichter in Reichweite: Der Strom geht verloren"/>
+        <text name="psa_station_name" text="Elektro-Ladestation"/>
+        <text name="psa_station_function" text="Farm Power Network (ADS): lädt Elektrofahrzeuge kostenlos aus Batteriespeichern, wenn beide einen Wechselrichter in Reichweite haben. Ohne gespeicherten Strom nutzt sie das Netz, wenn ein EM-100 oder EM-150 im Umkreis von 100 m hängt, Abrechnung über ADS."/>
+        <text name="psa_fastCharger_name" text="Schnellladestation 270 kW"/>
+        <text name="psa_fastCharger_function" text="Farm Power Network (ADS): lädt Elektrofahrzeuge 5-mal so schnell wie die Elektro-Ladestation, dabei gehen 5 % des Stroms verloren. Sie nutzt kostenlos gespeicherten Strom, wenn sie und der Speicher jeweils einen Wechselrichter in Reichweite haben. Ohne gespeicherten Strom nutzt sie das Netz, wenn ein EM-100 oder EM-150 im Umkreis von 100 m hängt, Abrechnung über ADS."/>
+        <text name="psa_ultraCharger_name" text="Ultra-Ladestation 1080 kW"/>
+        <text name="psa_ultraCharger_function" text="Farm Power Network (ADS): lädt Elektrofahrzeuge 20-mal so schnell wie die Elektro-Ladestation, dabei gehen 10 % des Stroms verloren. Sie nutzt kostenlos gespeicherten Strom, wenn sie und der Speicher jeweils einen Wechselrichter in Reichweite haben. Ohne gespeicherten Strom nutzt sie das Netz, wenn ein EM-100 oder EM-150 im Umkreis von 100 m hängt, Abrechnung über ADS."/>
+        <text name="psa_station_noPower" text="Kein Strom: kein gespeicherter Strom und kein EM-100 oder EM-150 im Umkreis von %d m"/>
+        <text name="psa_station_storage" text="Lädt aus dem Speicher (kostenlos)"/>
+        <text name="psa_station_grid" text="Lädt aus dem Netz (Abrechnung über ADS)"/>
+        <text name="psa_info_network" text="Alle Speicher an diesen Wechselrichtern"/>
+        <text name="psa_category" text="Strom"/>
+        <text name="psa_wheel_title" text="Stromeinstellungen"/>
+        <text name="psa_wheel_close" text="Schließen"/>
+        <text name="psa_wheel_hint" text="Klick: weiter, Rechtsklick: zurück"/>
+        <text name="psa_dismantle_ask" text="Abbauen und verpacken?"/>
+        <text name="psa_door_open" text="Tür öffnen"/>
+        <text name="psa_door_close" text="Tür schließen"/>
+        <text name="psa_pack_insert" text="Batteriepack einsetzen"/>
+        <text name="psa_pack_insertAction" text="Batteriepack einsetzen"/>
+        <text name="psa_pack_wrongKind" text="Passt nicht: dieser Speicher nimmt Packs mit %d kWh"/>
+        <text name="psa_pack_take" text="Batteriepack nehmen (%.0f kWh, Zustand %.0f %%)"/>
+        <text name="psa_pack_takeWeakest" text="Batteriepack nehmen (%.0f kWh, Zustand %.0f %%, bremst andere)"/>
+        <text name="psa_shopFull" text="Am Shop ist kein Platz frei"/>
+        <text name="psa_inventory_contents" text="%d von %d Packs, %.0f kWh, Zustand %.0f %%"/>
+        <text name="psa_reset_loses" text="Das Öl im Tank und der gespeicherte Strom gehen dabei verloren."/>
+        <text name="psa_inventory_plant" text="Stromerzeugung"/>
+        <text name="psa_inventory_purpose" text="Stromspeicher"/>
+        <text name="psa_delivery_install" text="Installieren"/>
+        <text name="psa_delivery_confirm" text="Hier installieren"/>
+        <text name="psa_delivery_cancel" text="Installation abbrechen"/>
+        <text name="psa_delivery_noRoom" text="Passt hier nicht"/>
+        <text name="psa_delivery_needsWrench" text="Zum Installieren den Schlagschrauber in die Hand nehmen"/>
+        <text name="psa_delivery_blocked" text="Hier ist keine Installation möglich"/>
+        <text name="psa_delivery_otherFarm" text="Das gehört einem anderen Hof"/>
+        <text name="psa_delivery_notYourLand" text="Dieses Land muss dir gehören"/>
+        <text name="psa_delivery_notFlat" text="Der Boden ist hier nicht eben"/>
+        <text name="psa_delivery_snap" text="15°-Schritte"/>
+        <text name="psa_snap_turnOn" text="Winkel einrasten: einschalten"/>
+        <text name="psa_snap_turnOff" text="Winkel einrasten: ausschalten"/>
+        <text name="input_PSA_ROTATE" text="Speicher drehen"/>
+        <text name="input_PSA_ROTATE_1" text="Speicher nach links drehen"/>
+        <text name="input_PSA_ROTATE_2" text="Speicher nach rechts drehen"/>
+        <text name="input_PSA_SNAP" text="Speicherwinkel einrasten"/>
+        <text name="psa_station_noInverter" text="Kein Strom: kein Wechselrichter in Reichweite und kein EM-100 oder EM-150 im Umkreis von %d m"/>
+        <text name="psa_info_inverter" text="Wechselrichter"/>
+        <text name="psa_info_noInverter" text="Keiner in Reichweite, speichert nur"/>
+        <text name="psa_inverter_name" text="String-Wechselrichter 100 kW"/>
+        <text name="psa_inverter_function" text="Verbindet Batterieschränke und Batteriecontainer: ADS-Geräte und Elektro-Ladestationen nutzen gespeicherten Strom, und Windräder, Solaranlagen und Produktionen laden ihn, wenn sie und der Speicher höchstens 100 m vom Wechselrichter entfernt sind. Batteriecontainer laden kann er nicht. Er kann nicht verkaufen: Strom, der nicht in den Speicher passt, geht verloren. Lieferung auf einer Palette. Mit der Gabel zum Gebäude bringen und zu Fuß an eine Wand hängen."/>
+        <text name="psa_inverter_range" text="Reichweite"/>
+        <text name="psa_inverter_link" text="Wechselrichter, die in Reichweite voneinander stehen, arbeiten als ein Netz. In seiner Reichweite bekommen Gewächshäuser Wasser, wenn eine Wasserpumpe im Netz ist, 20 kWh für 1.000 Liter, und mit der erweiterten Stromnutzung (Spieleinstellungen) zahlen Produktionen 90 % ihrer laufenden Kosten mit gespeichertem Strom. Mit leeren Händen lässt sich seine Reichweite als Ring auf dem Boden anzeigen. Verbundene Wechselrichter geben gespeicherten Strom ohne Verlust weiter. Auch aus anderen Netzen des Hofs kommt er an, egal wie weit entfernt: über das Stromnetz geschickt, wobei unterwegs 20 % verloren gehen. Für Gewächshäuser springt das Stromnetz ein, wenn der gespeicherte Strom nicht reicht und ein EM-100 oder EM-150 im Umkreis von 100 m um die Pumpe hängt, Abrechnung über ADS."/>
+        <text name="psa_inverter_storage" text="Speicher in seinem Netz"/>
+        <text name="psa_inverter_others" text="Aus anderen Netzen"/>
+        <text name="psa_inverter_none" text="Keiner"/>
+        <text name="psa_info_smallInverter" text="Liefert Strom, zum Laden hier zu groß"/>
+        <text name="psa_inverter_tooLarge" text="Zum Laden zu groß"/>
+        <text name="psa_inverterLarge_name" text="String-Wechselrichter 350 kW"/>
+        <text name="psa_inverterLarge_function" text="Verbindet Batterieschränke und Batteriecontainer: ADS-Geräte und Elektro-Ladestationen nutzen gespeicherten Strom, und Windräder, Solaranlagen und Produktionen laden ihn, wenn sie und der Speicher höchstens 150 m vom Wechselrichter entfernt sind. Er verkauft auch ihren Strom. Lieferung auf einer Palette. Mit der Gabel zum Platz bringen und zu Fuß auf dem Boden aufstellen."/>
+        <text name="psa_hybrid_name" text="Hybrid-Wechselrichter 12 kW"/>
+        <text name="psa_hybrid_function" text="Wechselrichter für den Batterieschrank mit 90 kWh, verkaufen kann er nicht. Er liefert auch Strom aus größeren Speichern, kann sie aber nicht laden. Er reicht 50 m weit. Lieferung auf einer Palette, für die Wand oder mit Ständer. Zu Fuß montieren."/>
+        <text name="psa_config_mounting" text="Montage"/>
+        <text name="psa_mounting_wall" text="An der Wand"/>
+        <text name="psa_mounting_stand" text="Mit Ständer"/>
+        <text name="psa_box_water" text="Wasser für Gewächshäuser"/>
+        <text name="psa_box_hasPump" text="Bereit"/>
+        <text name="psa_box_noPower" text="Kein Strom"/>
+        <text name="psa_box_grid" text="Netzstrom"/>
+        <text name="psa_menu_title" text="Farm Power Network"/>
+        <text name="psa_menu_enhanced" text="Erweiterte Stromnutzung"/>
+        <text name="psa_menu_enhancedHelp" text="%.0f %% der laufenden Kosten von Produktionen in Reichweite eines Wechselrichters werden mit gespeichertem Strom statt mit Geld bezahlt. Was der Speicher nicht deckt, kostet weiterhin Geld."/>
+        <text name="psa_menu_ring" text="Reichweite der Wechselrichter anzeigen"/>
+        <text name="psa_menu_ringHelp" text="Wie lange der Ring um einen Wechselrichter bleibt, wenn du seine Reichweite mit leeren Händen anzeigst. Am Wechselrichter lässt er sich auch früher ausblenden. Nur du siehst den Ring."/>
+        <text name="psa_menu_minutes" text="%d Minuten"/>
+        <text name="psa_ring_show" text="Reichweite anzeigen (%.0f m)"/>
+        <text name="psa_ring_hide" text="Reichweite ausblenden"/>
+        <text name="psa_heizo_function" text="Macht aus Hackschnitzeln oder Stroh 168 kWh Strom in der Stunde bei Monaten mit einem Tag, bei längeren im Monat gleich viel, etwa 10 % mehr wert als der Verkauf des Brennstoffs. Laufen beide, kommt je die Hälfte daraus. Im Produktionsmenü auf Verteilen gestellt füllt der Strom Batterieschränke und -container auf der ganzen Karte. Loses Material oder Strohballen auf den Rost an der Rückseite geben."/>
+        <text name="psa_usedOil_line" text="Altöl"/>
+        <text name="psa_monitor_name" text="Strommonitor EM-150"/>
+        <text name="psa_monitor_function" text="Zeigt den Strom deines Hofs auf seinem Bildschirm: wie viel gerade gespeichert ist, hereinkommt, hinausgeht und verkauft wird, und die Summen von heute, gestern und diesem Monat. Er zählt alle Speicher, egal wo er hängt. Lieferung in einem Karton, der sich von Hand tragen lässt. Zu Fuß an eine Wand hängen. Hinter der Tür geht MENU zum nächsten Zeitraum und RESET zurück zu heute. Er verbindet auch Ladestationen und Wasserpumpen im Umkreis von 100 m mit dem Netz, wie ein EM-100. Auch Gewächshäuser im Umkreis von 100 m bekommen Wasser von so einer Pumpe."/>
+        <text name="psa_pump_name" text="Elektrische Wasserpumpe VPT 750"/>
+        <text name="psa_pump_function" text="Farm Power Network (ADS): ein Brunnen, der Tankwagen mit Wasser füllt, 800 Liter pro Sekunde, für Strom statt Geld: 10 kWh für 1.000 Liter. Er nutzt kostenlos gespeicherten Strom, wenn er und der Speicher jeweils einen Wechselrichter in Reichweite haben. Ohne gespeicherten Strom nutzt er das Netz, wenn ein EM-100 oder EM-150 im Umkreis von 100 m hängt, Abrechnung über ADS. Einmal pro Stunde gibt er auch Gewächshäusern Wasser, die im Netz eines Wechselrichters bei ihm oder im Umkreis von 100 m um denselben EM-100 oder EM-150 stehen."/>
+        <text name="psa_pump_storage" text="Pumpt mit Strom aus dem Speicher (kostenlos)"/>
+        <text name="psa_pump_grid" text="Pumpt mit Strom aus dem Netz (Abrechnung über ADS)"/>
+        <text name="psa_usedOil_function" text="Macht aus 8 Litern Altöl 95 kWh Strom, in einer Stunde bei Monaten mit einem Tag, bei längeren im Monat gleich viel. Der Tank fasst 946 Liter und wird von Hand gefüllt: mit der Pistole des Ölwagens, mit einem Kanister, mit der Handpumpe LP-200 aus einem Fass neben dem Einfüllstutzen oder direkt aus Ablasswanne, Ablasswagen oder dem Altölschlauch des Servicewagens. Altes Kühlmittel und Gemischtes werden nicht angenommen. Im Produktionsmenü auf Verteilen gestellt füllt der Strom Batterieschränke und -container auf der ganzen Karte."/>
+        <text name="psa_usedOil_install" text="Aus dem Laden kommt er in einem Stück: mit Gabeln oder auf einem Anhänger zum Platz bringen und zu Fuß aufstellen. Er läuft erst, wenn er aufgestellt ist. Leer 850 kg, mit vollem Tank etwa 1,7 t."/>
+        <text name="psa_color_graphite" text="Graphit"/>
+        <text name="psa_color_navy" text="Marineblau"/>
+        <text name="psa_color_olive" text="Oliv"/>
+        <text name="psa_usedOil_level" text="Altöltank: %.0f von %.0f l"/>
+        <text name="psa_usedOil_pump" text="Aus dem Fass pumpen"/>
+        <text name="psa_usedOil_stop" text="Pumpen beenden"/>
+        <text name="psa_delivery_noWall" text="Auf eine Wand in Reichweite zielen"/>
+<!-- VARIO V2 off
+        <text name="psa_info_operation" text="Auf dem Anhänger"/>
+        <text name="psa_operation_on" text="Liefert Strom"/>
+        <text name="psa_operation_driving" text="Speichert nur während der Fahrt"/>
+        <text name="psa_skid_vario" text="Er kann auch verriegelt auf dem Fliegl Vario V2 bleiben und arbeitet dort im Stand."/>
+VARIO V2 end -->
+        <!-- Farm Power Network shop -->
+        <text name="psa_shop_overview" text="Übersicht"/>
+        <text name="psa_shop_inverters" text="Wechselrichter"/>
+        <text name="psa_shop_productions" text="Produktionen"/>
+        <text name="psa_shop_today" text="Heute"/>
+        <text name="psa_shop_yesterday" text="Gestern"/>
+        <text name="psa_shop_month" text="Dieser Monat"/>
+        <text name="psa_shop_last" text="Letzte volle Stunde"/>
+        <text name="psa_shop_stored" text="Aktuell gespeichert"/>
+        <text name="psa_shop_capacity" text="Kapazität  %s"/>
+        <text name="psa_shop_bought" text="Aus dem Netz  %s"/>
+        <text name="psa_shop_soldDirect" text="Direktverkauf  %s"/>
+        <text name="psa_shop_charged" text="Geladen"/>
+        <text name="psa_shop_used" text="Verbraucht"/>
+        <text name="psa_shop_sold" text="Verkauft"/>
+        <text name="psa_shop_where" text="Stromverbrauch nach Ziel"/>
+        <text name="psa_shop_destination" text="Verbraucher"/>
+        <text name="psa_shop_share" text="Anteil"/>
+        <text name="psa_shop_energy" text="Verbrauch"/>
+        <text name="psa_shop_charger" text="Ladestationen"/>
+        <text name="psa_shop_ads" text="ADS-Geräte"/>
+        <text name="psa_shop_pump" text="Wasserpumpe"/>
+        <text name="psa_shop_irrigation" text="Bewässerung der Gewächshäuser"/>
+        <text name="psa_shop_transmission" text="Übertragungsverluste"/>
+        <text name="psa_shop_empty" text="Keine Einträge für diesen Zeitraum"/>
+        <text name="psa_shop_totalUse" text="Gesamtverbrauch aus Speichern   %s"/>
+        <text name="psa_shop_ofTotal" text="%s des Verbrauchs aus Speichern"/>
+        <text name="psa_shop_partial" text="Für frühere Werte fehlen Einzelmessungen."/>
+        <text name="psa_shop_useNote" text="Mit Lade- und Übertragungsverlusten, ohne direkten Netzbezug."/>
+        <text name="psa_shop_net" text="Energiebilanz der Speicher   %s"/>
+        <text name="psa_shop_batteries" text="Aktuelle Batteriespeicher"/>
+        <text name="psa_shop_reserve" text="Reserve %s"/>
+        <text name="psa_shop_onMap" text="Auf der Karte"/>
+        <text name="psa_shop_incoming" text="Eingehender Strom"/>
+        <text name="psa_shop_source" text="Quelle"/>
+        <text name="psa_shop_type" text="Typ"/>
+        <text name="psa_shop_network" text="Netz"/>
+        <text name="psa_shop_made" text="Erzeugt"/>
+        <text name="psa_shop_direct" text="Direkt verkauft"/>
+        <text name="psa_shop_lost" text="Ungenutzt"/>
+        <text name="psa_shop_distribution" text="Energie aus dieser Quelle"/>
+        <text name="psa_shop_solar" text="Solar"/>
+        <text name="psa_shop_wind" text="Wind"/>
+        <text name="psa_shop_plant" text="Stromerzeugung"/>
+        <text name="psa_shop_grid" text="ADS-Netzstrom"/>
+        <text name="psa_shop_purchase" text="Netzbezug"/>
+        <text name="psa_shop_farm" text="Gesamter Hof"/>
+        <text name="psa_shop_genTotal" text="Erzeugt  %s      Eigener Strom gespeichert  %s      Netzbezug  %s      Ungenutzt  %s"/>
+        <text name="psa_shop_sales" text="Direktverkauf  %s      Verkauf aus Speichern  %s"/>
+        <text name="psa_shop_power" text="Leistung"/>
+        <text name="psa_shop_networks" text="Netze  %d"/>
+        <text name="psa_shop_members" text="Netz %s     Wechselrichter %d     Speicher %d"/>
+        <text name="psa_shop_arriving" text="Aus anderen Netzen  %s     Speicher %d"/>
+        <text name="psa_shop_saleYes" text="Überschussverkauf möglich"/>
+        <text name="psa_shop_saleNo" text="Kein Wechselrichter für den Verkauf"/>
+        <text name="psa_shop_usable" text="Verfügbar  %s     Eingestellte Reserve  %s"/>
+        <text name="psa_shop_max" text="Größter Wechselrichter  %d kW"/>
+        <text name="psa_shop_excluded" text="Zum Laden zu große Speicher  %d"/>
+        <text name="psa_shop_legend" text="Orange  12 kW / 50 m       Grün  100 kW / 100 m       Blau  350 kW / 150 m"/>
+        <text name="psa_shop_map" text="Hofkarte"/>
+        <text name="psa_shop_ranges" text="Radien"/>
+        <text name="psa_shop_links" text="Verbindungen"/>
+        <text name="psa_shop_fit" text="Alle zeigen"/>
+        <text name="psa_shop_focus" text="Zentrieren"/>
+        <text name="psa_shop_expand" text="Vergrößern"/>
+        <text name="psa_shop_collapse" text="Verkleinern"/>
+        <text name="psa_shop_noInverters" text="Keine Wechselrichter installiert"/>
+        <text name="psa_shop_site" text="Betrieb"/>
+        <text name="psa_shop_product" text="Aktive Rezepte"/>
+        <text name="psa_shop_status" text="Stromstatus"/>
+        <text name="psa_shop_draw" text="Leistungsbedarf"/>
+        <text name="psa_shop_speed" text="Produktionsgeschwindigkeit"/>
+        <text name="psa_shop_normal" text="Normal"/>
+        <text name="psa_shop_boost" text="Boost"/>
+        <text name="psa_shop_generator" text="Stromerzeuger"/>
+        <text name="psa_shop_off" text="Erweiterte Stromnutzung aus"/>
+        <text name="psa_shop_range" text="Außerhalb der Reichweite"/>
+        <text name="psa_shop_idle" text="Inaktiv"/>
+        <text name="psa_shop_inputs" text="Zutaten fehlen"/>
+        <text name="psa_shop_outputs" text="Ausgangslager voll"/>
+        <text name="psa_shop_low" text="Zu wenig Strom oberhalb der Reserve"/>
+        <text name="psa_shop_switchedOff" text="Speicher ausgeschaltet"/>
+        <text name="psa_shop_noBattery" text="Kein Speicher angeschlossen"/>
+        <text name="psa_shop_noBilling" text="Stromabrechnung nicht möglich"/>
+        <text name="psa_shop_paused" text="Boost wartet auf Strom"/>
+        <text name="psa_shop_ready" text="Strom aus Speicher"/>
+        <text name="psa_shop_active" text="Boost aktiv"/>
+        <text name="psa_shop_prodTotal" text="Betriebe  %d      Mit Boost  %d      Verbrauch  %s"/>
+        <text name="psa_shop_siteUse" text="Aktuell  %s      Zeitraum  %s"/>
+        <text name="psa_shop_estimate" text="Geschätzter Bedarf im Betrieb"/>
+        <text name="psa_shop_blocked" text="Stromerzeuger können Boost nicht nutzen."/>
+        <text name="psa_shop_enableHint" text="Host oder Admin können die erweiterte Stromnutzung für alle Höfe aktivieren."/>
+        <text name="psa_shop_permission" text="Zum Verwalten von Produktionen ist eine Hofberechtigung erforderlich."/>
+        <text name="psa_shop_boostHint" text="Mit Boost laufen aktive Rezepte %.0f %% schneller und verbrauchen pro Stunde das %.0f-Fache an Strom. Bei Strommangel pausiert Boost und läuft weiter, sobald die Speicher geladen sind."/>
+        <text name="psa_shop_turnOn" text="Erweiterte Stromnutzung für alle Höfe aktivieren? Geeignete Betriebe decken Betriebskosten mit gespeichertem Strom."/>
+        <text name="psa_shop_turnOff" text="Erweiterte Stromnutzung für alle Höfe ausschalten und alle Betriebe auf Normal zurücksetzen?"/>
+        <text name="psa_shop_waiting" text="Stromzähler werden abgelesen…"/>
+        <text name="psa_shop_join" text="Tritt einem Hof bei, um sein Stromnetz zu sehen."/>
+    </texts>
+</l10n>

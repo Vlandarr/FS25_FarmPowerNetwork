@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!-- One 50 kWh pack on its own: what comes off a pallet or out of a cabinet or skid.
+     It is carried like an ADS canister. Not in the shop, packs are bought on pallets. -->
+<vehicle type="portableBatteryPack">
+    <storeData>
+        <name>$l10n_psa_pack_name</name>
+        <functions>
+            <function>$l10n_psa_pack_function</function>
+        </functions>
+        <image>store/batteryPack.dds</image>
+        <price>1500</price>
+        <allowLeasing>false</allowLeasing>
+        <canBeSold>true</canBeSold>
+        <showInStore>false</showInStore>
+        <lifetime>240</lifetime>
+        <dailyUpkeep>0</dailyUpkeep>
+        <rotation>0</rotation>
+        <brand>NONE</brand>
+        <category>psaPower</category>
+        <financeCategory>OTHER</financeCategory>
+        <shopHeight>0.25</shopHeight>
+    </storeData>
+
+    <base>
+        <typeDesc>$l10n_psa_pack_name</typeDesc>
+        <filename>models/pack.i3d</filename>
+        <size width="0.8" length="1.02" height="0.23"/>
+        <input allowed="false"/>
+        <supportsPickUp>false</supportsPickUp>
+        <canBeReset>true</canBeReset>
+        <components>
+            <component centerOfMass="0 0.11 0" solverIterationCount="10" mass="330"/>
+        </components>
+    </base>
+
+    <batteryPackHolder kind="loose" numSlots="1">
+        <slot node="visual"/>
+    </batteryPackHolder>
+
+    <tensionBeltObject>
+        <meshNodes>
+            <meshNode node="beltPackage"/>
+        </meshNodes>
+    </tensionBeltObject>
+
+    <i3dMappings>
+        <i3dMapping id="visual" node="0&gt;1"/>
+        <i3dMapping id="beltPackage" node="0&gt;0"/>
+    </i3dMappings>
+</vehicle>

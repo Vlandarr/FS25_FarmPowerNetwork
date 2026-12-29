@@ -1,0 +1,91 @@
+<?xml version='1.0' encoding='iso-8859-1'?>
+<i3D xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" name="usedOilGenerator" version="1.6" xsi:noNamespaceSchemaLocation="http://i3d.giants.ch/schema/i3d-1.6.xsd">
+  <Asset>
+    <Export program="i3dConverter" version="1.0" />
+  </Asset>
+  <Files>
+    <File fileId="1" filename="../textures/oilPrint_diffuse.dds" />
+    <File fileId="2" filename="../textures/matte_specular.dds" />
+    <File fileId="3" filename="$data/shaders/vehicleShader.xml" />
+    <File fileId="4" filename="$data/shared/detailLibrary/metallic/clear_diffuse.dds" />
+    <File fileId="5" filename="$data/shared/default_normal.dds" />
+    <File fileId="6" filename="$data/shared/detailLibrary/metallic/clear_specular.dds" />
+    <File fileId="7" filename="../textures/palette_diffuse.dds" />
+    <File fileId="8" filename="../textures/palette_specular.dds" />
+  </Files>
+  <Materials>
+    <Material name="psaHelper" materialId="1" />
+    <Material name="psaOilPrint" materialId="3" alphaBlending="true">
+      <Texture fileId="1" />
+      <Glossmap fileId="2" />
+    </Material>
+    <Material name="psaPaint" materialId="2" customShaderId="3">
+      <Custommap name="detailDiffuse" fileId="4" />
+      <Custommap name="detailNormal" fileId="5" />
+      <Custommap name="detailSpecular" fileId="6" />
+      <CustomParameter name="colorScale" value="0.0725 0.0886 0.1128" />
+      <CustomParameter name="smoothnessScale" value="0.62" />
+      <CustomParameter name="metalnessScale" value="0" />
+    </Material>
+    <Material name="psaPalette" materialId="4">
+      <Texture fileId="7" />
+      <Glossmap fileId="8" />
+    </Material>
+  </Materials>
+  <Shapes externalShapesFile="usedOilGenerator.i3d.shapes">
+  </Shapes>
+  <Scene>
+    <TransformGroup name="usedOilGenerator" nodeId="31">
+      <Shape name="centerBlockCollision" shapeId="1" static="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" nodeId="32" castsShadows="false" receiveShadows="false" nonRenderable="true" materialIds="1" />
+      <TransformGroup name="clearArea" translation="-1.937 0 -0.857" nodeId="33">
+        <TransformGroup name="clearAreaHeight" translation="0 0 1.715" nodeId="34" />
+        <TransformGroup name="clearAreaWidth" translation="3.874 0 0" nodeId="35" />
+      </TransformGroup>
+      <Shape name="filterCollision" shapeId="2" static="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" nodeId="36" castsShadows="false" receiveShadows="false" nonRenderable="true" materialIds="1" />
+      <Shape name="heaterCollision" shapeId="3" static="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" nodeId="37" castsShadows="false" receiveShadows="false" nonRenderable="true" materialIds="1" />
+      <Shape name="housingPrint" shapeId="5" nodeId="39" castsShadows="false" receiveShadows="false" decalLayer="1" materialIds="3" />
+      <Shape name="infoTrigger" shapeId="8" static="true" trigger="true" collisionFilterGroup="0x20000000" collisionFilterMask="0x100000" nodeId="42" castsShadows="false" receiveShadows="false" nonRenderable="true" materialIds="1" />
+      <TransformGroup name="housing" lodDistance="0 24 70" clipDistance="250" nodeId="73">
+        <Shape name="housing_lod0" shapeId="6" nodeId="40" castsShadows="true" receiveShadows="true" materialIds="2,4" clipDistance="250" />
+        <Shape name="housing_lod1" shapeId="7" nodeId="41" castsShadows="true" receiveShadows="true" materialIds="2,4" clipDistance="250" />
+        <Shape name="housingBox_lod0" shapeId="4" nodeId="38" castsShadows="true" receiveShadows="true" materialIds="2" clipDistance="250" />
+      </TransformGroup>
+      <Shape name="leftEndCollision" shapeId="9" static="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" nodeId="43" castsShadows="false" receiveShadows="false" nonRenderable="true" materialIds="1" />
+      <Shape name="leftFootCollision" shapeId="10" static="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" nodeId="44" castsShadows="false" receiveShadows="false" nonRenderable="true" materialIds="1" />
+      <Shape name="leftPost0Collision" shapeId="11" static="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" nodeId="45" castsShadows="false" receiveShadows="false" nonRenderable="true" materialIds="1" />
+      <Shape name="leftPost1Collision" shapeId="12" static="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" nodeId="46" castsShadows="false" receiveShadows="false" nonRenderable="true" materialIds="1" />
+      <TransformGroup name="levelArea" translation="-2.337 0 -1.257" nodeId="47">
+        <TransformGroup name="levelAreaHeight" translation="0 0 2.515" nodeId="48" />
+        <TransformGroup name="levelAreaWidth" translation="4.674 0 0" nodeId="49" />
+      </TransformGroup>
+      <Shape name="louverCollision" shapeId="13" static="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" nodeId="50" castsShadows="false" receiveShadows="false" nonRenderable="true" materialIds="1" />
+      <Shape name="meteringPumpCollision" shapeId="14" static="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" nodeId="51" castsShadows="false" receiveShadows="false" nonRenderable="true" materialIds="1" />
+      <TransformGroup name="oilCap" lodDistance="0 24 70" clipDistance="80" nodeId="74" translation="1.124 1.102 0.13">
+        <Shape name="oilCap_lod0" shapeId="15" nodeId="52" castsShadows="true" receiveShadows="true" materialIds="4" clipDistance="80" />
+        <Shape name="oilCap_lod1" shapeId="16" nodeId="53" castsShadows="true" receiveShadows="true" materialIds="4" clipDistance="80" />
+        <Shape name="oilCap_lod2" shapeId="17" nodeId="54" castsShadows="true" receiveShadows="true" materialIds="4" clipDistance="80" />
+      </TransformGroup>
+      <TransformGroup name="oilFiller" translation="1.124 1.102 0.13" nodeId="55" />
+      <Shape name="playerTrigger" shapeId="18" static="true" trigger="true" collisionFilterGroup="0x20000000" collisionFilterMask="0x100000" nodeId="56" castsShadows="false" receiveShadows="false" nonRenderable="true" materialIds="1" />
+      <TransformGroup name="playerTriggerMarker" translation="-1.11 0 1.3" nodeId="57" />
+      <Shape name="rightEndCollision" shapeId="19" static="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" nodeId="58" castsShadows="false" receiveShadows="false" nonRenderable="true" materialIds="1" />
+      <Shape name="rightFootCollision" shapeId="20" static="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" nodeId="59" castsShadows="false" receiveShadows="false" nonRenderable="true" materialIds="1" />
+      <Shape name="rightPost0Collision" shapeId="21" static="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" nodeId="60" castsShadows="false" receiveShadows="false" nonRenderable="true" materialIds="1" />
+      <Shape name="rightPost1Collision" shapeId="22" static="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" nodeId="61" castsShadows="false" receiveShadows="false" nonRenderable="true" materialIds="1" />
+      <TransformGroup name="sellingStation" nodeId="62">
+        <Shape name="exactFillRootNode" shapeId="23" kinematic="true" compound="true" collisionFilterGroup="0x40000000" collisionFilterMask="0x20000000" nodeId="63" castsShadows="false" receiveShadows="false" nonRenderable="true" materialIds="1" />
+      </TransformGroup>
+      <TransformGroup name="smoke" translation="1.075 3.035 0.4572" nodeId="64" />
+      <TransformGroup name="soundNode" translation="0 2.9 0" nodeId="65" />
+      <Shape name="tankCollision" shapeId="24" static="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" nodeId="66" castsShadows="false" receiveShadows="false" nonRenderable="true" materialIds="1" />
+      <TransformGroup name="teleportNode" translation="0 0 3" nodeId="67" />
+      <TransformGroup name="testArea" translation="-1.537 0 -0.457" nodeId="68">
+        <TransformGroup name="testAreaEnd" translation="3.074 3.327 0.915" nodeId="69" />
+      </TransformGroup>
+      <TransformGroup name="tipOcclusionArea" translation="-1.537 0 -0.457" nodeId="70">
+        <TransformGroup name="tipOcclusionAreaEnd" translation="3.074 0 0.915" nodeId="71" />
+      </TransformGroup>
+      <Shape name="upperSupportCollision" shapeId="25" static="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" nodeId="72" castsShadows="false" receiveShadows="false" nonRenderable="true" materialIds="1" />
+    </TransformGroup>
+  </Scene>
+</i3D>

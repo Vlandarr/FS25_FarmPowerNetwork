@@ -1,0 +1,67 @@
+<?xml version='1.0' encoding='iso-8859-1'?>
+<i3D xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" name="cabinetTransport" version="1.6" xsi:noNamespaceSchemaLocation="http://i3d.giants.ch/schema/i3d-1.6.xsd">
+  <Asset>
+    <Export program="i3dConverter" version="1.0" />
+  </Asset>
+  <Files>
+    <File fileId="1" filename="../textures/cabinetPrint_diffuse.dds" />
+    <File fileId="2" filename="../textures/matte_specular.dds" />
+    <File fileId="3" filename="../textures/fibreboard_diffuse.dds" />
+    <File fileId="4" filename="../textures/handling_diffuse.dds" />
+    <File fileId="5" filename="../textures/label6_diffuse.dds" />
+    <File fileId="6" filename="../textures/palette_diffuse.dds" />
+    <File fileId="7" filename="../textures/palette_specular.dds" />
+    <File fileId="8" filename="../textures/screenLight_diffuse.dds" />
+    <File fileId="9" filename="../textures/screenLight_specular.dds" />
+    <File fileId="10" filename="../textures/wood_diffuse.dds" />
+  </Files>
+  <Materials>
+    <Material name="psaCabinetPrint" materialId="6" alphaBlending="true">
+      <Texture fileId="1" />
+      <Glossmap fileId="2" />
+    </Material>
+    <Material name="psaFibreboard" materialId="4">
+      <Texture fileId="3" />
+      <Glossmap fileId="2" />
+    </Material>
+    <Material name="psaHandling" materialId="5" alphaBlending="true">
+      <Texture fileId="4" />
+      <Glossmap fileId="2" />
+    </Material>
+    <Material name="psaHelper" materialId="1" />
+    <Material name="psaLabel6" materialId="7">
+      <Texture fileId="5" />
+      <Glossmap fileId="2" />
+    </Material>
+    <Material name="psaPalette" materialId="3">
+      <Texture fileId="6" />
+      <Glossmap fileId="7" />
+    </Material>
+    <Material name="psaScreenLight" materialId="8">
+      <Texture fileId="8" />
+      <Glossmap fileId="9" />
+    </Material>
+    <Material name="psaWood" materialId="2">
+      <Texture fileId="10" />
+      <Glossmap fileId="2" />
+    </Material>
+  </Materials>
+  <Shapes externalShapesFile="cabinetTransport.i3d.shapes">
+  </Shapes>
+  <Scene>
+    <Shape name="cabinetTransportComponent" shapeId="1" dynamic="true" compound="true" collisionFilterGroup="0x10004" collisionFilterMask="0xfe3ffb83" nodeId="20" castsShadows="false" receiveShadows="false" nonRenderable="true" materialIds="1" ccd="true" staticFriction="1" dynamicFriction="1" solverIterationCount="10" clipDistance="300">
+      <Shape name="beltPackage" shapeId="2" nodeId="21" castsShadows="false" receiveShadows="false" nonRenderable="true" materialIds="1" />
+      <Shape name="col_load" shapeId="3" compoundChild="true" collisionFilterGroup="0x10004" collisionFilterMask="0xfe3ffb83" nodeId="22" castsShadows="false" receiveShadows="false" nonRenderable="true" materialIds="1" density="0.001" />
+      <Shape name="dynamicMountTrigger" shapeId="4" kinematic="true" trigger="true" collisionFilterGroup="0x20000000" collisionFilterMask="0x20000" nodeId="23" castsShadows="false" receiveShadows="false" nonRenderable="true" materialIds="1" />
+      <Shape name="floorCollision01" shapeId="5" compoundChild="true" collisionFilterGroup="0x10000" collisionFilterMask="0xfe3dfb83" nodeId="24" castsShadows="false" receiveShadows="false" nonRenderable="true" materialIds="1" density="0.001" staticFriction="1" dynamicFriction="1" />
+      <Shape name="floorCollision02" shapeId="6" compoundChild="true" collisionFilterGroup="0x10000" collisionFilterMask="0xfe3dfb83" nodeId="25" castsShadows="false" receiveShadows="false" nonRenderable="true" materialIds="1" density="0.001" staticFriction="1" dynamicFriction="1" />
+      <TransformGroup name="mountPoint" translation="0 1.25 0.74" nodeId="26" />
+      <Shape name="transportPrint" shapeId="8" nodeId="28" castsShadows="false" receiveShadows="false" decalLayer="1" materialIds="5,6" />
+      <TransformGroup name="transport" lodDistance="0 24 70" clipDistance="250" nodeId="31">
+        <Shape name="transport_lod0" shapeId="9" nodeId="29" castsShadows="true" receiveShadows="true" materialIds="3,2,4,7,8" clipDistance="250" />
+        <Shape name="transport_lod1" shapeId="10" nodeId="30" castsShadows="true" receiveShadows="true" materialIds="3,2,4,7,8" clipDistance="250" />
+        <Shape name="transportBox_lod0" shapeId="7" nodeId="27" castsShadows="true" receiveShadows="true" materialIds="2,3,4" clipDistance="250" />
+      </TransformGroup>
+    </Shape>
+  </Scene>
+</i3D>

@@ -1,0 +1,74 @@
+<?xml version='1.0' encoding='iso-8859-1'?>
+<i3D xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" name="hybridInverterGround" version="1.6" xsi:noNamespaceSchemaLocation="http://i3d.giants.ch/schema/i3d-1.6.xsd">
+  <Asset>
+    <Export program="export_i3d.py" version="1.0" />
+  </Asset>
+  <Files>
+    <File fileId="1" filename="../textures/paletteSmall_diffuse.dds" />
+    <File fileId="2" filename="../textures/paletteSmall_specular.dds" />
+    <File fileId="3" filename="../textures/hybrid_diffuse.dds" />
+    <File fileId="4" filename="../textures/matte_specular.dds" />
+    <File fileId="5" filename="../textures/screenDark_diffuse.dds" />
+    <File fileId="6" filename="../textures/screenDark_specular.dds" />
+    <File fileId="7" filename="../textures/fan_diffuse.dds" />
+    <File fileId="8" filename="../textures/hybrid_specular.dds" />
+  </Files>
+  <Materials>
+    <Material name="psaHelper" materialId="1" />
+    <Material name="psaPaletteSmall" materialId="2">
+      <Texture fileId="1" />
+      <Glossmap fileId="2" />
+    </Material>
+    <Material name="psaHybridPrint" materialId="3">
+      <Texture fileId="3" />
+      <Glossmap fileId="4" />
+    </Material>
+    <Material name="psaScreenDark" materialId="4">
+      <Texture fileId="5" />
+      <Glossmap fileId="6" />
+    </Material>
+    <Material name="psaFan" materialId="5">
+      <Texture fileId="7" />
+      <Glossmap fileId="4" />
+    </Material>
+    <Material name="psaHybridCover" materialId="6">
+      <Texture fileId="3" />
+      <Glossmap fileId="8" />
+    </Material>
+    <Material name="psaLampRed" materialId="7" diffuseColor="1 0.06 0.03 1" emissiveColor="1 0.06 0.03 1" />
+    <Material name="psaLampGreen" materialId="8" diffuseColor="0.05 1 0.25 1" emissiveColor="0.05 1 0.25 1" />
+  </Materials>
+  <Shapes externalShapesFile="hybridInverterGround.i3d.shapes" />
+  <Scene>
+    <TransformGroup name="hybridInverterGround" nodeId="1">
+      <TransformGroup name="clearArea" translation="-0.28 0 -0.34" nodeId="2">
+        <TransformGroup name="clearAreaHeight" translation="0 0 0.68" nodeId="3" />
+        <TransformGroup name="clearAreaWidth" translation="0.56 0 0" nodeId="4" />
+      </TransformGroup>
+      <Shape name="footCollision" shapeId="1" static="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" castsShadows="false" receiveShadows="false" nonRenderable="true" materialIds="1" nodeId="5" />
+      <Shape name="housingPrint" shapeId="3" castsShadows="false" receiveShadows="false" decalLayer="1" materialIds="3" nodeId="7" />
+      <Shape name="infoTrigger" shapeId="6" static="true" trigger="true" collisionFilterGroup="0x20000000" collisionFilterMask="0x100000" castsShadows="false" receiveShadows="false" nonRenderable="true" materialIds="1" nodeId="10" />
+      <TransformGroup name="housing" lodDistance="0 24 70" clipDistance="250" nodeId="24">
+        <Shape name="housing_lod0" shapeId="4" castsShadows="true" receiveShadows="true" materialIds="2,4,5,6" nodeId="8" clipDistance="250" />
+        <Shape name="housing_lod1" shapeId="5" castsShadows="true" receiveShadows="true" materialIds="2,4,5,6" nodeId="9" clipDistance="250" />
+        <Shape name="housingBox_lod0" shapeId="2" castsShadows="true" receiveShadows="true" materialIds="2" nodeId="6" clipDistance="250" />
+      </TransformGroup>
+      <Shape name="inverterCollision" shapeId="7" static="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" castsShadows="false" receiveShadows="false" nonRenderable="true" materialIds="1" nodeId="11" />
+      <Shape name="lampFault" shapeId="8" castsShadows="true" receiveShadows="true" materialIds="7" nodeId="12" clipDistance="40" />
+      <Shape name="lampGrid" shapeId="9" castsShadows="true" receiveShadows="true" materialIds="8" nodeId="13" clipDistance="40" />
+      <Shape name="lampPower" shapeId="10" castsShadows="true" receiveShadows="true" materialIds="8" nodeId="14" clipDistance="40" />
+      <Shape name="lampRun" shapeId="11" castsShadows="true" receiveShadows="true" materialIds="8" nodeId="15" clipDistance="40" />
+      <TransformGroup name="levelArea" translation="-0.28 0 -0.34" nodeId="16">
+        <TransformGroup name="levelAreaHeight" translation="0 0 0.68" nodeId="17" />
+        <TransformGroup name="levelAreaWidth" translation="0.56 0 0" nodeId="18" />
+      </TransformGroup>
+      <Shape name="standCollision" shapeId="12" static="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" castsShadows="false" receiveShadows="false" nonRenderable="true" materialIds="1" nodeId="19" />
+      <TransformGroup name="testArea" translation="-0.18 0 -0.24" nodeId="20">
+        <TransformGroup name="testAreaEnd" translation="0.36 1.48 0.48" nodeId="21" />
+      </TransformGroup>
+      <TransformGroup name="tipOcclusionArea" translation="-0.18 0 -0.24" nodeId="22">
+        <TransformGroup name="tipOcclusionAreaEnd" translation="0.36 0 0.48" nodeId="23" />
+      </TransformGroup>
+    </TransformGroup>
+  </Scene>
+</i3D>

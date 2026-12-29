@@ -1,0 +1,307 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<l10n>
+    <texts>
+        <text name="psa_pack_name" text="Accupakket 50 kWh"/>
+        <text name="psa_pack_function" text="Een pakket van 50 kWh voor een accukast of accucontainer. Het behoudt zijn lading en slijtage, waar het ook heen gaat."/>
+        <text name="psa_packPallet_name" text="Accupakketten 50 kWh (pallet)"/>
+        <text name="psa_packPallet_function" text="Een tot drie pakketten van 50 kWh, ongeladen geleverd. Haal ze een voor een van de pallet en zet ze in een lege plek van een accukast of accucontainer."/>
+        <text name="psa_packSmall_name" text="Accupakket 15 kWh"/>
+        <text name="psa_packSmall_function" text="Een pakket van 15 kWh voor de accukast van 90 kWh. Het behoudt zijn lading en slijtage, waar het ook heen gaat."/>
+        <text name="psa_packSmallPallet_name" text="Accupakketten 15 kWh (pallet)"/>
+        <text name="psa_packSmallPallet_function" text="Een tot drie pakketten van 15 kWh, ongeladen geleverd. Haal ze een voor een van de pallet en zet ze in een lege plek van een accukast van 90 kWh. In de grotere opslag passen ze niet."/>
+        <text name="psa_cabinet_name" text="Accukast 400 kWh"/>
+        <text name="psa_cabinet_function" text="Slaat stroom op uit wind, zon, Heizo-ePower en Used Oil Generator: 8 pakketten van 50 kWh, ongeladen geleverd. Breng de kast met een palletvork naar de plek en plaats hem te voet. Met een omvormer levert hij stroom aan ADS-apparatuur en elektrische laadstations. Eens per jaar moet het luchtfilter (maat S) worden gereinigd, de 30 l koelvloeistof gecontroleerd en moeten de accu's worden gebalanceerd."/>
+        <text name="psa_cabinetSmall_name" text="Accukast 90 kWh"/>
+        <text name="psa_cabinetSmall_function" text="De kleine om mee te beginnen. Slaat stroom op uit wind, zon, Heizo-ePower en Used Oil Generator: 6 pakketten van 15 kWh, ongeladen geleverd. Breng de kast met een palletvork naar de plek en plaats hem te voet. De hybride omvormer van 12 kW is er genoeg voor. Eens per jaar moet het luchtfilter (maat S) worden gereinigd, de 10 l koelvloeistof gecontroleerd en moeten de accu's worden gebalanceerd."/>
+        <text name="psa_skid_name" text="Accucontainer 2 MWh"/>
+        <text name="psa_skid_function" text="Slaat stroom op uit wind, zon, Heizo-ePower en Used Oil Generator: 40 pakketten van 50 kWh, ongeladen geleverd. Breng de container naar de plek en plaats hem te voet. Met een omvormer levert hij stroom aan ADS-apparatuur en elektrische laadstations. Wind en zon laden hem alleen via een omvormer van 350 kW. Eens per jaar moet het luchtfilter (maat M) worden gereinigd, de 150 l koelvloeistof gecontroleerd en moeten de accu's worden gebalanceerd."/>
+        <text name="psa_config_amount" text="Aantal"/>
+        <text name="psa_amount_1" text="1 pakket"/>
+        <text name="psa_amount_2" text="2 pakketten"/>
+        <text name="psa_amount_3" text="3 pakketten"/>
+        <text name="psa_info_packs" text="Accupakketten"/>
+        <text name="psa_info_stored" text="Opgeslagen"/>
+        <text name="psa_info_capacity" text="Capaciteit nu / nieuw"/>
+        <text name="psa_info_replace" text="Te vervangen pakketten"/>
+        <text name="psa_info_weakest" text="Pakket dat de rest afremt"/>
+        <text name="psa_info_weakestDoor" text="DC %02d, nr. %d van onderen (%.0f %%)"/>
+        <text name="psa_info_weakestPack" text="Nr. %d van onderen (%.0f %%)"/>
+        <text name="psa_advice_good" text="Goed"/>
+        <text name="psa_advice_plan" text="Vervanging plannen"/>
+        <text name="psa_advice_replace" text="Vervangen"/>
+        <text name="psa_advice_worn" text="Versleten"/>
+        <text name="psa_screen_discharged" text="Ontladen %s"/>
+        <text name="psa_screen_off" text="Uit"/>
+        <text name="psa_screen_coolantLow" text="Koelvloeistof laag"/>
+        <text name="psa_screen_noCoolant" text="Geen koelvloeistof"/>
+        <text name="psa_screen_coolantOld" text="Koelvloeistof oud"/>
+        <text name="psa_screen_filterClogged" text="Filter verstopt"/>
+        <text name="psa_screen_filterMissing" text="Luchtfilter ontbreekt"/>
+        <text name="psa_screen_unbalanced" text="Pakketten uit balans"/>
+        <text name="psa_info_health" text="Accuconditie"/>
+        <text name="psa_info_generators" text="Wind en zon, laatste uur"/>
+        <text name="psa_care_filter" text="Luchtfilter"/>
+        <text name="psa_care_coolant" text="Koelvloeistof"/>
+        <text name="psa_care_balancing" text="Balanceren"/>
+        <text name="psa_care_fine" text="in orde"/>
+        <text name="psa_care_due" text="nodig"/>
+        <text name="psa_care_overdue" text="over tijd"/>
+        <text name="psa_care_attention" text="Vraagt aandacht"/>
+        <text name="psa_care_wearHigher" text="Meer slijtage"/>
+        <text name="psa_care_coolantLow" text="Koelvloeistof laag"/>
+        <text name="psa_care_noCoolant" text="Geen koelvloeistof"/>
+        <text name="psa_care_coolantOld" text="Koelvloeistof oud"/>
+        <text name="psa_care_filterClogged" text="Filter verstopt"/>
+        <text name="psa_care_filterMissing" text="Luchtfilter ontbreekt"/>
+        <text name="psa_care_unbalanced" text="Pakketten uit balans"/>
+        <text name="psa_care_switchOff" text="Schakel eerst het apparaat uit"/>
+        <text name="psa_care_level" text="Koelvloeistof: %.1f van %.0f l"/>
+        <text name="psa_care_filterTake" text="Luchtfilter uitnemen (%.0f %% verstopt)"/>
+        <text name="psa_care_filterInsert" text="Luchtfilter plaatsen"/>
+        <text name="psa_care_filterSize" text="Heeft een luchtfilter maat %s nodig"/>
+        <text name="psa_care_balance" text="Accupakketten balanceren"/>
+        <text name="psa_care_balanceRunning" text="Balanceren bezig, blijf hier"/>
+        <text name="psa_care_balanceNone" text="Pakketten zijn in balans"/>
+        <text name="psa_care_service" text="Alles onderhouden: %s"/>
+        <text name="psa_care_show" text="Staat tonen"/>
+        <text name="psa_care_serviceNone" text="Geen onderhoud nodig"/>
+        <text name="psa_care_serviceTitle" text="Onderhoud door werkplaats"/>
+        <text name="psa_care_exactFilter" text="Luchtfilter: %.0f %% verstopt"/>
+        <text name="psa_care_exactCoolant" text="Koelvloeistof: %.1f van %.0f l"/>
+        <text name="psa_care_exactBalance" text="%.0f volle cycli geleden gebalanceerd"/>
+        <text name="psa_care_exactWear" text="Extra accuslijtage: %.0f %%"/>
+        <text name="psa_care_jobFilter" text="Nieuw luchtfilter: %s"/>
+        <text name="psa_care_jobTopUp" text="Koelvloeistof bijvullen: %s"/>
+        <text name="psa_care_jobChange" text="Koelvloeistof verversen: %s"/>
+        <text name="psa_care_jobBalance" text="Pakketten balanceren: %s"/>
+        <text name="psa_care_total" text="Totaal: %s"/>
+        <text name="psa_care_noMoney" text="Niet genoeg geld."/>
+        <text name="psa_switch_on" text="Inschakelen"/>
+        <text name="psa_switch_off" text="Uitschakelen"/>
+        <text name="psa_set_gridMode" text="Laden via stroomnet wijzigen: %s"/>
+        <text name="psa_set_gridLimit" text="Laadlimiet stroomnet wijzigen: %d %%"/>
+        <text name="psa_set_sourceLimit" text="Laadlimiet zon, wind en productie wijzigen: %d %%"/>
+        <text name="psa_set_reserve" text="Reserve wijzigen: %d %%"/>
+        <text name="psa_grid_off" text="uit"/>
+        <text name="psa_grid_night" text="'s nachts"/>
+        <text name="psa_grid_always" text="altijd"/>
+        <text name="psa_info_switch" text="Hoofdschakelaar"/>
+        <text name="psa_info_off" text="Uit"/>
+        <text name="psa_info_grid" text="Laadt via het stroomnet"/>
+        <text name="psa_info_sourceLimit" text="Limiet zon, wind, productie"/>
+        <text name="psa_info_reserve" text="Reserve"/>
+        <text name="psa_production_store" text="Eerst opslag laden"/>
+        <text name="psa_production_sell" text="Stroom direct verkopen"/>
+        <text name="psa_set_sellOff" text="Opgeslagen stroom verkopen: uit"/>
+        <text name="psa_set_sell" text="Opgeslagen stroom verkopen boven %d %%"/>
+        <text name="psa_info_sell" text="Verkoop"/>
+        <text name="psa_info_sellAbove" text="Boven %d %%"/>
+        <text name="psa_info_sellNoInverter" text="Boven %d %%, vereist een omvormer van 350 kW"/>
+        <text name="psa_power_title" text="Stroom"/>
+        <text name="psa_power_noInverter" text="Verspild: geen omvormer binnen bereik"/>
+        <text name="psa_power_noStorage" text="Verspild: hier geen opslag, verkopen vereist een omvormer van 350 kW binnen bereik"/>
+        <text name="psa_power_tooLarge" text="Verspild: de opslag hier is te groot om te laden, daarvoor is een omvormer van 350 kW nodig"/>
+        <text name="psa_power_stored" text="Laadt opslag"/>
+        <text name="psa_power_storedSold" text="Laadt opslag, de rest wordt verkocht"/>
+        <text name="psa_power_storedLost" text="Laadt opslag, de rest wordt verspild zonder omvormer van 350 kW binnen bereik"/>
+        <text name="psa_power_sold" text="Verkocht"/>
+        <text name="psa_waste_noInverter" text="%s: er wordt stroom verspild. Voor opslag is een omvormer binnen bereik nodig, voor verkoop een omvormer van 350 kW."/>
+        <text name="psa_waste_noSale" text="%s: een deel van de stroom wordt verspild. Wat niet wordt opgeslagen, kan alleen worden verkocht met een omvormer van 350 kW binnen bereik."/>
+        <text name="psa_place_noInverter" text="Geen omvormer binnen bereik: de stroom wordt verspild"/>
+        <text name="psa_station_name" text="Elektrisch laadstation"/>
+        <text name="psa_station_function" text="Farm Power Network (ADS): laadt elektrische voertuigen gratis op uit de accu-opslag, als laadstation en opslag elk een omvormer binnen bereik hebben. Zonder opgeslagen stroom gebruikt het station het stroomnet als er een EM-100 of EM-150 binnen 100 m hangt; ADS rekent dit af."/>
+        <text name="psa_fastCharger_name" text="Snellader 270 kW"/>
+        <text name="psa_fastCharger_function" text="Farm Power Network (ADS): laadt elektrische voertuigen 5 keer zo snel als het elektrisch laadstation, maar 5 % van de stroom gaat verloren. Hij gebruikt gratis opgeslagen stroom, als lader en opslag elk een omvormer binnen bereik hebben. Zonder opgeslagen stroom gebruikt hij het stroomnet als er een EM-100 of EM-150 binnen 100 m hangt; ADS rekent dit af."/>
+        <text name="psa_ultraCharger_name" text="Ultrasnellader 1080 kW"/>
+        <text name="psa_ultraCharger_function" text="Farm Power Network (ADS): laadt elektrische voertuigen 20 keer zo snel als het elektrisch laadstation, maar 10 % van de stroom gaat verloren. Hij gebruikt gratis opgeslagen stroom, als lader en opslag elk een omvormer binnen bereik hebben. Zonder opgeslagen stroom gebruikt hij het stroomnet als er een EM-100 of EM-150 binnen 100 m hangt; ADS rekent dit af."/>
+        <text name="psa_station_noPower" text="Geen stroom: niets opgeslagen en geen EM-100 of EM-150 binnen %d m"/>
+        <text name="psa_station_storage" text="Laadt uit opslag (gratis)"/>
+        <text name="psa_station_grid" text="Laadt via het stroomnet (afrekening via ADS)"/>
+        <text name="psa_info_network" text="Alle opslag bij deze omvormers"/>
+        <text name="psa_category" text="Stroom"/>
+        <text name="psa_wheel_title" text="Stroominstellingen"/>
+        <text name="psa_wheel_close" text="Sluiten"/>
+        <text name="psa_wheel_hint" text="Klik: volgende, rechtsklik: terug"/>
+        <text name="psa_dismantle_ask" text="Demonteren en inpakken?"/>
+        <text name="psa_door_open" text="Deur openen"/>
+        <text name="psa_door_close" text="Deur sluiten"/>
+        <text name="psa_pack_insert" text="Accupakket plaatsen"/>
+        <text name="psa_pack_insertAction" text="Accupakket plaatsen"/>
+        <text name="psa_pack_wrongKind" text="Past niet: hier horen pakketten van %d kWh in"/>
+        <text name="psa_pack_take" text="Accupakket pakken (%.0f kWh, conditie %.0f %%)"/>
+        <text name="psa_pack_takeWeakest" text="Accupakket pakken (%.0f kWh, conditie %.0f %%, remt de rest af)"/>
+        <text name="psa_shopFull" text="Geen vrije ruimte bij de winkel"/>
+        <text name="psa_inventory_contents" text="%d van %d pakketten, %.0f kWh, conditie %.0f %%"/>
+        <text name="psa_reset_loses" text="De olie in de tank en de opgeslagen stroom gaan verloren."/>
+        <text name="psa_inventory_plant" text="Stroomopwekking"/>
+        <text name="psa_inventory_purpose" text="Stroomopslag"/>
+        <text name="psa_delivery_install" text="Plaatsen"/>
+        <text name="psa_delivery_confirm" text="Hier plaatsen"/>
+        <text name="psa_delivery_cancel" text="Plaatsing annuleren"/>
+        <text name="psa_delivery_noRoom" text="Past hier niet"/>
+        <text name="psa_delivery_needsWrench" text="Pak de slagmoersleutel om dit te plaatsen"/>
+        <text name="psa_delivery_blocked" text="Kan hier niet worden geplaatst"/>
+        <text name="psa_delivery_otherFarm" text="Dit is van een andere boerderij"/>
+        <text name="psa_delivery_notYourLand" text="Deze grond moet van jou zijn"/>
+        <text name="psa_delivery_notFlat" text="De grond is hier niet vlak"/>
+        <text name="psa_delivery_snap" text="Stappen van 15°"/>
+        <text name="psa_snap_turnOn" text="Hoek vastklikken: inschakelen"/>
+        <text name="psa_snap_turnOff" text="Hoek vastklikken: uitschakelen"/>
+        <text name="input_PSA_ROTATE" text="Opslag draaien"/>
+        <text name="input_PSA_ROTATE_1" text="Opslag naar links draaien"/>
+        <text name="input_PSA_ROTATE_2" text="Opslag naar rechts draaien"/>
+        <text name="input_PSA_SNAP" text="Hoek van opslag vastklikken"/>
+        <text name="psa_station_noInverter" text="Geen stroom: geen omvormer binnen bereik en geen EM-100 of EM-150 binnen %d m"/>
+        <text name="psa_info_inverter" text="Omvormer"/>
+        <text name="psa_info_noInverter" text="Geen binnen bereik, slaat alleen op"/>
+        <text name="psa_inverter_name" text="Stringomvormer 100 kW"/>
+        <text name="psa_inverter_function" text="Verbindt accukasten en accucontainers: ADS-apparatuur en elektrische laadstations gebruiken opgeslagen stroom, en windturbines, zonnepanelen en productiebedrijven laden de opslag, als zij en de opslag binnen 100 m van de omvormer staan. Accucontainers laden kan hij niet. Hij kan niet verkopen: stroom die niet meer in de opslag past, gaat verloren. Geleverd op een pallet. Breng hem met een palletvork naar een gebouw en hang hem te voet aan een muur."/>
+        <text name="psa_inverter_range" text="Bereik"/>
+        <text name="psa_inverter_link" text="Omvormers die binnen elkaars bereik staan, werken als één netwerk. Binnen zijn bereik krijgen kassen water als er een waterpomp in het netwerk is, 20 kWh voor 1.000 liter, en met uitgebreid stroomgebruik (spelinstellingen) betalen producties 90 % van hun bedrijfskosten met opgeslagen stroom. Met lege handen kun je zijn bereik als een ring op de grond tonen. Verbonden omvormers geven opgeslagen stroom zonder verlies door. Ook uit andere netwerken van de boerderij komt stroom aan, op elke afstand: verstuurd via het stroomnet, waarbij onderweg 20 % verloren gaat. Voor kassen springt het stroomnet bij als er te weinig opgeslagen stroom is en er een EM-100 of EM-150 binnen 100 m van de pomp hangt; ADS rekent dit af."/>
+        <text name="psa_inverter_storage" text="Opslag in zijn netwerk"/>
+        <text name="psa_inverter_others" text="Uit andere netwerken"/>
+        <text name="psa_inverter_none" text="Geen"/>
+        <text name="psa_info_smallInverter" text="Levert stroom, te groot om hier te laden"/>
+        <text name="psa_inverter_tooLarge" text="Te groot om te laden"/>
+        <text name="psa_inverterLarge_name" text="Stringomvormer 350 kW"/>
+        <text name="psa_inverterLarge_function" text="Verbindt accukasten en accucontainers: ADS-apparatuur en elektrische laadstations gebruiken opgeslagen stroom, en windturbines, zonnepanelen en productiebedrijven laden de opslag, als zij en de opslag binnen 150 m van de omvormer staan. Hij verkoopt hun stroom ook. Geleverd op een pallet. Breng hem met een palletvork naar de plek en zet hem te voet op de grond neer."/>
+        <text name="psa_hybrid_name" text="Hybride omvormer 12 kW"/>
+        <text name="psa_hybrid_function" text="Omvormer voor de accukast van 90 kWh, verkopen kan hij niet. Hij levert ook stroom uit grotere opslag, maar kan die niet laden. Zijn bereik is 50 m. Geleverd op een pallet, voor aan de muur of met een standaard. Plaats hem te voet."/>
+        <text name="psa_config_mounting" text="Montage"/>
+        <text name="psa_mounting_wall" text="Aan de muur"/>
+        <text name="psa_mounting_stand" text="Met standaard"/>
+        <text name="psa_box_water" text="Water voor kassen"/>
+        <text name="psa_box_hasPump" text="Klaar"/>
+        <text name="psa_box_noPower" text="Geen stroom"/>
+        <text name="psa_box_grid" text="Netstroom"/>
+        <text name="psa_menu_title" text="Farm Power Network"/>
+        <text name="psa_menu_enhanced" text="Uitgebreid stroomgebruik"/>
+        <text name="psa_menu_enhancedHelp" text="%.0f %% van de bedrijfskosten van producties binnen het bereik van een omvormer wordt met opgeslagen stroom betaald in plaats van met geld. Wat de opslag niet dekt, kost nog steeds geld."/>
+        <text name="psa_menu_ring" text="Bereik van omvormers tonen"/>
+        <text name="psa_menu_ringHelp" text="Hoe lang de ring rond een omvormer blijft als je met lege handen zijn bereik toont. Je kunt hem bij de omvormer ook eerder verbergen. Alleen jij ziet de ring."/>
+        <text name="psa_menu_minutes" text="%d minuten"/>
+        <text name="psa_ring_show" text="Bereik tonen (%.0f m)"/>
+        <text name="psa_ring_hide" text="Bereik verbergen"/>
+        <text name="psa_heizo_function" text="Maakt 168 kWh elektrische lading per uur bij maanden van één dag, en evenveel per maand bij langere maanden, uit houtsnippers of stro. Dat is ongeveer 10 % meer waard dan de brandstof verkopen. Als beide draaien, komt uit elk de helft. Zet de elektriciteit in het productiemenu op distribueren om accukasten en accucontainers overal op de kaart te vullen. Stort los materiaal of leg strobalen op het rooster aan de achterkant."/>
+        <text name="psa_usedOil_line" text="Afgewerkte olie"/>
+        <text name="psa_monitor_name" text="Stroommonitor EM-150"/>
+        <text name="psa_monitor_function" text="Toont de stroom van je boerderij op zijn scherm: hoeveel er nu is opgeslagen, binnenkomt, uitgaat en wordt verkocht, en de totalen van vandaag, gisteren en deze maand. Hij telt alle opslag, waar hij ook hangt. Geleverd in een doos die je met de hand kunt dragen. Hang hem te voet aan een muur. Achter de deur gaat MENU naar de volgende periode en RESET terug naar vandaag. Hij verbindt ook laadstations en waterpompen binnen 100 m met het stroomnet, net als een EM-100. Ook kassen binnen 100 m krijgen water van zo'n pomp."/>
+        <text name="psa_pump_name" text="Elektrische waterpomp VPT 750"/>
+        <text name="psa_pump_function" text="Farm Power Network (ADS): een put die tankwagens met water vult, 800 liter per seconde, voor stroom in plaats van geld: 10 kWh voor 1.000 liter. Hij gebruikt gratis opgeslagen stroom, als put en opslag elk een omvormer binnen bereik hebben. Zonder opgeslagen stroom gebruikt hij het stroomnet als er een EM-100 of EM-150 binnen 100 m hangt; ADS rekent dit af. Eén keer per uur geeft hij ook water aan kassen in het netwerk van een omvormer in de buurt, of binnen 100 m van dezelfde EM-100 of EM-150."/>
+        <text name="psa_pump_storage" text="Pompt met opgeslagen stroom (gratis)"/>
+        <text name="psa_pump_grid" text="Pompt met stroom van het net (afrekening via ADS)"/>
+        <text name="psa_usedOil_function" text="Maakt 95 kWh elektrische lading uit 8 liter afgewerkte olie, in een uur bij maanden van één dag en evenveel per maand bij langere maanden. De tank bevat 946 liter en wordt met de hand gevuld: met het pistool van de olieverdeelwagen, met een jerrycan, met de handpomp LP-200 uit een vat naast de vulopening, of rechtstreeks uit een opvangbak, een verrijdbare opvangbak of de afvalslang van een servicewagen. Gebruikte koelvloeistof en gemengde vloeistoffen worden niet geaccepteerd. Zet de elektriciteit in het productiemenu op distribueren om accukasten en accucontainers overal op de kaart te vullen."/>
+        <text name="psa_usedOil_install" text="Hij komt in één stuk uit de winkel: breng hem met een palletvork of op een aanhanger naar de plek en plaats hem te voet. Hij werkt zodra hij is geplaatst. Leeg 850 kg, met volle tank ongeveer 1,7 t."/>
+        <text name="psa_color_graphite" text="Grafiet"/>
+        <text name="psa_color_navy" text="Marineblauw"/>
+        <text name="psa_color_olive" text="Olijfgroen"/>
+        <text name="psa_usedOil_level" text="Tank afgewerkte olie: %.0f van %.0f l"/>
+        <text name="psa_usedOil_pump" text="Uit het vat pompen"/>
+        <text name="psa_usedOil_stop" text="Stoppen met pompen"/>
+        <text name="psa_delivery_noWall" text="Richt op een muur binnen bereik"/>
+<!-- VARIO V2 off
+        <text name="psa_info_operation" text="Op de aanhanger"/>
+        <text name="psa_operation_on" text="Levert stroom"/>
+        <text name="psa_operation_driving" text="Slaat tijdens het rijden alleen op"/>
+        <text name="psa_skid_vario" text="Hij kan ook vergrendeld op een Fliegl Vario V2 blijven staan en werkt daar zolang die stilstaat."/>
+VARIO V2 end -->
+        <!-- Farm Power Network shop -->
+        <text name="psa_shop_overview" text="Overzicht"/>
+        <text name="psa_shop_inverters" text="Omvormers"/>
+        <text name="psa_shop_productions" text="Producties"/>
+        <text name="psa_shop_today" text="Vandaag"/>
+        <text name="psa_shop_yesterday" text="Gisteren"/>
+        <text name="psa_shop_month" text="Deze maand"/>
+        <text name="psa_shop_last" text="Laatste volle uur"/>
+        <text name="psa_shop_stored" text="Nu opgeslagen"/>
+        <text name="psa_shop_capacity" text="Capaciteit  %s"/>
+        <text name="psa_shop_bought" text="Van het stroomnet  %s"/>
+        <text name="psa_shop_soldDirect" text="Directe verkoop  %s"/>
+        <text name="psa_shop_charged" text="Geladen"/>
+        <text name="psa_shop_used" text="Verbruikt"/>
+        <text name="psa_shop_sold" text="Verkocht"/>
+        <text name="psa_shop_where" text="Waar de stroom heen gaat"/>
+        <text name="psa_shop_destination" text="Bestemming"/>
+        <text name="psa_shop_share" text="Aandeel"/>
+        <text name="psa_shop_energy" text="Verbruik"/>
+        <text name="psa_shop_charger" text="Laadstations"/>
+        <text name="psa_shop_ads" text="ADS-apparatuur"/>
+        <text name="psa_shop_pump" text="Waterpomp"/>
+        <text name="psa_shop_irrigation" text="Bewatering van kassen"/>
+        <text name="psa_shop_transmission" text="Transportverlies"/>
+        <text name="psa_shop_empty" text="Geen gegevens voor deze periode"/>
+        <text name="psa_shop_totalUse" text="Totaal verbruik uit opslag   %s"/>
+        <text name="psa_shop_ofTotal" text="%s van het verbruik uit opslag"/>
+        <text name="psa_shop_partial" text="Eerdere totalen bevatten stroom van vóór de gedetailleerde meting."/>
+        <text name="psa_shop_useNote" text="Inclusief laad- en transportverliezen. Direct gebruikte netstroom telt niet mee."/>
+        <text name="psa_shop_net" text="Saldo van de opslag   %s"/>
+        <text name="psa_shop_batteries" text="Stroomopslag nu"/>
+        <text name="psa_shop_reserve" text="Reserve %s"/>
+        <text name="psa_shop_onMap" text="Op de kaart"/>
+        <text name="psa_shop_incoming" text="Binnenkomende stroom"/>
+        <text name="psa_shop_source" text="Bron"/>
+        <text name="psa_shop_type" text="Soort"/>
+        <text name="psa_shop_network" text="Netwerk"/>
+        <text name="psa_shop_made" text="Opgewekt"/>
+        <text name="psa_shop_direct" text="Direct verkocht"/>
+        <text name="psa_shop_lost" text="Ongebruikt"/>
+        <text name="psa_shop_distribution" text="Stroom uit deze bron"/>
+        <text name="psa_shop_solar" text="Zon"/>
+        <text name="psa_shop_wind" text="Wind"/>
+        <text name="psa_shop_plant" text="Stroomopwekking"/>
+        <text name="psa_shop_grid" text="ADS-netstroom"/>
+        <text name="psa_shop_purchase" text="Inkoop van het net"/>
+        <text name="psa_shop_farm" text="Hele boerderij"/>
+        <text name="psa_shop_genTotal" text="Opgewekt  %s      Eigen stroom opgeslagen  %s      Inkoop van het net  %s      Ongebruikt  %s"/>
+        <text name="psa_shop_sales" text="Directe verkoop  %s      Verkoop uit opslag  %s"/>
+        <text name="psa_shop_power" text="Vermogen"/>
+        <text name="psa_shop_networks" text="Netwerken  %d"/>
+        <text name="psa_shop_members" text="Netwerk %s     Omvormers %d     Opslageenheden %d"/>
+        <text name="psa_shop_arriving" text="Uit andere netwerken  %s     Opslageenheden %d"/>
+        <text name="psa_shop_saleYes" text="Kan overtollige stroom verkopen"/>
+        <text name="psa_shop_saleNo" text="Geen omvormer voor verkoop in dit netwerk"/>
+        <text name="psa_shop_usable" text="Nu beschikbaar  %s     Ingestelde reserve  %s"/>
+        <text name="psa_shop_max" text="Grootste omvormer  %d kW"/>
+        <text name="psa_shop_excluded" text="Opslag te groot om te laden  %d"/>
+        <text name="psa_shop_legend" text="Oranje  12 kW / 50 m       Groen  100 kW / 100 m       Blauw  350 kW / 150 m"/>
+        <text name="psa_shop_map" text="Kaart van de boerderij"/>
+        <text name="psa_shop_ranges" text="Bereik"/>
+        <text name="psa_shop_links" text="Links"/>
+        <text name="psa_shop_fit" text="Alles tonen"/>
+        <text name="psa_shop_focus" text="Centreren"/>
+        <text name="psa_shop_expand" text="Vergroten"/>
+        <text name="psa_shop_collapse" text="Verkleinen"/>
+        <text name="psa_shop_noInverters" text="Geen omvormers geplaatst"/>
+        <text name="psa_shop_site" text="Bedrijf"/>
+        <text name="psa_shop_product" text="Actieve recepten"/>
+        <text name="psa_shop_status" text="Stroomstatus"/>
+        <text name="psa_shop_draw" text="Huidig verbruik"/>
+        <text name="psa_shop_speed" text="Productiesnelheid"/>
+        <text name="psa_shop_normal" text="Normaal"/>
+        <text name="psa_shop_boost" text="Boost"/>
+        <text name="psa_shop_generator" text="Stroomopwekker"/>
+        <text name="psa_shop_off" text="Uitgebreid stroomgebruik uit"/>
+        <text name="psa_shop_range" text="Buiten bereik van een omvormer"/>
+        <text name="psa_shop_idle" text="Inactief"/>
+        <text name="psa_shop_inputs" text="Ingrediënten ontbreken"/>
+        <text name="psa_shop_outputs" text="Uitvoeropslag vol"/>
+        <text name="psa_shop_low" text="Te weinig stroom boven de reserve"/>
+        <text name="psa_shop_switchedOff" text="Opslag uitgeschakeld"/>
+        <text name="psa_shop_noBattery" text="Geen opslag aangesloten"/>
+        <text name="psa_shop_noBilling" text="Stroomafrekening niet mogelijk"/>
+        <text name="psa_shop_paused" text="Boost wacht op stroom"/>
+        <text name="psa_shop_ready" text="Gebruikt opgeslagen stroom"/>
+        <text name="psa_shop_active" text="Boost actief"/>
+        <text name="psa_shop_prodTotal" text="Bedrijven  %d      Met Boost  %d      Verbruik uit opslag  %s"/>
+        <text name="psa_shop_siteUse" text="Nu  %s      Periode  %s"/>
+        <text name="psa_shop_estimate" text="Geschat verbruik tijdens bedrijf"/>
+        <text name="psa_shop_blocked" text="Bedrijven die stroom opwekken kunnen Boost niet gebruiken."/>
+        <text name="psa_shop_enableHint" text="Een host of beheerder kan uitgebreid stroomgebruik voor alle boerderijen inschakelen."/>
+        <text name="psa_shop_permission" text="Voor het beheren van producties is toestemming van de boerderij nodig."/>
+        <text name="psa_shop_boostHint" text="Met Boost lopen actieve recepten %.0f %% sneller bij %.0f× het normale stroomverbruik per uur. Bij te weinig stroom pauzeert Boost en gaat verder zodra de opslag is bijgeladen."/>
+        <text name="psa_shop_turnOn" text="Uitgebreid stroomgebruik voor alle boerderijen inschakelen? Geschikte producties betalen hun bedrijfskosten met opgeslagen stroom."/>
+        <text name="psa_shop_turnOff" text="Uitgebreid stroomgebruik voor alle boerderijen uitschakelen en producties met Boost terugzetten op Normaal?"/>
+        <text name="psa_shop_waiting" text="Meters van de boerderij worden gelezen…"/>
+        <text name="psa_shop_join" text="Sluit je aan bij een boerderij om haar stroomnetwerk te zien."/>
+    </texts>
+</l10n>

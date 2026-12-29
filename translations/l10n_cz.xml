@@ -1,0 +1,307 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<l10n>
+    <texts>
+        <text name="psa_pack_name" text="Bateriový modul 50 kWh"/>
+        <text name="psa_pack_function" text="Modul 50 kWh do bateriové skříně nebo bateriového kontejneru. Nabití i opotřebení si zachová, ať ho dáte kamkoli."/>
+        <text name="psa_packPallet_name" text="Bateriové moduly 50 kWh (paleta)"/>
+        <text name="psa_packPallet_function" text="Jeden až tři moduly 50 kWh, dodávané nenabité. Berte je z palety po jednom a vkládejte je na volná místa v bateriové skříni nebo kontejneru."/>
+        <text name="psa_packSmall_name" text="Bateriový modul 15 kWh"/>
+        <text name="psa_packSmall_function" text="Modul 15 kWh do bateriové skříně 90 kWh. Nabití i opotřebení si zachová, ať ho dáte kamkoli."/>
+        <text name="psa_packSmallPallet_name" text="Bateriové moduly 15 kWh (paleta)"/>
+        <text name="psa_packSmallPallet_function" text="Jeden až tři moduly 15 kWh, dodávané nenabité. Berte je z palety po jednom a vkládejte je na volná místa v bateriové skříni 90 kWh. Do větších úložišť se nehodí."/>
+        <text name="psa_cabinet_name" text="Bateriová skříň 400 kWh"/>
+        <text name="psa_cabinet_function" text="Ukládá elektřinu z větru, slunce, Heizo-ePower a Used Oil Generator: 8 modulů po 50 kWh, dodávaných nenabitých. Dovezte ji na místo na vidlích a nainstalujte ji pěšky. Se střídačem napájí vybavení ADS a dobíjecí stanice pro elektromobily. Jednou ročně je třeba vyčistit vzduchový filtr (velikost S), zkontrolovat 30 l chladicí kapaliny a vyvážit baterie."/>
+        <text name="psa_cabinetSmall_name" text="Bateriová skříň 90 kWh"/>
+        <text name="psa_cabinetSmall_function" text="Malá skříň pro začátek. Ukládá elektřinu z větru, slunce, Heizo-ePower a Used Oil Generator: 6 modulů po 15 kWh, dodávaných nenabitých. Dovezte ji na místo na vidlích a nainstalujte ji pěšky. Stačí pro ni hybridní střídač 12 kW. Jednou ročně je třeba vyčistit vzduchový filtr (velikost S), zkontrolovat 10 l chladicí kapaliny a vyvážit baterie."/>
+        <text name="psa_skid_name" text="Bateriový kontejner 2 MWh"/>
+        <text name="psa_skid_function" text="Ukládá elektřinu z větru, slunce, Heizo-ePower a Used Oil Generator: 40 modulů po 50 kWh, dodávaných nenabitých. Dovezte ho na místo a nainstalujte ho pěšky. Se střídačem napájí vybavení ADS a dobíjecí stanice pro elektromobily. Vítr a slunce ho nabíjejí jen přes střídač 350 kW. Jednou ročně je třeba vyčistit vzduchový filtr (velikost M), zkontrolovat 150 l chladicí kapaliny a vyvážit baterie."/>
+        <text name="psa_config_amount" text="Množství"/>
+        <text name="psa_amount_1" text="1 modul"/>
+        <text name="psa_amount_2" text="2 moduly"/>
+        <text name="psa_amount_3" text="3 moduly"/>
+        <text name="psa_info_packs" text="Bateriové moduly"/>
+        <text name="psa_info_stored" text="Uloženo"/>
+        <text name="psa_info_capacity" text="Kapacita nyní / nová"/>
+        <text name="psa_info_replace" text="Moduly k výměně"/>
+        <text name="psa_info_weakest" text="Modul omezující ostatní"/>
+        <text name="psa_info_weakestDoor" text="DC %02d, č. %d zdola (%.0f %%)"/>
+        <text name="psa_info_weakestPack" text="Č. %d zdola (%.0f %%)"/>
+        <text name="psa_advice_good" text="Dobrý"/>
+        <text name="psa_advice_plan" text="Naplánovat výměnu"/>
+        <text name="psa_advice_replace" text="Vyměnit"/>
+        <text name="psa_advice_worn" text="Opotřebený"/>
+        <text name="psa_screen_discharged" text="Vybito %s"/>
+        <text name="psa_screen_off" text="Vypnuto"/>
+        <text name="psa_screen_coolantLow" text="Malo chladici kapaliny"/>
+        <text name="psa_screen_noCoolant" text="Bez chladici kapaliny"/>
+        <text name="psa_screen_coolantOld" text="Stara kapalina"/>
+        <text name="psa_screen_filterClogged" text="Zaneseny filtr"/>
+        <text name="psa_screen_filterMissing" text="Chybi vzduchovy filtr"/>
+        <text name="psa_screen_unbalanced" text="Moduly nevyvazene"/>
+        <text name="psa_info_health" text="Kondice baterií"/>
+        <text name="psa_info_generators" text="Vítr a slunce, poslední hodina"/>
+        <text name="psa_care_filter" text="Vzduchový filtr"/>
+        <text name="psa_care_coolant" text="Chladicí kapalina"/>
+        <text name="psa_care_balancing" text="Vyvážení"/>
+        <text name="psa_care_fine" text="v pořádku"/>
+        <text name="psa_care_due" text="na řadě"/>
+        <text name="psa_care_overdue" text="po termínu"/>
+        <text name="psa_care_attention" text="Nutná údržba"/>
+        <text name="psa_care_wearHigher" text="Rychle stárnou"/>
+        <text name="psa_care_coolantLow" text="Málo chladicí kapaliny"/>
+        <text name="psa_care_noCoolant" text="Bez chladicí kapaliny"/>
+        <text name="psa_care_coolantOld" text="Stará kapalina"/>
+        <text name="psa_care_filterClogged" text="Zanesený filtr"/>
+        <text name="psa_care_filterMissing" text="Chybí vzduchový filtr"/>
+        <text name="psa_care_unbalanced" text="Moduly nevyvážené"/>
+        <text name="psa_care_switchOff" text="Nejprve zařízení vypněte"/>
+        <text name="psa_care_level" text="Chladicí kapalina: %.1f z %.0f l"/>
+        <text name="psa_care_filterTake" text="Vyjmout vzduchový filtr (zanesený %.0f %%)"/>
+        <text name="psa_care_filterInsert" text="Vložit vzduchový filtr"/>
+        <text name="psa_care_filterSize" text="Potřebuje vzduchový filtr velikosti %s"/>
+        <text name="psa_care_balance" text="Vyvážit bateriové moduly"/>
+        <text name="psa_care_balanceRunning" text="Vyvažuje se, zůstaňte zde"/>
+        <text name="psa_care_balanceNone" text="Moduly jsou vyvážené"/>
+        <text name="psa_care_service" text="Kompletní servis: %s"/>
+        <text name="psa_care_show" text="Zobrazit stav"/>
+        <text name="psa_care_serviceNone" text="Servis není potřeba"/>
+        <text name="psa_care_serviceTitle" text="Servis v dílně"/>
+        <text name="psa_care_exactFilter" text="Vzduchový filtr: zanesený %.0f %%"/>
+        <text name="psa_care_exactCoolant" text="Chladicí kapalina: %.1f z %.0f l"/>
+        <text name="psa_care_exactBalance" text="Vyváženo před %.0f plnými cykly"/>
+        <text name="psa_care_exactWear" text="Zvýšené opotřebení baterií: %.0f %%"/>
+        <text name="psa_care_jobFilter" text="Nový vzduchový filtr: %s"/>
+        <text name="psa_care_jobTopUp" text="Dolít chladicí kapalinu: %s"/>
+        <text name="psa_care_jobChange" text="Vyměnit chladicí kapalinu: %s"/>
+        <text name="psa_care_jobBalance" text="Vyvážit moduly: %s"/>
+        <text name="psa_care_total" text="Celkem: %s"/>
+        <text name="psa_care_noMoney" text="Nedostatek peněz."/>
+        <text name="psa_switch_on" text="Zapnout"/>
+        <text name="psa_switch_off" text="Vypnout"/>
+        <text name="psa_set_gridMode" text="Změnit nabíjení ze sítě: %s"/>
+        <text name="psa_set_gridLimit" text="Změnit limit nabíjení ze sítě: %d %%"/>
+        <text name="psa_set_sourceLimit" text="Změnit limit nabíjení ze slunce, větru a výroby: %d %%"/>
+        <text name="psa_set_reserve" text="Změnit rezervu: %d %%"/>
+        <text name="psa_grid_off" text="vypnuto"/>
+        <text name="psa_grid_night" text="v noci"/>
+        <text name="psa_grid_always" text="kdykoli"/>
+        <text name="psa_info_switch" text="Hlavní vypínač"/>
+        <text name="psa_info_off" text="Vypnuto"/>
+        <text name="psa_info_grid" text="Nabíjení ze sítě"/>
+        <text name="psa_info_sourceLimit" text="Limit: slunce, vítr, výroba"/>
+        <text name="psa_info_reserve" text="Rezerva"/>
+        <text name="psa_production_store" text="Nejprve nabít úložiště"/>
+        <text name="psa_production_sell" text="Prodávat elektřinu přímo"/>
+        <text name="psa_set_sellOff" text="Prodej uložené elektřiny: vypnuto"/>
+        <text name="psa_set_sell" text="Prodej uložené elektřiny nad %d %%"/>
+        <text name="psa_info_sell" text="Prodej"/>
+        <text name="psa_info_sellAbove" text="Nad %d %%"/>
+        <text name="psa_info_sellNoInverter" text="Nad %d %%, potřebuje střídač 350 kW"/>
+        <text name="psa_power_title" text="Elektřina"/>
+        <text name="psa_power_noInverter" text="Přichází nazmar: v dosahu není střídač"/>
+        <text name="psa_power_noStorage" text="Přichází nazmar: není tu úložiště a prodej vyžaduje střídač 350 kW v dosahu"/>
+        <text name="psa_power_tooLarge" text="Přichází nazmar: úložiště je zde na nabíjení příliš velké, je potřeba střídač 350 kW"/>
+        <text name="psa_power_stored" text="Nabíjí úložiště"/>
+        <text name="psa_power_storedSold" text="Nabíjí úložiště, zbytek se prodá"/>
+        <text name="psa_power_storedLost" text="Nabíjí úložiště, zbytek přijde nazmar bez střídače 350 kW v dosahu"/>
+        <text name="psa_power_sold" text="Prodává se"/>
+        <text name="psa_waste_noInverter" text="%s: elektřina přichází nazmar. K uložení je potřeba střídač v dosahu, k prodeji střídač 350 kW."/>
+        <text name="psa_waste_noSale" text="%s: část elektřiny přichází nazmar. Co se neuloží, lze prodat jen se střídačem 350 kW v dosahu."/>
+        <text name="psa_place_noInverter" text="V dosahu není střídač: elektřina přijde nazmar"/>
+        <text name="psa_station_name" text="Dobíjecí stanice pro elektromobily"/>
+        <text name="psa_station_function" text="Farm Power Network (ADS): zdarma nabíjí elektrická vozidla z bateriového úložiště, pokud jsou stanice i úložiště každé v dosahu některého střídače. Bez uložené elektřiny odebírá ze sítě, je-li do 100 m EM-100 nebo EM-150, a spotřebu účtuje ADS."/>
+        <text name="psa_fastCharger_name" text="Rychlonabíječka 270 kW"/>
+        <text name="psa_fastCharger_function" text="Farm Power Network (ADS): nabíjí elektrická vozidla 5krát rychleji než dobíjecí stanice pro elektromobily, 5 % elektřiny se ale ztratí. Uloženou elektřinu využívá zdarma, pokud jsou nabíječka i úložiště každé v dosahu některého střídače. Bez uložené elektřiny odebírá ze sítě, je-li do 100 m EM-100 nebo EM-150, a spotřebu účtuje ADS."/>
+        <text name="psa_ultraCharger_name" text="Ultrarychlá nabíječka 1080 kW"/>
+        <text name="psa_ultraCharger_function" text="Farm Power Network (ADS): nabíjí elektrická vozidla 20krát rychleji než dobíjecí stanice pro elektromobily, 10 % elektřiny se ale ztratí. Uloženou elektřinu využívá zdarma, pokud jsou nabíječka i úložiště každé v dosahu některého střídače. Bez uložené elektřiny odebírá ze sítě, je-li do 100 m EM-100 nebo EM-150, a spotřebu účtuje ADS."/>
+        <text name="psa_station_noPower" text="Bez napájení: žádná uložená elektřina a do %d m není EM-100 ani EM-150"/>
+        <text name="psa_station_storage" text="Nabíjení z úložiště (zdarma)"/>
+        <text name="psa_station_grid" text="Nabíjení ze sítě (účtuje ADS)"/>
+        <text name="psa_info_network" text="Všechna úložiště u těchto střídačů"/>
+        <text name="psa_category" text="Elektřina"/>
+        <text name="psa_wheel_title" text="Nastavení elektřiny"/>
+        <text name="psa_wheel_close" text="Zavřít"/>
+        <text name="psa_wheel_hint" text="Klik: další, pravý klik: zpět"/>
+        <text name="psa_dismantle_ask" text="Demontovat a zabalit?"/>
+        <text name="psa_door_open" text="Otevřít dveře"/>
+        <text name="psa_door_close" text="Zavřít dveře"/>
+        <text name="psa_pack_insert" text="Vložit bateriový modul"/>
+        <text name="psa_pack_insertAction" text="Vložit bateriový modul"/>
+        <text name="psa_pack_wrongKind" text="Nehodí se: sem patří moduly %d kWh"/>
+        <text name="psa_pack_take" text="Vzít bateriový modul (%.0f kWh, kondice %.0f %%)"/>
+        <text name="psa_pack_takeWeakest" text="Vzít bateriový modul (%.0f kWh, kondice %.0f %%, omezuje ostatní)"/>
+        <text name="psa_shopFull" text="U obchodu není volné místo"/>
+        <text name="psa_inventory_contents" text="Moduly: %d z %d, %.0f kWh, kondice %.0f %%"/>
+        <text name="psa_reset_loses" text="Olej v nádrži a uložená elektřina se ztratí."/>
+        <text name="psa_inventory_plant" text="Výroba elektřiny"/>
+        <text name="psa_inventory_purpose" text="Úložiště elektřiny"/>
+        <text name="psa_delivery_install" text="Nainstalovat"/>
+        <text name="psa_delivery_confirm" text="Nainstalovat sem"/>
+        <text name="psa_delivery_cancel" text="Zrušit instalaci"/>
+        <text name="psa_delivery_noRoom" text="Sem se nevejde"/>
+        <text name="psa_delivery_needsWrench" text="K instalaci si vezměte rázový utahovák"/>
+        <text name="psa_delivery_blocked" text="Tady to nelze nainstalovat"/>
+        <text name="psa_delivery_otherFarm" text="Tohle patří jiné farmě"/>
+        <text name="psa_delivery_notYourLand" text="Tento pozemek musíte vlastnit"/>
+        <text name="psa_delivery_notFlat" text="Zem tu není rovná"/>
+        <text name="psa_delivery_snap" text="Po 15°"/>
+        <text name="psa_snap_turnOn" text="Přichytávání úhlu: zapnout"/>
+        <text name="psa_snap_turnOff" text="Přichytávání úhlu: vypnout"/>
+        <text name="input_PSA_ROTATE" text="Otočit úložiště"/>
+        <text name="input_PSA_ROTATE_1" text="Otočit úložiště doleva"/>
+        <text name="input_PSA_ROTATE_2" text="Otočit úložiště doprava"/>
+        <text name="input_PSA_SNAP" text="Přichytávání úhlu úložiště"/>
+        <text name="psa_station_noInverter" text="Bez napájení: v dosahu není střídač a do %d m není EM-100 ani EM-150"/>
+        <text name="psa_info_inverter" text="Střídač"/>
+        <text name="psa_info_noInverter" text="V dosahu žádný, pouze ukládá"/>
+        <text name="psa_inverter_name" text="Stringový střídač 100 kW"/>
+        <text name="psa_inverter_function" text="Propojuje bateriové skříně a bateriové kontejnery: vybavení ADS a dobíjecí stanice využívají uloženou elektřinu a větrné turbíny, solární panely a výrobny úložiště nabíjejí, pokud jsou ony i úložiště do 100 m od střídače. Bateriové kontejnery nabíjet nemůže. Nemůže prodávat: elektřina, která se do úložiště nevejde, přijde nazmar. Dodává se na paletě. Dovezte ho na vidlích k budově a pěšky ho pověste na stěnu."/>
+        <text name="psa_inverter_range" text="Dosah"/>
+        <text name="psa_inverter_link" text="Střídače, které jsou ve vzájemném dosahu, fungují jako jedna síť. V jeho dosahu dostávají skleníky vodu, je-li v síti vodní čerpadlo, 20 kWh na 1 000 litrů, a s rozšířeným využitím elektřiny (nastavení hry) platí výrobny 90 % provozních nákladů uloženou elektřinou. S prázdnýma rukama můžete jeho dosah zobrazit jako kruh na zemi. Propojené střídače předávají uloženou elektřinu beze ztrát. Dorazí i z jiných sítí farmy, na jakoukoli vzdálenost: posílá se přes veřejnou síť a cestou se ztratí 20 %. U skleníků vypomůže veřejná síť, když uložená elektřina nestačí a do 100 m od čerpadla je EM-100 nebo EM-150; účtuje ADS."/>
+        <text name="psa_inverter_storage" text="Úložiště v jeho síti"/>
+        <text name="psa_inverter_others" text="Z jiných sítí"/>
+        <text name="psa_inverter_none" text="Žádné"/>
+        <text name="psa_info_smallInverter" text="Dodává elektřinu, na nabíjení zde příliš velké"/>
+        <text name="psa_inverter_tooLarge" text="Příliš velká na nabíjení"/>
+        <text name="psa_inverterLarge_name" text="Stringový střídač 350 kW"/>
+        <text name="psa_inverterLarge_function" text="Propojuje bateriové skříně a bateriové kontejnery: vybavení ADS a dobíjecí stanice využívají uloženou elektřinu a větrné turbíny, solární panely a výrobny úložiště nabíjejí, pokud jsou ony i úložiště do 150 m od střídače. Jejich elektřinu také prodává. Dodává se na paletě. Dovezte ho na vidlích na místo a pěšky ho postavte na zem."/>
+        <text name="psa_hybrid_name" text="Hybridní střídač 12 kW"/>
+        <text name="psa_hybrid_function" text="Střídač pro bateriovou skříň 90 kWh, prodávat nemůže. Dodává elektřinu i z větších úložišť, ale nabíjet je nemůže. Má dosah 50 m. Dodává se na paletě, na stěnu nebo se stojanem. Nainstalujte ho pěšky."/>
+        <text name="psa_config_mounting" text="Montáž"/>
+        <text name="psa_mounting_wall" text="Na stěnu"/>
+        <text name="psa_mounting_stand" text="Se stojanem"/>
+        <text name="psa_box_water" text="Voda pro skleníky"/>
+        <text name="psa_box_hasPump" text="Připraveno"/>
+        <text name="psa_box_noPower" text="Bez proudu"/>
+        <text name="psa_box_grid" text="Ze sítě"/>
+        <text name="psa_menu_title" text="Farm Power Network"/>
+        <text name="psa_menu_enhanced" text="Rozšířené využití elektřiny"/>
+        <text name="psa_menu_enhancedHelp" text="%.0f %% provozních nákladů výroben v dosahu střídače se platí uloženou elektřinou místo peněz. Co úložiště nepokryje, se dál platí penězi."/>
+        <text name="psa_menu_ring" text="Zobrazit dosah střídače po dobu"/>
+        <text name="psa_menu_ringHelp" text="Jak dlouho zůstane kruh kolem střídače, když s prázdnýma rukama zobrazíte jeho dosah. U střídače ho můžete skrýt i dříve. Kruh vidíte jen vy."/>
+        <text name="psa_menu_minutes" text="%d min"/>
+        <text name="psa_ring_show" text="Zobrazit dosah (%.0f m)"/>
+        <text name="psa_ring_hide" text="Skrýt dosah"/>
+        <text name="psa_heizo_function" text="Vyrábí z dřevní štěpky nebo slámy 168 kWh elektřiny za hodinu při jednodenních měsících, při delších stejné množství za měsíc. Elektřina má asi o 10 % vyšší hodnotu než prodej paliva. Když běží obě linky, každá dodá polovinu. V nabídce výroby nastavte u elektřiny distribuci a budou se nabíjet bateriové skříně a kontejnery kdekoli na mapě. Sypký materiál nebo balíky slámy vysypte či shoďte na rošt vzadu."/>
+        <text name="psa_usedOil_line" text="Upotřebený olej"/>
+        <text name="psa_monitor_name" text="Monitor elektřiny EM-150"/>
+        <text name="psa_monitor_function" text="Ukazuje na obrazovce elektřinu vaší farmy: kolik je jí právě uloženo, kolik přichází, odchází a prodává se, a součty za dnešek, včerejšek a tento měsíc. Počítá všechna úložiště, ať visí kdekoli. Dodává se v kartonu, který se dá nést v rukou. Pověste ho pěšky na zeď. Za dvířky přejde MENU na další období a RESET zpět na dnešek. Také připojuje nabíjecí stanice a vodní čerpadla do 100 m k síti, stejně jako EM-100. Vodu z takového čerpadla dostávají i skleníky do 100 m od něj."/>
+        <text name="psa_pump_name" text="Elektrické vodní čerpadlo VPT 750"/>
+        <text name="psa_pump_function" text="Farm Power Network (ADS): studna, která plní cisterny vodou, 800 litrů za sekundu, za elektřinu místo peněz: 10 kWh na 1 000 litrů. Uloženou elektřinu využívá zdarma, pokud jsou studna i úložiště každé v dosahu některého střídače. Bez uložené elektřiny odebírá ze sítě, je-li do 100 m EM-100 nebo EM-150, a spotřebu účtuje ADS. Jednou za hodinu dává vodu i skleníkům v síti střídače, který je poblízku, nebo do 100 m od stejného EM-100 nebo EM-150."/>
+        <text name="psa_pump_storage" text="Čerpání elektřinou z úložiště (zdarma)"/>
+        <text name="psa_pump_grid" text="Čerpání elektřinou ze sítě (účtuje ADS)"/>
+        <text name="psa_usedOil_function" text="Vyrábí 95 kWh elektřiny z 8 litrů upotřebeného oleje: za hodinu při jednodenních měsících, při delších stejné množství za měsíc. Nádrž pojme 946 litrů a plní se ručně: pistolí pojízdného výdejníku oleje, kanystrem, ruční pumpou LP-200 ze sudu vedle plnicího hrdla nebo přímo z přenosné či pojízdné vypouštěcí vany nebo hadicí na upotřebený olej ze servisního vozu. Použitou chladicí kapalinu a směsi nepřijímá. V nabídce výroby nastavte u elektřiny distribuci a budou se nabíjet bateriové skříně a kontejnery kdekoli na mapě."/>
+        <text name="psa_usedOil_install" text="Z obchodu dorazí vcelku: dovezte ho na místo na vidlích nebo na přívěsu a nainstalujte ho pěšky. Funguje až po instalaci. Prázdný váží 850 kg, s plnou nádrží asi 1,7 t."/>
+        <text name="psa_color_graphite" text="Grafitová"/>
+        <text name="psa_color_navy" text="Tmavě modrá"/>
+        <text name="psa_color_olive" text="Olivová"/>
+        <text name="psa_usedOil_level" text="Upotřebený olej: %.0f z %.0f l"/>
+        <text name="psa_usedOil_pump" text="Čerpat ze sudu"/>
+        <text name="psa_usedOil_stop" text="Zastavit čerpání"/>
+        <text name="psa_delivery_noWall" text="Namiřte na stěnu v dosahu"/>
+<!-- VARIO V2 off
+        <text name="psa_info_operation" text="Na přívěsu"/>
+        <text name="psa_operation_on" text="Dodává elektřinu"/>
+        <text name="psa_operation_driving" text="Za jízdy pouze ukládá"/>
+        <text name="psa_skid_vario" text="Může také zůstat zajištěný na Fliegl Vario V2 a funguje tam, když vozidlo stojí."/>
+VARIO V2 end -->
+        <!-- Farm Power Network shop -->
+        <text name="psa_shop_overview" text="Přehled"/>
+        <text name="psa_shop_inverters" text="Střídače"/>
+        <text name="psa_shop_productions" text="Výroby"/>
+        <text name="psa_shop_today" text="Dnes"/>
+        <text name="psa_shop_yesterday" text="Včera"/>
+        <text name="psa_shop_month" text="Tento měsíc"/>
+        <text name="psa_shop_last" text="Poslední celá hodina"/>
+        <text name="psa_shop_stored" text="Nyní uloženo"/>
+        <text name="psa_shop_capacity" text="Kapacita  %s"/>
+        <text name="psa_shop_bought" text="Ze sítě  %s"/>
+        <text name="psa_shop_soldDirect" text="Přímý prodej  %s"/>
+        <text name="psa_shop_charged" text="Nabito"/>
+        <text name="psa_shop_used" text="Spotřebováno"/>
+        <text name="psa_shop_sold" text="Prodáno"/>
+        <text name="psa_shop_where" text="Kam elektřina putuje"/>
+        <text name="psa_shop_destination" text="Spotřebič"/>
+        <text name="psa_shop_share" text="Podíl"/>
+        <text name="psa_shop_energy" text="Spotřeba"/>
+        <text name="psa_shop_charger" text="Dobíjecí stanice"/>
+        <text name="psa_shop_ads" text="Vybavení ADS"/>
+        <text name="psa_shop_pump" text="Vodní čerpadlo"/>
+        <text name="psa_shop_irrigation" text="Zavlažování skleníků"/>
+        <text name="psa_shop_transmission" text="Ztráty přenosem"/>
+        <text name="psa_shop_empty" text="Pro toto období nejsou údaje"/>
+        <text name="psa_shop_totalUse" text="Celková spotřeba z úložišť   %s"/>
+        <text name="psa_shop_ofTotal" text="%s spotřeby z úložišť"/>
+        <text name="psa_shop_partial" text="Dřívější součty obsahují energii zaznamenanou před podrobným měřením."/>
+        <text name="psa_shop_useNote" text="Včetně ztrát při nabíjení a přenosu. Bez elektřiny odebrané přímo ze sítě."/>
+        <text name="psa_shop_net" text="Bilance úložišť   %s"/>
+        <text name="psa_shop_batteries" text="Úložiště nyní"/>
+        <text name="psa_shop_reserve" text="Rezerva %s"/>
+        <text name="psa_shop_onMap" text="Na mapě"/>
+        <text name="psa_shop_incoming" text="Příchozí elektřina"/>
+        <text name="psa_shop_source" text="Zdroj"/>
+        <text name="psa_shop_type" text="Typ"/>
+        <text name="psa_shop_network" text="Síť"/>
+        <text name="psa_shop_made" text="Vyrobeno"/>
+        <text name="psa_shop_direct" text="Přímý prodej"/>
+        <text name="psa_shop_lost" text="Nevyužito"/>
+        <text name="psa_shop_distribution" text="Energie z tohoto zdroje"/>
+        <text name="psa_shop_solar" text="Slunce"/>
+        <text name="psa_shop_wind" text="Vítr"/>
+        <text name="psa_shop_plant" text="Výroba elektřiny"/>
+        <text name="psa_shop_grid" text="Síť ADS"/>
+        <text name="psa_shop_purchase" text="Nákup ze sítě"/>
+        <text name="psa_shop_farm" text="Celá farma"/>
+        <text name="psa_shop_genTotal" text="Vyrobeno  %s      Uloženo z vlastní výroby  %s      Nákup ze sítě  %s      Nevyužito  %s"/>
+        <text name="psa_shop_sales" text="Přímý prodej  %s      Prodej z úložišť  %s"/>
+        <text name="psa_shop_power" text="Výkon"/>
+        <text name="psa_shop_networks" text="Sítě  %d"/>
+        <text name="psa_shop_members" text="Síť %s     Střídače %d     Úložiště %d"/>
+        <text name="psa_shop_arriving" text="Z jiných sítí  %s     Úložiště %d"/>
+        <text name="psa_shop_saleYes" text="Může prodávat přebytky"/>
+        <text name="psa_shop_saleNo" text="V této síti není střídač pro prodej"/>
+        <text name="psa_shop_usable" text="Nyní k dispozici  %s     Nastavená rezerva  %s"/>
+        <text name="psa_shop_max" text="Největší střídač  %d kW"/>
+        <text name="psa_shop_excluded" text="Úložiště příliš velká na nabíjení  %d"/>
+        <text name="psa_shop_legend" text="Oranžová  12 kW / 50 m       Zelená  100 kW / 100 m       Modrá  350 kW / 150 m"/>
+        <text name="psa_shop_map" text="Mapa farmy"/>
+        <text name="psa_shop_ranges" text="Dosahy"/>
+        <text name="psa_shop_links" text="Spoje"/>
+        <text name="psa_shop_fit" text="Zobrazit vše"/>
+        <text name="psa_shop_focus" text="Vystředit"/>
+        <text name="psa_shop_expand" text="Zvětšit"/>
+        <text name="psa_shop_collapse" text="Zmenšit"/>
+        <text name="psa_shop_noInverters" text="Žádné nainstalované střídače"/>
+        <text name="psa_shop_site" text="Provoz"/>
+        <text name="psa_shop_product" text="Aktivní receptury"/>
+        <text name="psa_shop_status" text="Stav napájení"/>
+        <text name="psa_shop_draw" text="Aktuální odběr"/>
+        <text name="psa_shop_speed" text="Rychlost výroby"/>
+        <text name="psa_shop_normal" text="Normální"/>
+        <text name="psa_shop_boost" text="Boost"/>
+        <text name="psa_shop_generator" text="Výrobce elektřiny"/>
+        <text name="psa_shop_off" text="Rozšířené využití vypnuto"/>
+        <text name="psa_shop_range" text="Mimo dosah střídače"/>
+        <text name="psa_shop_idle" text="Nečinné"/>
+        <text name="psa_shop_inputs" text="Chybí suroviny"/>
+        <text name="psa_shop_outputs" text="Výstupní sklad je plný"/>
+        <text name="psa_shop_low" text="Málo elektřiny nad rezervou"/>
+        <text name="psa_shop_switchedOff" text="Úložiště je vypnuté"/>
+        <text name="psa_shop_noBattery" text="Žádné připojené úložiště"/>
+        <text name="psa_shop_noBilling" text="Vyúčtování elektřiny není dostupné"/>
+        <text name="psa_shop_paused" text="Boost čeká na elektřinu"/>
+        <text name="psa_shop_ready" text="Odběr z úložiště"/>
+        <text name="psa_shop_active" text="Boost aktivní"/>
+        <text name="psa_shop_prodTotal" text="Provozy  %d      S Boostem  %d      Spotřeba z úložišť  %s"/>
+        <text name="psa_shop_siteUse" text="Nyní  %s      Období  %s"/>
+        <text name="psa_shop_estimate" text="Odhadovaný odběr za provozu"/>
+        <text name="psa_shop_blocked" text="Provozy, které vyrábějí elektřinu, nemohou Boost použít."/>
+        <text name="psa_shop_enableHint" text="Hostitel nebo správce může zapnout rozšířené využití elektřiny pro všechny farmy."/>
+        <text name="psa_shop_permission" text="Správa výrob vyžaduje oprávnění farmy."/>
+        <text name="psa_shop_boostHint" text="Boost zrychlí aktivní receptury o %.0f %% při %.0f× běžné hodinové spotřebě elektřiny. Při nedostatku elektřiny se pozastaví a po dobití úložišť pokračuje."/>
+        <text name="psa_shop_turnOn" text="Zapnout rozšířené využití elektřiny pro všechny farmy? Vhodné výroby budou hradit provozní náklady uloženou elektřinou."/>
+        <text name="psa_shop_turnOff" text="Vypnout rozšířené využití elektřiny pro všechny farmy a vrátit výroby s Boostem na normální rychlost?"/>
+        <text name="psa_shop_waiting" text="Načítání měřičů farmy…"/>
+        <text name="psa_shop_join" text="Připojte se k farmě, abyste viděli její elektrickou síť."/>
+    </texts>
+</l10n>

@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<GUIProfiles>
+    <!-- ADS loads these shared shop profiles before the Farm Power Network frame. -->
+    <Profile name="fpnPage" extends="emptyPanel" with="anchorTopLeft pivotTopLeft">
+        <position value="-10px -65px"/><size value="1550px 796px"/>
+    </Profile>
+    <Profile name="fpnPanel" extends="ads_menuFleetPanel"/>
+    <Profile name="fpnLogo" extends="fs25_menuHeaderIcon">
+        <imageSliceId value="noSlice"/><imageUVs value="0 0 1 1"/>
+    </Profile>
+    <Profile name="fpnTitle" extends="ads_menuFleetTitle"><textSize value="15px"/><textLayoutMode value="resize"/></Profile>
+    <Profile name="fpnText" extends="ads_menuFleetText"><textSize value="15px"/><textLayoutMode value="resize"/></Profile>
+    <Profile name="fpnValue" extends="ads_menuFleetName"><textSize value="22px"/><textLayoutMode value="resize"/></Profile>
+    <Profile name="fpnNote" extends="ads_menuFleetMuted"><textSize value="14px"/><textLayoutMode value="resize"/></Profile>
+    <Profile name="fpnPhoto" extends="ads_menuFleetPhoto"/>
+    <Profile name="fpnButton" extends="ads_menuRowActionButton">
+        <textColor value="1 1 1 1"/><textHighlightedColor value="$preset_fs25_colorMainHighlight"/>
+        <textFocusedColor value="$preset_fs25_colorMainHighlight"/><textDisabledColor value="0.32 0.32 0.32 1"/>
+        <textSize value="14px"/><textBold value="true"/><textLayoutMode value="resize"/>
+        <textAlignment value="center"/><textVerticalAlignment value="middle"/>
+    </Profile>
+    <Profile name="fpnSort" extends="ads_menuHeaderButtonCenter">
+        <anchors value="0 0 0 0"/><pivot value="0 0"/><textLayoutMode value="resize"/>
+    </Profile>
+    <Profile name="fpnList" extends="ads_menuVehicleList"><anchors value="0 0 0 0"/><pivot value="0 0"/></Profile>
+    <Profile name="fpnCell" extends="ads_menuTableRowCellCenter">
+        <anchors value="0 0 0 0"/><pivot value="0 0"/><textLayoutMode value="resize"/><textSize value="14px"/>
+    </Profile>
+    <Profile name="fpnCellName" extends="fpnCell"><textAlignment value="left"/><textBold value="true"/></Profile>
+    <Profile name="fpnBar" extends="ads_menuFleetMeterFill"><color value="$preset_fs25_colorMainHighlight"/></Profile>
+</GUIProfiles>

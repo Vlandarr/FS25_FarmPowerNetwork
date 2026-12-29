@@ -1,0 +1,307 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<l10n>
+    <texts>
+        <text name="psa_pack_name" text="배터리 팩 50 kWh"/>
+        <text name="psa_pack_function" text="배터리 캐비닛이나 배터리 컨테이너에 넣는 50 kWh 팩입니다. 어디로 옮겨도 충전량과 마모 상태가 그대로 유지됩니다."/>
+        <text name="psa_packPallet_name" text="배터리 팩 50 kWh (팔레트)"/>
+        <text name="psa_packPallet_function" text="50 kWh 팩 1~3개이며 충전되지 않은 상태로 배송됩니다. 팔레트에서 하나씩 꺼내 배터리 캐비닛이나 배터리 컨테이너의 빈 슬롯에 넣으세요."/>
+        <text name="psa_packSmall_name" text="배터리 팩 15 kWh"/>
+        <text name="psa_packSmall_function" text="90 kWh 배터리 캐비닛에 넣는 15 kWh 팩입니다. 어디로 옮겨도 충전량과 마모 상태가 그대로 유지됩니다."/>
+        <text name="psa_packSmallPallet_name" text="배터리 팩 15 kWh (팔레트)"/>
+        <text name="psa_packSmallPallet_function" text="15 kWh 팩 1~3개이며 충전되지 않은 상태로 배송됩니다. 팔레트에서 하나씩 꺼내 90 kWh 배터리 캐비닛의 빈 슬롯에 넣으세요. 더 큰 저장 장치에는 맞지 않습니다."/>
+        <text name="psa_cabinet_name" text="배터리 캐비닛 400 kWh"/>
+        <text name="psa_cabinet_function" text="풍력, 태양광, Heizo-ePower, Used Oil Generator의 전기를 저장합니다. 50 kWh 팩 8개가 들어 있으며 충전되지 않은 상태로 배송됩니다. 포크로 원하는 위치까지 옮긴 뒤 차량에서 내려 설치하세요. 인버터가 있으면 ADS 장비와 전기 충전소에 전기를 공급합니다. 1년에 한 번 에어 필터(크기 S)를 청소하고 냉각수 30 l를 점검하고 배터리를 밸런싱해야 합니다."/>
+        <text name="psa_cabinetSmall_name" text="배터리 캐비닛 90 kWh"/>
+        <text name="psa_cabinetSmall_function" text="처음 시작하기 좋은 소형 캐비닛입니다. 풍력, 태양광, Heizo-ePower, Used Oil Generator의 전기를 저장합니다. 15 kWh 팩 6개가 들어 있으며 충전되지 않은 상태로 배송됩니다. 포크로 원하는 위치까지 옮긴 뒤 차량에서 내려 설치하세요. 12 kW 하이브리드 인버터로 충분합니다. 1년에 한 번 에어 필터(크기 S)를 청소하고 냉각수 10 l를 점검하고 배터리를 밸런싱해야 합니다."/>
+        <text name="psa_skid_name" text="배터리 컨테이너 2 MWh"/>
+        <text name="psa_skid_function" text="풍력, 태양광, Heizo-ePower, Used Oil Generator의 전기를 저장합니다. 50 kWh 팩 40개가 들어 있으며 충전되지 않은 상태로 배송됩니다. 원하는 위치까지 옮긴 뒤 차량에서 내려 설치하세요. 인버터가 있으면 ADS 장비와 전기 충전소에 전기를 공급합니다. 풍력과 태양광은 350 kW 인버터를 통해서만 충전할 수 있습니다. 1년에 한 번 에어 필터(크기 M)를 청소하고 냉각수 150 l를 점검하고 배터리를 밸런싱해야 합니다."/>
+        <text name="psa_config_amount" text="수량"/>
+        <text name="psa_amount_1" text="팩 1개"/>
+        <text name="psa_amount_2" text="팩 2개"/>
+        <text name="psa_amount_3" text="팩 3개"/>
+        <text name="psa_info_packs" text="배터리 팩"/>
+        <text name="psa_info_stored" text="저장량"/>
+        <text name="psa_info_capacity" text="용량 현재 / 신품"/>
+        <text name="psa_info_replace" text="교체할 팩"/>
+        <text name="psa_info_weakest" text="성능을 제한하는 팩"/>
+        <text name="psa_info_weakestDoor" text="DC %02d, 아래에서 %d번째 (%.0f %%)"/>
+        <text name="psa_info_weakestPack" text="아래에서 %d번째 (%.0f %%)"/>
+        <text name="psa_advice_good" text="양호"/>
+        <text name="psa_advice_plan" text="교체 계획 필요"/>
+        <text name="psa_advice_replace" text="교체"/>
+        <text name="psa_advice_worn" text="수명 다함"/>
+        <text name="psa_screen_discharged" text="Discharged %s"/>
+        <text name="psa_screen_off" text="Off"/>
+        <text name="psa_screen_coolantLow" text="Coolant low"/>
+        <text name="psa_screen_noCoolant" text="No coolant"/>
+        <text name="psa_screen_coolantOld" text="Coolant old"/>
+        <text name="psa_screen_filterClogged" text="Filter clogged"/>
+        <text name="psa_screen_filterMissing" text="Air filter missing"/>
+        <text name="psa_screen_unbalanced" text="Packs out of balance"/>
+        <text name="psa_info_health" text="배터리 상태"/>
+        <text name="psa_info_generators" text="풍력 및 태양광, 최근 1시간"/>
+        <text name="psa_care_filter" text="에어 필터"/>
+        <text name="psa_care_coolant" text="냉각수"/>
+        <text name="psa_care_balancing" text="밸런싱"/>
+        <text name="psa_care_fine" text="양호"/>
+        <text name="psa_care_due" text="정비 시기"/>
+        <text name="psa_care_overdue" text="시기 초과"/>
+        <text name="psa_care_attention" text="정비 필요"/>
+        <text name="psa_care_wearHigher" text="마모 빨라짐"/>
+        <text name="psa_care_coolantLow" text="냉각수 부족"/>
+        <text name="psa_care_noCoolant" text="냉각수 없음"/>
+        <text name="psa_care_coolantOld" text="냉각수 노후"/>
+        <text name="psa_care_filterClogged" text="필터 막힘"/>
+        <text name="psa_care_filterMissing" text="에어 필터 없음"/>
+        <text name="psa_care_unbalanced" text="팩 불균형"/>
+        <text name="psa_care_switchOff" text="먼저 장치를 끄세요"/>
+        <text name="psa_care_level" text="냉각수: %.1f / %.0f l"/>
+        <text name="psa_care_filterTake" text="에어 필터 꺼내기 (%.0f %% 막힘)"/>
+        <text name="psa_care_filterInsert" text="에어 필터 넣기"/>
+        <text name="psa_care_filterSize" text="필요한 에어 필터 크기: %s"/>
+        <text name="psa_care_balance" text="배터리 팩 밸런싱"/>
+        <text name="psa_care_balanceRunning" text="밸런싱 중, 자리를 지키세요"/>
+        <text name="psa_care_balanceNone" text="팩 밸런스 정상"/>
+        <text name="psa_care_service" text="전체 정비 맡기기: %s"/>
+        <text name="psa_care_show" text="상태 보기"/>
+        <text name="psa_care_serviceNone" text="정비할 항목 없음"/>
+        <text name="psa_care_serviceTitle" text="정비소 서비스"/>
+        <text name="psa_care_exactFilter" text="에어 필터: %.0f %% 막힘"/>
+        <text name="psa_care_exactCoolant" text="냉각수: %.1f / %.0f l"/>
+        <text name="psa_care_exactBalance" text="마지막 밸런싱 이후 완전 충방전 %.0f회"/>
+        <text name="psa_care_exactWear" text="배터리 추가 마모: %.0f %%"/>
+        <text name="psa_care_jobFilter" text="새 에어 필터: %s"/>
+        <text name="psa_care_jobTopUp" text="냉각수 보충: %s"/>
+        <text name="psa_care_jobChange" text="냉각수 교체: %s"/>
+        <text name="psa_care_jobBalance" text="팩 밸런싱: %s"/>
+        <text name="psa_care_total" text="합계: %s"/>
+        <text name="psa_care_noMoney" text="돈이 부족합니다."/>
+        <text name="psa_switch_on" text="켜기"/>
+        <text name="psa_switch_off" text="끄기"/>
+        <text name="psa_set_gridMode" text="전력망 충전 변경: %s"/>
+        <text name="psa_set_gridLimit" text="전력망 충전 한도 변경: %d %%"/>
+        <text name="psa_set_sourceLimit" text="태양광·풍력·생산 시설 충전 한도 변경: %d %%"/>
+        <text name="psa_set_reserve" text="예비량 변경: %d %%"/>
+        <text name="psa_grid_off" text="꺼짐"/>
+        <text name="psa_grid_night" text="야간"/>
+        <text name="psa_grid_always" text="항상"/>
+        <text name="psa_info_switch" text="주 스위치"/>
+        <text name="psa_info_off" text="꺼짐"/>
+        <text name="psa_info_grid" text="전력망 충전"/>
+        <text name="psa_info_sourceLimit" text="태양광·풍력·생산 시설 한도"/>
+        <text name="psa_info_reserve" text="예비량"/>
+        <text name="psa_production_store" text="저장 장치 먼저 충전"/>
+        <text name="psa_production_sell" text="전기 바로 판매"/>
+        <text name="psa_set_sellOff" text="저장된 전기 판매: 꺼짐"/>
+        <text name="psa_set_sell" text="저장된 전기 판매: %d %% 초과 시"/>
+        <text name="psa_info_sell" text="판매"/>
+        <text name="psa_info_sellAbove" text="%d %% 초과 시"/>
+        <text name="psa_info_sellNoInverter" text="%d %% 초과 시, 350 kW 인버터 필요"/>
+        <text name="psa_power_title" text="전기"/>
+        <text name="psa_power_noInverter" text="낭비됨: 범위 안에 인버터 없음"/>
+        <text name="psa_power_noStorage" text="낭비됨: 저장 장치 없음, 판매하려면 범위 안에 350 kW 인버터 필요"/>
+        <text name="psa_power_tooLarge" text="낭비됨: 이곳의 저장 장치는 충전하기에 너무 큼, 350 kW 인버터 필요"/>
+        <text name="psa_power_stored" text="저장 장치 충전"/>
+        <text name="psa_power_storedSold" text="저장 장치 충전, 나머지는 판매"/>
+        <text name="psa_power_storedLost" text="저장 장치 충전, 범위 안에 350 kW 인버터가 없어 나머지는 낭비됨"/>
+        <text name="psa_power_sold" text="판매됨"/>
+        <text name="psa_waste_noInverter" text="%s: 전기가 낭비되고 있습니다. 저장하려면 범위 안에 인버터가 필요하고, 판매하려면 350 kW 인버터가 필요합니다."/>
+        <text name="psa_waste_noSale" text="%s: 전기 일부가 낭비되고 있습니다. 저장되지 않은 전기는 범위 안에 350 kW 인버터가 있어야만 판매할 수 있습니다."/>
+        <text name="psa_place_noInverter" text="범위 안에 인버터 없음: 생산한 전기가 낭비됩니다"/>
+        <text name="psa_station_name" text="전기 충전소"/>
+        <text name="psa_station_function" text="Farm Power Network (ADS): 충전소와 배터리 저장 장치가 각각 인버터의 범위 안에 있으면 저장된 전기로 전기 차량을 무료로 충전합니다. 저장된 전기가 없으면 100 m 이내에 EM-100 또는 EM-150이 있을 때 전력망을 사용하며, 요금은 ADS에서 청구합니다."/>
+        <text name="psa_fastCharger_name" text="급속 충전기 270 kW"/>
+        <text name="psa_fastCharger_function" text="Farm Power Network (ADS): 전기 충전소보다 5배 빠르게 전기 차량을 충전하지만 전기의 5 %가 손실됩니다. 충전기와 배터리 저장 장치가 각각 인버터의 범위 안에 있으면 저장된 전기를 무료로 사용합니다. 저장된 전기가 없으면 100 m 이내에 EM-100 또는 EM-150이 있을 때 전력망을 사용하며, 요금은 ADS에서 청구합니다."/>
+        <text name="psa_ultraCharger_name" text="초급속 충전기 1080 kW"/>
+        <text name="psa_ultraCharger_function" text="Farm Power Network (ADS): 전기 충전소보다 20배 빠르게 전기 차량을 충전하지만 전기의 10 %가 손실됩니다. 충전기와 배터리 저장 장치가 각각 인버터의 범위 안에 있으면 저장된 전기를 무료로 사용합니다. 저장된 전기가 없으면 100 m 이내에 EM-100 또는 EM-150이 있을 때 전력망을 사용하며, 요금은 ADS에서 청구합니다."/>
+        <text name="psa_station_noPower" text="전기 없음: %d m 이내에 저장된 전기와 EM-100 또는 EM-150이 없음"/>
+        <text name="psa_station_storage" text="저장 장치로 충전 중 (무료)"/>
+        <text name="psa_station_grid" text="전력망으로 충전 중 (ADS에서 청구)"/>
+        <text name="psa_info_network" text="이 인버터에 연결된 전체 저장 장치"/>
+        <text name="psa_category" text="전기"/>
+        <text name="psa_wheel_title" text="전기 설정"/>
+        <text name="psa_wheel_close" text="닫기"/>
+        <text name="psa_wheel_hint" text="클릭: 다음, 우클릭: 이전"/>
+        <text name="psa_dismantle_ask" text="분리 후 포장할까요?"/>
+        <text name="psa_door_open" text="문 열기"/>
+        <text name="psa_door_close" text="문 닫기"/>
+        <text name="psa_pack_insert" text="배터리 팩 넣기"/>
+        <text name="psa_pack_insertAction" text="배터리 팩 넣기"/>
+        <text name="psa_pack_wrongKind" text="맞지 않음: 여기에는 %d kWh 팩이 들어갑니다"/>
+        <text name="psa_pack_take" text="배터리 팩 꺼내기 (%.0f kWh, 상태 %.0f %%)"/>
+        <text name="psa_pack_takeWeakest" text="배터리 팩 꺼내기 (%.0f kWh, 상태 %.0f %%, 다른 팩의 성능 제한)"/>
+        <text name="psa_shopFull" text="상점에 빈 공간이 없습니다"/>
+        <text name="psa_inventory_contents" text="팩 %d / %d개, %.0f kWh, 상태 %.0f %%"/>
+        <text name="psa_reset_loses" text="탱크 안의 오일과 저장된 전기가 사라집니다."/>
+        <text name="psa_inventory_plant" text="발전"/>
+        <text name="psa_inventory_purpose" text="전기 저장"/>
+        <text name="psa_delivery_install" text="설치"/>
+        <text name="psa_delivery_confirm" text="여기에 설치"/>
+        <text name="psa_delivery_cancel" text="설치 취소"/>
+        <text name="psa_delivery_noRoom" text="공간이 부족합니다"/>
+        <text name="psa_delivery_needsWrench" text="설치하려면 임팩트 렌치를 드세요"/>
+        <text name="psa_delivery_blocked" text="여기에는 설치할 수 없습니다"/>
+        <text name="psa_delivery_otherFarm" text="다른 농장의 소유입니다"/>
+        <text name="psa_delivery_notYourLand" text="이 땅을 소유해야 합니다"/>
+        <text name="psa_delivery_notFlat" text="이곳은 땅이 평평하지 않습니다"/>
+        <text name="psa_delivery_snap" text="15° 단위"/>
+        <text name="psa_snap_turnOn" text="각도 맞춤: 켜기"/>
+        <text name="psa_snap_turnOff" text="각도 맞춤: 끄기"/>
+        <text name="input_PSA_ROTATE" text="저장 장치 회전"/>
+        <text name="input_PSA_ROTATE_1" text="저장 장치 왼쪽으로 회전"/>
+        <text name="input_PSA_ROTATE_2" text="저장 장치 오른쪽으로 회전"/>
+        <text name="input_PSA_SNAP" text="저장 장치 각도 맞춤"/>
+        <text name="psa_station_noInverter" text="전기 없음: 범위 안에 인버터가 없고 %d m 이내에 EM-100 또는 EM-150이 없음"/>
+        <text name="psa_info_inverter" text="인버터"/>
+        <text name="psa_info_noInverter" text="범위 안에 없음, 저장만 함"/>
+        <text name="psa_inverter_name" text="스트링 인버터 100 kW"/>
+        <text name="psa_inverter_function" text="배터리 캐비닛과 배터리 컨테이너를 연결합니다. 각 설비와 저장 장치가 인버터에서 100 m 이내에 있으면 ADS 장비와 전기 충전소가 저장된 전기를 사용하고, 풍력 터빈, 태양광 패널, 생산 시설이 저장 장치를 충전합니다. 배터리 컨테이너는 충전할 수 없습니다. 판매 기능은 없으므로 저장 장치에 들어가지 못한 전기는 사라집니다. 팔레트에 실려 배송됩니다. 포크로 건물까지 옮긴 뒤 차량에서 내려 벽에 거세요."/>
+        <text name="psa_inverter_range" text="범위"/>
+        <text name="psa_inverter_link" text="서로의 범위 안에 있는 인버터는 하나의 전력망으로 작동합니다. 전력망에 물 펌프가 있으면 범위 안의 온실에 물을 채우며 1,000리터에 20 kWh가 듭니다. 확장 전기 사용(게임 설정)을 켜면 범위 안의 생산 시설이 운영비의 90 %를 저장된 전기로 냅니다. 빈손일 때 범위를 땅 위의 고리로 표시할 수 있습니다. 연결된 인버터끼리는 저장된 전기를 손실 없이 전달합니다. 농장의 다른 연결망에서도 거리에 관계없이 전기가 오며, 공공 전력망을 거쳐 오는 길에 20 %가 손실됩니다. 저장된 전기가 부족할 때 펌프에서 100 m 이내에 EM-100 또는 EM-150이 있으면 온실에는 공공 전력망 전기를 사용하며, 요금은 ADS에서 청구합니다."/>
+        <text name="psa_inverter_storage" text="연결된 저장 장치"/>
+        <text name="psa_inverter_others" text="다른 연결망에서"/>
+        <text name="psa_inverter_none" text="없음"/>
+        <text name="psa_info_smallInverter" text="전기 공급 중, 여기서 충전하기에는 너무 큼"/>
+        <text name="psa_inverter_tooLarge" text="충전하기에 너무 큼"/>
+        <text name="psa_inverterLarge_name" text="스트링 인버터 350 kW"/>
+        <text name="psa_inverterLarge_function" text="배터리 캐비닛과 배터리 컨테이너를 연결합니다. 각 설비와 저장 장치가 인버터에서 150 m 이내에 있으면 ADS 장비와 전기 충전소가 저장된 전기를 사용하고, 풍력 터빈, 태양광 패널, 생산 시설이 저장 장치를 충전합니다. 이들의 전기를 판매하기도 합니다. 팔레트에 실려 배송됩니다. 포크로 원하는 위치까지 옮긴 뒤 차량에서 내려 바닥에 설치하세요."/>
+        <text name="psa_hybrid_name" text="하이브리드 인버터 12 kW"/>
+        <text name="psa_hybrid_function" text="90 kWh 배터리 캐비닛용 인버터이며 판매 기능은 없습니다. 더 큰 저장 장치의 전기도 공급하지만 충전할 수는 없습니다. 범위는 50 m입니다. 팔레트에 실려 배송되며 벽걸이형과 스탠드형이 있습니다. 차량에서 내려 설치하세요."/>
+        <text name="psa_config_mounting" text="설치 방식"/>
+        <text name="psa_mounting_wall" text="벽걸이"/>
+        <text name="psa_mounting_stand" text="스탠드"/>
+        <text name="psa_box_water" text="온실 물 공급"/>
+        <text name="psa_box_hasPump" text="준비됨"/>
+        <text name="psa_box_noPower" text="저장된 전력 없음"/>
+        <text name="psa_box_grid" text="전력망 전기"/>
+        <text name="psa_menu_title" text="Farm Power Network"/>
+        <text name="psa_menu_enhanced" text="확장 전기 사용"/>
+        <text name="psa_menu_enhancedHelp" text="인버터 범위 안에 있는 생산 시설의 운영비 중 %.0f %%를 돈 대신 저장된 전기로 냅니다. 저장된 전기로 모자라는 부분은 그대로 돈으로 냅니다."/>
+        <text name="psa_menu_ring" text="인버터 범위 표시 시간"/>
+        <text name="psa_menu_ringHelp" text="빈손으로 인버터 범위를 표시했을 때 고리가 유지되는 시간입니다. 인버터에서 더 일찍 숨길 수도 있습니다. 고리는 본인에게만 보입니다."/>
+        <text name="psa_menu_minutes" text="%d분"/>
+        <text name="psa_ring_show" text="범위 표시 (%.0f m)"/>
+        <text name="psa_ring_hide" text="범위 숨기기"/>
+        <text name="psa_heizo_function" text="우드칩이나 짚으로 전기를 생산합니다. 한 달이 1일이면 시간당 168 kWh를 생산하고, 한 달이 더 길어도 월 생산량은 같습니다. 전기의 가치는 연료를 그대로 판매할 때보다 약 10 % 높습니다. 둘을 함께 가동하면 각각 절반씩 생산합니다. 생산 메뉴에서 전기를 분배로 설정하면 맵 어디에 있든 배터리 캐비닛과 배터리 컨테이너를 충전합니다. 뒤쪽 격자판 위에 우드칩이나 짚을 쏟거나 짚 베일을 떨어뜨리세요."/>
+        <text name="psa_usedOil_line" text="폐유"/>
+        <text name="psa_monitor_name" text="전력 모니터 EM-150"/>
+        <text name="psa_monitor_function" text="농장의 전기를 화면에 표시합니다. 현재 저장된 양, 들어오는 양, 나가는 양, 판매되는 양과 오늘, 어제, 이번 달의 합계를 보여 줍니다. 어디에 걸려 있든 모든 저장 장치를 계산합니다. 손으로 들 수 있는 상자로 배송됩니다. 걸어가서 벽에 거세요. 문 안쪽의 MENU는 다음 기간으로 넘어가고 RESET은 오늘로 돌아갑니다. EM-100처럼 100 m 이내의 충전소와 물 펌프를 전력망에 연결합니다. 100 m 이내의 온실도 이렇게 연결된 펌프에서 물을 받습니다."/>
+        <text name="psa_pump_name" text="전기 물 펌프 VPT 750"/>
+        <text name="psa_pump_function" text="Farm Power Network (ADS): 돈 대신 전기로 탱크 차량에 초당 800리터의 물을 채우는 우물입니다. 1,000리터에 10 kWh가 듭니다. 우물과 배터리 저장 장치가 각각 인버터의 범위 안에 있으면 저장된 전기를 무료로 사용합니다. 저장된 전기가 없으면 100 m 이내에 EM-100 또는 EM-150이 있을 때 전력망을 사용하며, 요금은 ADS에서 청구합니다. 한 시간에 한 번, 가까운 인버터의 전력망에 있거나 같은 EM-100 또는 EM-150에서 100 m 이내에 있는 온실에도 물을 줍니다."/>
+        <text name="psa_pump_storage" text="저장된 전기로 급수 중 (무료)"/>
+        <text name="psa_pump_grid" text="전력망 전기로 급수 중 (ADS에서 청구)"/>
+        <text name="psa_usedOil_function" text="폐유 8리터로 전기 95 kWh를 생산합니다. 한 달이 1일이면 한 시간에 이만큼 생산하고, 한 달이 더 길어도 월 생산량은 같습니다. 탱크 용량은 946리터이며 직접 채워야 합니다. 오일 분배 카트의 주입건이나 캐니스터를 쓰거나, 주입구 옆에 둔 드럼에서 LP-200 수동 펌프로 옮기거나, 폐액 받이, 이동식 폐액 받이, 정비 트럭의 폐유 호스에서 바로 넣을 수 있습니다. 사용한 냉각수와 섞인 유체는 넣을 수 없습니다. 생산 메뉴에서 전기를 분배로 설정하면 맵 어디에 있든 배터리 캐비닛과 배터리 컨테이너를 충전합니다."/>
+        <text name="psa_usedOil_install" text="상점에서 완제품 한 대로 배송됩니다. 포크나 트레일러로 원하는 위치까지 옮긴 뒤 차량에서 내려 설치하세요. 설치를 마쳐야 작동합니다. 빈 상태의 무게는 850 kg, 탱크를 가득 채우면 약 1.7 t입니다."/>
+        <text name="psa_color_graphite" text="흑연색"/>
+        <text name="psa_color_navy" text="남색"/>
+        <text name="psa_color_olive" text="올리브색"/>
+        <text name="psa_usedOil_level" text="폐유 탱크: %.0f / %.0f l"/>
+        <text name="psa_usedOil_pump" text="드럼에서 퍼 올리기"/>
+        <text name="psa_usedOil_stop" text="펌프 작동 중지"/>
+        <text name="psa_delivery_noWall" text="가까운 벽을 조준하세요"/>
+<!-- VARIO V2 off
+        <text name="psa_info_operation" text="트레일러 위"/>
+        <text name="psa_operation_on" text="전기 공급 중"/>
+        <text name="psa_operation_driving" text="주행 중에는 저장만 함"/>
+        <text name="psa_skid_vario" text="Fliegl Vario V2에 고정한 채로 둘 수도 있으며, 정차해 있는 동안 그 위에서 작동합니다."/>
+VARIO V2 end -->
+        <!-- Farm Power Network shop -->
+        <text name="psa_shop_overview" text="개요"/>
+        <text name="psa_shop_inverters" text="인버터"/>
+        <text name="psa_shop_productions" text="생산 시설"/>
+        <text name="psa_shop_today" text="오늘"/>
+        <text name="psa_shop_yesterday" text="어제"/>
+        <text name="psa_shop_month" text="이번 달"/>
+        <text name="psa_shop_last" text="최근 1시간(정시)"/>
+        <text name="psa_shop_stored" text="현재 저장량"/>
+        <text name="psa_shop_capacity" text="용량  %s"/>
+        <text name="psa_shop_bought" text="전력망에서  %s"/>
+        <text name="psa_shop_soldDirect" text="직접 판매  %s"/>
+        <text name="psa_shop_charged" text="충전됨"/>
+        <text name="psa_shop_used" text="소비됨"/>
+        <text name="psa_shop_sold" text="판매됨"/>
+        <text name="psa_shop_where" text="전기 사용처"/>
+        <text name="psa_shop_destination" text="사용처"/>
+        <text name="psa_shop_share" text="비율"/>
+        <text name="psa_shop_energy" text="사용량"/>
+        <text name="psa_shop_charger" text="전기 충전소"/>
+        <text name="psa_shop_ads" text="ADS 장비"/>
+        <text name="psa_shop_pump" text="물 펌프"/>
+        <text name="psa_shop_irrigation" text="온실 급수"/>
+        <text name="psa_shop_transmission" text="송전 손실"/>
+        <text name="psa_shop_empty" text="이 기간의 기록 없음"/>
+        <text name="psa_shop_totalUse" text="저장 장치 총사용량   %s"/>
+        <text name="psa_shop_ofTotal" text="저장 장치 사용량의 %s"/>
+        <text name="psa_shop_partial" text="이전 합계에는 상세 측정 이전에 기록된 전기가 포함됩니다."/>
+        <text name="psa_shop_useNote" text="충전 및 송전 손실 포함. 전력망에서 직접 쓴 전기는 제외됩니다."/>
+        <text name="psa_shop_net" text="저장 장치 수지   %s"/>
+        <text name="psa_shop_batteries" text="현재 저장 장치"/>
+        <text name="psa_shop_reserve" text="예비량 %s"/>
+        <text name="psa_shop_onMap" text="지도에서 보기"/>
+        <text name="psa_shop_incoming" text="들어오는 전기"/>
+        <text name="psa_shop_source" text="공급원"/>
+        <text name="psa_shop_type" text="종류"/>
+        <text name="psa_shop_network" text="연결망"/>
+        <text name="psa_shop_made" text="발전량"/>
+        <text name="psa_shop_direct" text="직접 판매"/>
+        <text name="psa_shop_lost" text="미사용"/>
+        <text name="psa_shop_distribution" text="이 공급원의 전기"/>
+        <text name="psa_shop_solar" text="태양광"/>
+        <text name="psa_shop_wind" text="풍력"/>
+        <text name="psa_shop_plant" text="발전"/>
+        <text name="psa_shop_grid" text="ADS 전력망"/>
+        <text name="psa_shop_purchase" text="전력망 구매"/>
+        <text name="psa_shop_farm" text="농장 전체"/>
+        <text name="psa_shop_genTotal" text="발전량  %s      자체 발전 저장  %s      전력망 구매  %s      미사용  %s"/>
+        <text name="psa_shop_sales" text="직접 판매  %s      저장 장치 판매  %s"/>
+        <text name="psa_shop_power" text="출력"/>
+        <text name="psa_shop_networks" text="연결망  %d"/>
+        <text name="psa_shop_members" text="연결망 %s     인버터 %d     저장 장치 %d"/>
+        <text name="psa_shop_arriving" text="다른 연결망에서  %s     저장 장치 %d"/>
+        <text name="psa_shop_saleYes" text="남는 전기 판매 가능"/>
+        <text name="psa_shop_saleNo" text="이 연결망에 판매용 인버터 없음"/>
+        <text name="psa_shop_usable" text="현재 사용 가능  %s     설정된 예비량  %s"/>
+        <text name="psa_shop_max" text="가장 큰 인버터  %d kW"/>
+        <text name="psa_shop_excluded" text="충전하기에 너무 큰 저장 장치  %d"/>
+        <text name="psa_shop_legend" text="주황  12 kW / 50 m       초록  100 kW / 100 m       파랑  350 kW / 150 m"/>
+        <text name="psa_shop_map" text="농장 지도"/>
+        <text name="psa_shop_ranges" text="범위"/>
+        <text name="psa_shop_links" text="연결"/>
+        <text name="psa_shop_fit" text="전체 보기"/>
+        <text name="psa_shop_focus" text="가운데로"/>
+        <text name="psa_shop_expand" text="확대"/>
+        <text name="psa_shop_collapse" text="축소"/>
+        <text name="psa_shop_noInverters" text="설치된 인버터 없음"/>
+        <text name="psa_shop_site" text="시설"/>
+        <text name="psa_shop_product" text="가동 중인 제조법"/>
+        <text name="psa_shop_status" text="전기 상태"/>
+        <text name="psa_shop_draw" text="현재 소비 전력"/>
+        <text name="psa_shop_speed" text="생산 속도"/>
+        <text name="psa_shop_normal" text="보통"/>
+        <text name="psa_shop_boost" text="부스트"/>
+        <text name="psa_shop_generator" text="발전 시설"/>
+        <text name="psa_shop_off" text="확장 전기 사용 꺼짐"/>
+        <text name="psa_shop_range" text="인버터 범위 밖"/>
+        <text name="psa_shop_idle" text="대기 중"/>
+        <text name="psa_shop_inputs" text="재료 부족"/>
+        <text name="psa_shop_outputs" text="생산품 저장 공간 가득 참"/>
+        <text name="psa_shop_low" text="예비량을 뺀 전기 부족"/>
+        <text name="psa_shop_switchedOff" text="저장 장치 꺼짐"/>
+        <text name="psa_shop_noBattery" text="연결된 저장 장치 없음"/>
+        <text name="psa_shop_noBilling" text="전기 요금 정산 불가"/>
+        <text name="psa_shop_paused" text="부스트 전기 대기 중"/>
+        <text name="psa_shop_ready" text="저장된 전기 사용 중"/>
+        <text name="psa_shop_active" text="부스트 작동 중"/>
+        <text name="psa_shop_prodTotal" text="시설  %d      부스트  %d      저장 장치 사용량  %s"/>
+        <text name="psa_shop_siteUse" text="현재  %s      기간  %s"/>
+        <text name="psa_shop_estimate" text="가동 시 예상 소비 전력"/>
+        <text name="psa_shop_blocked" text="전기를 생산하는 시설은 부스트를 사용할 수 없습니다."/>
+        <text name="psa_shop_enableHint" text="호스트나 관리자가 모든 농장의 확장 전기 사용을 켤 수 있습니다."/>
+        <text name="psa_shop_permission" text="생산 시설을 관리하려면 농장 권한이 필요합니다."/>
+        <text name="psa_shop_boostHint" text="부스트는 가동 중인 제조법을 %.0f %% 빠르게 하고 시간당 전기를 평소의 %.0f× 사용합니다. 전기가 부족하면 일시 중지되고 저장 장치가 충전되면 다시 시작됩니다."/>
+        <text name="psa_shop_turnOn" text="모든 농장의 확장 전기 사용을 켤까요? 해당하는 생산 시설은 저장된 전기로 운영비를 충당합니다."/>
+        <text name="psa_shop_turnOff" text="모든 농장의 확장 전기 사용을 끄고 부스트 시설을 보통 속도로 되돌릴까요?"/>
+        <text name="psa_shop_waiting" text="농장 계량기를 읽는 중…"/>
+        <text name="psa_shop_join" text="농장에 참여하면 해당 농장의 전기 연결망을 볼 수 있습니다."/>
+    </texts>
+</l10n>

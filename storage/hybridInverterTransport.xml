@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!-- The hybrid inverter, packed on its pallet. Swapped for one of two placeables by scripts/StorageDelivery.lua, by the
+     option chosen in the shop. The prices have to be the same there. -->
+<vehicle type="portableInverterTransport">
+    <storeData>
+        <name>$l10n_psa_hybrid_name</name>
+        <functions>
+            <function>$l10n_psa_hybrid_function</function>
+            <function>$l10n_psa_inverter_link</function>
+        </functions>
+        <image>store/hybridInverterTransport.dds</image>
+        <price>2000</price>
+        <allowLeasing>false</allowLeasing>
+        <canBeSold>true</canBeSold>
+        <showInStore>true</showInStore>
+        <lifetime>240</lifetime>
+        <dailyUpkeep>0</dailyUpkeep>
+        <rotation>0</rotation>
+        <brand>NONE</brand>
+        <category>psaPower</category>
+        <financeCategory>OTHER</financeCategory>
+        <shopHeight>0.82</shopHeight>
+    </storeData>
+
+    <base>
+        <typeDesc>$l10n_psa_hybrid_name</typeDesc>
+        <filename>models/hybridInverterTransport.i3d</filename>
+        <size width="0.8" length="0.6" height="0.82"/>
+        <input allowed="false"/>
+        <supportsPickUp>false</supportsPickUp>
+        <canBeReset>true</canBeReset>
+        <components>
+            <component centerOfMass="0 0.35 0" solverIterationCount="10" mass="65"/>
+        </components>
+    </base>
+
+    <designConfigurations title="$l10n_psa_config_mounting">
+        <designConfiguration name="$l10n_psa_mounting_wall" saveId="wall" price="0" isDefault="true">
+            <objectChange node="standKit" visibilityActive="false" visibilityInactive="false"/>
+        </designConfiguration>
+        <designConfiguration name="$l10n_psa_mounting_stand" saveId="stand" price="150">
+            <objectChange node="standKit" visibilityActive="true" visibilityInactive="false"/>
+        </designConfiguration>
+    </designConfigurations>
+
+    <!-- The options in the order of the configurations above -->
+    <storageDelivery mountPoint="mountPoint" onUnownedLand="true">
+        <option placeable="storage/hybridInverter.xml" onWall="true"/>
+        <option placeable="storage/hybridInverterGround.xml"/>
+    </storageDelivery>
+
+    <dynamicMount triggerNode="dynamicMountTrigger" triggerForceAcceleration="4" additionalMountDistance="0.81" jointTransY="0.096" jointLimitToRotY="true"/>
+    <tensionBeltObject>
+        <meshNodes>
+            <meshNode node="beltPackage"/>
+            <meshNode node="beltDeck"/>
+        </meshNodes>
+    </tensionBeltObject>
+
+    <i3dMappings>
+        <i3dMapping id="standKit" node="0&gt;6"/>
+        <i3dMapping id="mountPoint" node="0&gt;5"/>
+        <i3dMapping id="dynamicMountTrigger" node="0&gt;2"/>
+        <i3dMapping id="beltPackage" node="0&gt;0"/>
+        <i3dMapping id="beltDeck" node="0&gt;9"/>
+    </i3dMappings>
+</vehicle>

@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!-- Inverter, its origin is the middle of its back on the wall. Hung up from storage/inverterTransport.xml, not in the construction menu. -->
+<placeable type="powerInverter">
+    <storeData>
+        <name>$l10n_psa_inverter_name</name>
+        <functions>
+            <function>$l10n_psa_inverter_function</function>
+            <function>$l10n_psa_inverter_link</function>
+        </functions>
+        <image>store/inverter.dds</image>
+        <price>5000</price>
+        <canBeSold>true</canBeSold>
+        <showInStore>false</showInStore>
+        <lifetime>240</lifetime>
+        <dailyUpkeep>0</dailyUpkeep>
+        <rotation>0</rotation>
+        <brand>NONE</brand>
+        <species>PLACEABLE</species>
+        <category>placeableMisc</category>
+        <brush>
+            <type>placeable</type>
+            <category>psaPower</category>
+            <tab>psaPower</tab>
+        </brush>
+    </storeData>
+
+    <base>
+        <filename>models/inverter.i3d</filename>
+        <canBeRenamed>true</canBeRenamed>
+    </base>
+
+    <placement useRandomYRotation="false" useManualYRotation="false" alignToWorldY="true"/>
+
+    <infoTrigger triggerNode="infoTrigger"/>
+
+    <!-- maxPacks: only for charging. Cabinets have 8 slots, skids 40 and need storage/inverterLarge.xml for that -->
+    <!-- first box: the housing, needs wall behind it. Second: the switches on its side -->
+    <powerInverter maxPacks="8" range="100" pallet="storage/inverterTransport.xml" lampPower="lampPower" lampRun="lampRun" lampGrid="lampGrid" lampFault="lampFault">
+        <delivery>
+            <box min="-0.575 -0.321 0" max="0.575 0.321 0.297"/>
+            <box min="0.575 -0.24 0" max="0.65 0.285 0.2"/>
+        </delivery>
+    </powerInverter>
+
+    <i3dMappings>
+        <i3dMapping id="infoTrigger" node="0&gt;1"/>
+        <i3dMapping id="lampPower" node="0&gt;6"/>
+        <i3dMapping id="lampRun" node="0&gt;7"/>
+        <i3dMapping id="lampGrid" node="0&gt;5"/>
+        <i3dMapping id="lampFault" node="0&gt;4"/>
+    </i3dMappings>
+</placeable>

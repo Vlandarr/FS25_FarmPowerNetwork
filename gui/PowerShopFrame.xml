@@ -1,0 +1,342 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<GUI name="fpnShopFrame">
+    <GuiElement profile="fs25_shopContainer">
+        <GuiElement profile="fs25_shopHeaderPanel">
+            <Bitmap profile="fs25_menuHeaderIconBg"><Bitmap profile="fpnLogo" id="shopLogo"/></Bitmap>
+            <Text profile="fs25_menuHeaderTitle" id="menuHeaderTitle" text="$l10n_psa_menu_title"/>
+            <RoundCorner profile="fs25_shopMoneyBoxBg" id="moneyBoxBg"/>
+            <BoxLayout profile="fs25_shopMoneyBox" id="moneyBox">
+                <Text profile="fs25_shopBalance" id="balanceTitleElement" text="$l10n_ui_balance"/>
+                <Text profile="fs25_shopMoney" id="balanceElement"/>
+            </BoxLayout>
+        </GuiElement>
+        <BoxLayout profile="fs25_subCategorySelectorTabbedBox" id="subCategoryBox" position="-10px 0px" size="1550px 57px">
+            <Button profile="fs25_subCategorySelectorTabbedTab" id="subCategoryTabs[1]" text="$l10n_psa_shop_overview" onClick="onShopTab1">
+                <ThreePartBitmap profile="fs25_subCategorySelectorTabbedTabBg" name="background"/>
+            </Button>
+            <Button profile="fs25_subCategorySelectorTabbedTab" id="subCategoryTabs[2]" text="$l10n_psa_inventory_plant" onClick="onShopTab2">
+                <ThreePartBitmap profile="fs25_subCategorySelectorTabbedTabBg" name="background"/>
+            </Button>
+            <Button profile="fs25_subCategorySelectorTabbedTab" id="subCategoryTabs[3]" text="$l10n_psa_shop_inverters" onClick="onShopTab3">
+                <ThreePartBitmap profile="fs25_subCategorySelectorTabbedTabBg" name="background"/>
+            </Button>
+            <Button profile="fs25_subCategorySelectorTabbedTab" id="subCategoryTabs[4]" text="$l10n_psa_shop_productions" onClick="onShopTab4">
+                <ThreePartBitmap profile="fs25_subCategorySelectorTabbedTabBg" name="background"/>
+            </Button>
+        </BoxLayout>
+        <ThreePartBitmap profile="fs25_lineSeparatorTopHighlighted" position="-10px -57px" size="1550px 4px"/>
+        <MultiTextOption profile="fs25_subCategorySelectorTabbed" id="subCategoryPaging" position="-10px -10px" onClick="onShopPage"/>
+        <GuiElement profile="fpnPage" id="shopPage[1]" visible="false">
+            <RoundCorner profile="ads_menuFleetSection" position="0px 664px" size="1550px 132px"/>
+            <RoundCorner profile="ads_menuFleetSectionSurface" position="2px 666px" size="1546px 128px"/>
+            <Bitmap profile="fpnPhoto" id="skidPhoto" position="12px 674px" size="145px 115px"/>
+            <Text profile="fpnTitle" text="$l10n_psa_shop_stored" position="163px 747px" size="265px 34px"/>
+            <Text profile="fpnValue" id="stat0" position="163px 703px" size="270px 44px"/>
+            <Text profile="fpnNote" id="statNote0" position="163px 676px" size="280px 26px"/>
+            <Bitmap profile="ads_menuFleetDivider" position="511px 688px" size="1px 84px"/>
+            <Text profile="fpnTitle" text="$l10n_psa_shop_charged" position="546px 747px" size="265px 34px"/>
+            <Text profile="fpnValue" id="stat1" position="546px 703px" size="270px 44px"/>
+            <Text profile="fpnNote" id="statNote1" position="546px 676px" size="280px 26px"/>
+            <Bitmap profile="ads_menuFleetDivider" position="862px 688px" size="1px 84px"/>
+            <Text profile="fpnTitle" text="$l10n_psa_shop_used" position="897px 747px" size="265px 34px"/>
+            <Text profile="fpnValue" id="stat2" position="897px 703px" size="270px 44px"/>
+            <Text profile="fpnNote" id="statNote2" position="897px 676px" size="280px 26px"/>
+            <Bitmap profile="ads_menuFleetDivider" position="1213px 688px" size="1px 84px"/>
+            <Text profile="fpnTitle" text="$l10n_psa_shop_sold" position="1248px 747px" size="265px 34px"/>
+            <Text profile="fpnValue" id="stat3" position="1248px 703px" size="270px 44px"/>
+            <Text profile="fpnNote" id="statNote3" position="1248px 676px" size="280px 26px"/>
+            <RoundCorner profile="ads_menuFleetMeter" position="163px 702px" size="271px 5px"/>
+            <RoundCorner profile="fpnBar" id="chargeBar" position="163px 702px" size="271px 5px"/>
+            <RoundCorner profile="ads_menuFleetSection" position="0px 231px" size="890px 420px"/>
+            <RoundCorner profile="ads_menuFleetSectionSurface" position="2px 233px" size="886px 416px"/>
+            <RoundCorner profile="ads_menuFleetSection" position="903px 231px" size="647px 420px"/>
+            <RoundCorner profile="ads_menuFleetSectionSurface" position="905px 233px" size="643px 416px"/>
+            <Text profile="fpnTitle" text="$l10n_psa_shop_where" position="20px 594px" size="500px 52px"/>
+            <GuiElement profile="fpnPanel" id="periodBox1" position="626px 602px" size="244px 37px">
+                <RoundCorner profile="ads_menuFleetButtonSurface" position="0px 0px" size="40px 37px"/>
+                <Button profile="fpnButton" onClick="onPeriodBack" position="0px 0px" size="40px 37px" text="&lt;"/>
+                <Text profile="fpnText" id="periodText1" position="43px 0px" size="158px 37px" textAlignment="center"/>
+                <RoundCorner profile="ads_menuFleetButtonSurface" position="204px 0px" size="40px 37px"/>
+                <Button profile="fpnButton" onClick="onPeriodNext" position="204px 0px" size="40px 37px" text="&gt;"/>
+            </GuiElement>
+            <Button profile="fpnSort" id="loadsListSort1" name="col1" onClick="onShopSort" position="20px 544px" size="364px 38px" text="$l10n_psa_shop_destination"/>
+            <Button profile="fpnSort" id="loadsListSort2" name="col2" onClick="onShopSort" position="384px 544px" size="224px 38px"/>
+            <Button profile="fpnSort" id="loadsListSort3" name="col3" onClick="onShopSort" position="608px 544px" size="120px 38px" text="$l10n_psa_shop_share"/>
+            <Button profile="fpnSort" id="loadsListSort4" name="col4" onClick="onShopSort" position="728px 544px" size="120px 38px" text="$l10n_psa_shop_energy"/>
+            <SmoothList profile="fpnList" id="loadsList" position="12px 346px" size="848px 197px">
+                <ListItem profile="ads_menuTableListItem" name="loadsListRow" id="loadsListRow" size="848px 37px">
+                    <RoundCorner profile="ads_menuFleetRowSurface" position="0px 0px" size="848px 37px"/>
+                    <Text profile="fpnCellName" position="8px 0px" size="356px 37px" name="v1"/>
+                    <Text profile="fpnCell" position="372px 0px" size="216px 37px" name="v2"/>
+                    <Text profile="fpnCell" position="596px 0px" size="112px 37px" name="v3"/>
+                    <Text profile="fpnCell" position="716px 0px" size="112px 37px" name="v4"/>
+                    <RoundCorner profile="ads_menuFleetMeter" position="384px 16px" size="204px 5px"/>
+                    <RoundCorner profile="fpnBar" name="loadBar" position="384px 16px" size="204px 5px"/>
+                </ListItem>
+            </SmoothList>
+            <ThreePartBitmap profile="ads_menuFleetPlanSliderBox" id="loadsListScroll" position="866px 346px" size="9px 197px">
+                <Slider profile="ads_menuDockedSlider" dataElementId="loadsList"/>
+            </ThreePartBitmap>
+            <Text profile="fpnNote" id="loadsListEmpty" text="$l10n_psa_shop_empty" position="24px 427px" size="824px 34px" textAlignment="center"/>
+            <Text profile="fpnTitle" id="useTotal" position="22px 285px" size="830px 42px"/>
+            <Text profile="fpnNote" id="loadNote" position="22px 244px" size="830px 36px"/>
+            <Text profile="fpnTitle" id="loadTitle" position="924px 591px" size="590px 51px"/>
+            <Bitmap profile="fpnPhoto" id="loadPhoto" position="921px 453px" size="142px 137px"/>
+            <Text profile="fpnValue" id="loadValue" position="1081px 522px" size="421px 48px"/>
+            <Text profile="fpnText" id="loadShare" position="1081px 473px" size="433px 43px"/>
+            <SmoothList profile="fpnList" id="breakdownList" position="919px 310px" size="600px 117px">
+                <ListItem profile="ads_menuTableListItem" name="breakdownListRow" id="breakdownListRow" size="600px 37px">
+                    <RoundCorner profile="ads_menuFleetRowSurface" position="0px 0px" size="600px 37px"/>
+                    <Text profile="fpnCellName" position="8px 0px" size="411px 37px" name="v1"/>
+                    <Text profile="fpnCell" position="427px 0px" size="149px 37px" name="v2"/>
+                </ListItem>
+            </SmoothList>
+            <ThreePartBitmap profile="ads_menuFleetPlanSliderBox" id="breakdownListScroll" position="1525px 310px" size="9px 117px">
+                <Slider profile="ads_menuDockedSlider" dataElementId="breakdownList"/>
+            </ThreePartBitmap>
+            <Text profile="fpnNote" id="breakdownListEmpty" text="$l10n_psa_shop_empty" position="931px 351px" size="576px 34px" textAlignment="center"/>
+            <RoundCorner profile="ads_menuFleetButtonSurface" position="923px 248px" size="290px 43px"/>
+            <Button profile="fpnButton" text="$l10n_psa_inventory_plant" onClick="onShopTab2" position="923px 248px" size="290px 43px"/>
+            <RoundCorner profile="ads_menuFleetButtonSurface" position="1225px 248px" size="300px 43px"/>
+            <Button profile="fpnButton" text="$l10n_psa_shop_productions" onClick="onShopTab4" position="1225px 248px" size="300px 43px"/>
+            <Text profile="fpnTitle" text="$l10n_psa_shop_batteries" position="6px 178px" size="620px 45px"/>
+            <Text profile="fpnNote" id="delta" position="660px 178px" size="754px 45px" textAlignment="right"/>
+            <RoundCorner profile="ads_menuFleetButtonSurface" position="1438px 185px" size="46px 32px"/>
+            <Button profile="fpnButton" onClick="onStorageBack" position="1438px 185px" size="46px 32px" text="&lt;"/>
+            <RoundCorner profile="ads_menuFleetButtonSurface" position="1494px 185px" size="46px 32px"/>
+            <Button profile="fpnButton" onClick="onStorageNext" position="1494px 185px" size="46px 32px" text="&gt;"/>
+            <GuiElement profile="fpnPanel" id="storeCard1" position="0px 0px" size="510px 172px">
+                <RoundCorner profile="ads_menuFleetSection" position="0px 0px" size="510px 172px"/>
+                <RoundCorner profile="ads_menuFleetSectionSurface" position="2px 2px" size="506px 168px"/>
+                <Bitmap profile="fpnPhoto" id="storePhoto1" position="7px 13px" size="130px 137px"/>
+                <Text profile="fpnText" id="storeName1" position="143px 125px" size="346px 36px"/>
+                <Text profile="fpnValue" id="storeValue1" position="143px 84px" size="346px 36px"/>
+                <RoundCorner profile="ads_menuFleetMeter" position="143px 78px" size="341px 5px"/>
+                <RoundCorner profile="fpnBar" id="storeBar1" position="143px 78px" size="341px 5px"/>
+                <Text profile="fpnNote" id="storeNet1" position="143px 17px" size="200px 45px"/>
+                <RoundCorner profile="ads_menuFleetButtonSurface" position="354px 21px" size="132px 38px"/>
+                <Button profile="fpnButton" id="storeMap1" text="$l10n_psa_shop_onMap" onClick="onStorageMap" position="354px 21px" size="132px 38px" name="unit1"/>
+            </GuiElement>
+            <GuiElement profile="fpnPanel" id="storeCard2" position="520px 0px" size="510px 172px">
+                <RoundCorner profile="ads_menuFleetSection" position="0px 0px" size="510px 172px"/>
+                <RoundCorner profile="ads_menuFleetSectionSurface" position="2px 2px" size="506px 168px"/>
+                <Bitmap profile="fpnPhoto" id="storePhoto2" position="7px 13px" size="130px 137px"/>
+                <Text profile="fpnText" id="storeName2" position="143px 125px" size="346px 36px"/>
+                <Text profile="fpnValue" id="storeValue2" position="143px 84px" size="346px 36px"/>
+                <RoundCorner profile="ads_menuFleetMeter" position="143px 78px" size="341px 5px"/>
+                <RoundCorner profile="fpnBar" id="storeBar2" position="143px 78px" size="341px 5px"/>
+                <Text profile="fpnNote" id="storeNet2" position="143px 17px" size="200px 45px"/>
+                <RoundCorner profile="ads_menuFleetButtonSurface" position="354px 21px" size="132px 38px"/>
+                <Button profile="fpnButton" id="storeMap2" text="$l10n_psa_shop_onMap" onClick="onStorageMap" position="354px 21px" size="132px 38px" name="unit2"/>
+            </GuiElement>
+            <GuiElement profile="fpnPanel" id="storeCard3" position="1040px 0px" size="510px 172px">
+                <RoundCorner profile="ads_menuFleetSection" position="0px 0px" size="510px 172px"/>
+                <RoundCorner profile="ads_menuFleetSectionSurface" position="2px 2px" size="506px 168px"/>
+                <Bitmap profile="fpnPhoto" id="storePhoto3" position="7px 13px" size="130px 137px"/>
+                <Text profile="fpnText" id="storeName3" position="143px 125px" size="346px 36px"/>
+                <Text profile="fpnValue" id="storeValue3" position="143px 84px" size="346px 36px"/>
+                <RoundCorner profile="ads_menuFleetMeter" position="143px 78px" size="341px 5px"/>
+                <RoundCorner profile="fpnBar" id="storeBar3" position="143px 78px" size="341px 5px"/>
+                <Text profile="fpnNote" id="storeNet3" position="143px 17px" size="200px 45px"/>
+                <RoundCorner profile="ads_menuFleetButtonSurface" position="354px 21px" size="132px 38px"/>
+                <Button profile="fpnButton" id="storeMap3" text="$l10n_psa_shop_onMap" onClick="onStorageMap" position="354px 21px" size="132px 38px" name="unit3"/>
+            </GuiElement>
+            <Text profile="fpnNote" id="storageEmpty" text="$l10n_psa_shop_empty" position="26px 40px" size="1470px 80px"/>
+        </GuiElement>
+        <GuiElement profile="fpnPage" id="shopPage[2]" visible="false">
+            <RoundCorner profile="ads_menuFleetSection" position="0px 277px" size="1550px 519px"/>
+            <RoundCorner profile="ads_menuFleetSectionSurface" position="2px 279px" size="1546px 515px"/>
+            <Text profile="fpnTitle" text="$l10n_psa_shop_incoming" position="22px 740px" size="1020px 50px"/>
+            <GuiElement profile="fpnPanel" id="periodBox2" position="1284px 750px" size="244px 37px">
+                <RoundCorner profile="ads_menuFleetButtonSurface" position="0px 0px" size="40px 37px"/>
+                <Button profile="fpnButton" onClick="onPeriodBack" position="0px 0px" size="40px 37px" text="&lt;"/>
+                <Text profile="fpnText" id="periodText2" position="43px 0px" size="158px 37px" textAlignment="center"/>
+                <RoundCorner profile="ads_menuFleetButtonSurface" position="204px 0px" size="40px 37px"/>
+                <Button profile="fpnButton" onClick="onPeriodNext" position="204px 0px" size="40px 37px" text="&gt;"/>
+            </GuiElement>
+            <Button profile="fpnSort" id="genListSort1" name="col1" onClick="onShopSort" position="18px 699px" size="337px 38px" text="$l10n_psa_shop_source"/>
+            <Button profile="fpnSort" id="genListSort2" name="col2" onClick="onShopSort" position="355px 699px" size="188px 38px" text="$l10n_psa_shop_type"/>
+            <Button profile="fpnSort" id="genListSort3" name="col3" onClick="onShopSort" position="543px 699px" size="194px 38px" text="$l10n_psa_shop_network"/>
+            <Button profile="fpnSort" id="genListSort4" name="col4" onClick="onShopSort" position="737px 699px" size="191px 38px" text="$l10n_psa_shop_made"/>
+            <Button profile="fpnSort" id="genListSort5" name="col5" onClick="onShopSort" position="928px 699px" size="196px 38px" text="$l10n_psa_shop_charged"/>
+            <Button profile="fpnSort" id="genListSort6" name="col6" onClick="onShopSort" position="1124px 699px" size="210px 38px" text="$l10n_psa_shop_direct"/>
+            <Button profile="fpnSort" id="genListSort7" name="col7" onClick="onShopSort" position="1334px 699px" size="170px 38px" text="$l10n_psa_shop_lost"/>
+            <SmoothList profile="fpnList" id="genList" position="10px 341px" size="1510px 357px">
+                <ListItem profile="ads_menuTableListItem" name="genListRow" id="genListRow" size="1510px 37px">
+                    <RoundCorner profile="ads_menuFleetRowSurface" position="0px 0px" size="1510px 37px"/>
+                    <Text profile="fpnCellName" position="8px 0px" size="329px 37px" name="v1"/>
+                    <Text profile="fpnCell" position="345px 0px" size="180px 37px" name="v2"/>
+                    <Text profile="fpnCell" position="533px 0px" size="186px 37px" name="v3"/>
+                    <Text profile="fpnCell" position="727px 0px" size="183px 37px" name="v4"/>
+                    <Text profile="fpnCell" position="918px 0px" size="188px 37px" name="v5"/>
+                    <Text profile="fpnCell" position="1114px 0px" size="202px 37px" name="v6"/>
+                    <Text profile="fpnCell" position="1324px 0px" size="162px 37px" name="v7"/>
+                </ListItem>
+            </SmoothList>
+            <ThreePartBitmap profile="ads_menuFleetPlanSliderBox" id="genListScroll" position="1526px 341px" size="9px 357px">
+                <Slider profile="ads_menuDockedSlider" dataElementId="genList"/>
+            </ThreePartBitmap>
+            <Text profile="fpnNote" id="genListEmpty" text="$l10n_psa_shop_empty" position="22px 502px" size="1486px 34px" textAlignment="center"/>
+            <Text profile="fpnTitle" id="genTotals" position="21px 287px" size="1510px 43px"/>
+            <RoundCorner profile="ads_menuFleetSection" position="0px 0px" size="686px 264px"/>
+            <RoundCorner profile="ads_menuFleetSectionSurface" position="2px 2px" size="682px 260px"/>
+            <RoundCorner profile="ads_menuFleetSection" position="699px 0px" size="851px 264px"/>
+            <RoundCorner profile="ads_menuFleetSectionSurface" position="701px 2px" size="847px 260px"/>
+            <Bitmap profile="fpnPhoto" id="sourcePhoto" position="12px 73px" size="160px 168px"/>
+            <Text profile="fpnValue" id="sourceName" position="180px 179px" size="480px 49px"/>
+            <Text profile="fpnText" id="sourceNetwork" position="180px 120px" size="480px 54px"/>
+            <Text profile="fpnNote" id="sourceKind" position="180px 79px" size="480px 40px"/>
+            <RoundCorner profile="ads_menuFleetButtonSurface" position="18px 16px" size="315px 42px"/>
+            <Button profile="fpnButton" text="$l10n_psa_shop_overview" onClick="onShopTab1" position="18px 16px" size="315px 42px"/>
+            <RoundCorner profile="ads_menuFleetButtonSurface" position="344px 16px" size="320px 42px"/>
+            <Button profile="fpnButton" id="sourceMap" text="$l10n_psa_shop_onMap" onClick="onSourceMap" position="344px 16px" size="320px 42px"/>
+            <Text profile="fpnTitle" text="$l10n_psa_shop_distribution" position="724px 207px" size="760px 47px"/>
+            <Text profile="fpnText" text="$l10n_psa_shop_charged" position="724px 159px" size="320px 35px"/>
+            <RoundCorner profile="ads_menuFleetMeter" position="1045px 173px" size="267px 5px"/>
+            <RoundCorner profile="fpnBar" id="flowBar0" position="1045px 173px" size="267px 5px"/>
+            <Text profile="fpnText" id="flowValue0" position="1330px 159px" size="191px 35px" textAlignment="right"/>
+            <Text profile="fpnText" text="$l10n_psa_shop_direct" position="724px 117px" size="320px 35px"/>
+            <RoundCorner profile="ads_menuFleetMeter" position="1045px 131px" size="267px 5px"/>
+            <RoundCorner profile="fpnBar" id="flowBar1" position="1045px 131px" size="267px 5px"/>
+            <Text profile="fpnText" id="flowValue1" position="1330px 117px" size="191px 35px" textAlignment="right"/>
+            <Text profile="fpnText" text="$l10n_psa_shop_lost" position="724px 75px" size="320px 35px"/>
+            <RoundCorner profile="ads_menuFleetMeter" position="1045px 89px" size="267px 5px"/>
+            <RoundCorner profile="fpnBar" id="flowBar2" position="1045px 89px" size="267px 5px"/>
+            <Text profile="fpnText" id="flowValue2" position="1330px 75px" size="191px 35px" textAlignment="right"/>
+            <Text profile="fpnNote" id="salesSplit" position="724px 11px" size="792px 48px"/>
+        </GuiElement>
+        <GuiElement profile="fpnPage" id="shopPage[3]" visible="false">
+            <!-- Not visible behind the enlarged map (PowerShopMap.lua) -->
+            <GuiElement profile="fpnPanel" id="invPanel" position="0px 0px" size="1550px 796px">
+                <RoundCorner profile="ads_menuFleetSection" position="0px 414px" size="636px 382px"/>
+                <RoundCorner profile="ads_menuFleetSectionSurface" position="2px 416px" size="632px 378px"/>
+                <Text profile="fpnTitle" text="$l10n_psa_shop_inverters" position="18px 739px" size="295px 52px"/>
+                <Text profile="fpnNote" id="networkCount" position="313px 739px" size="300px 52px" textAlignment="right"/>
+                <Button profile="fpnSort" id="invListSort1" name="col1" onClick="onShopSort" position="19px 672px" size="239px 38px" text="$l10n_psa_info_inverter"/>
+                <Button profile="fpnSort" id="invListSort2" name="col2" onClick="onShopSort" position="258px 672px" size="107px 38px" text="$l10n_psa_shop_power"/>
+                <Button profile="fpnSort" id="invListSort3" name="col3" onClick="onShopSort" position="365px 672px" size="114px 38px" text="$l10n_psa_inverter_range"/>
+                <Button profile="fpnSort" id="invListSort4" name="col4" onClick="onShopSort" position="479px 672px" size="114px 38px" text="$l10n_psa_shop_network"/>
+                <SmoothList profile="fpnList" id="invList" position="11px 434px" size="595px 237px">
+                    <ListItem profile="ads_menuTableListItem" name="invListRow" id="invListRow" size="595px 37px">
+                        <RoundCorner profile="ads_menuFleetRowSurface" position="0px 0px" size="595px 37px"/>
+                        <Text profile="fpnCellName" position="8px 0px" size="231px 37px" name="v1"/>
+                        <Text profile="fpnCell" position="247px 0px" size="99px 37px" name="v2"/>
+                        <Text profile="fpnCell" position="354px 0px" size="106px 37px" name="v3"/>
+                        <Text profile="fpnCell" position="468px 0px" size="106px 37px" name="v4"/>
+                    </ListItem>
+                </SmoothList>
+                <ThreePartBitmap profile="ads_menuFleetPlanSliderBox" id="invListScroll" position="612px 434px" size="9px 237px">
+                    <Slider profile="ads_menuDockedSlider" dataElementId="invList"/>
+                </ThreePartBitmap>
+                <Text profile="fpnNote" id="invListEmpty" text="$l10n_psa_shop_empty" position="23px 535px" size="571px 34px" textAlignment="center"/>
+                <RoundCorner profile="ads_menuFleetSection" position="0px 136px" size="636px 266px"/>
+                <RoundCorner profile="ads_menuFleetSectionSurface" position="2px 138px" size="632px 262px"/>
+                <Bitmap profile="fpnPhoto" id="invPhoto" position="9px 229px" size="151px 160px"/>
+                <Text profile="fpnValue" id="invName" position="177px 336px" size="440px 50px"/>
+                <Text profile="fpnText" id="invLink" position="177px 286px" size="440px 37px"/>
+                <Text profile="fpnNote" id="invSale" position="177px 254px" size="440px 32px"/>
+                <Text profile="fpnNote" id="invArriving" position="177px 224px" size="440px 30px"/>
+                <Text profile="fpnTitle" id="invStored" position="19px 184px" size="597px 40px"/>
+                <RoundCorner profile="ads_menuFleetMeter" position="19px 181px" size="595px 5px"/>
+                <RoundCorner profile="fpnBar" id="invBar" position="19px 181px" size="595px 5px"/>
+                <Text profile="fpnNote" id="invUsable" position="19px 145px" size="597px 32px"/>
+            </GuiElement>
+            <RoundCorner profile="ads_menuFleetSection" position="0px 0px" size="1550px 121px"/>
+            <RoundCorner profile="ads_menuFleetSectionSurface" position="2px 2px" size="1546px 117px"/>
+            <Text profile="fpnText" id="invHint" position="24px 64px" size="1497px 42px"/>
+            <RoundCorner profile="ads_menuFleetButtonSurface" position="20px 12px" size="304px 43px"/>
+            <Button profile="fpnButton" id="onMap" text="$l10n_psa_shop_onMap" onClick="onCenterMap" position="20px 12px" size="304px 43px"/>
+            <RoundCorner profile="ads_menuFleetButtonSurface" position="335px 12px" size="304px 43px"/>
+            <Button profile="fpnButton" text="$l10n_psa_shop_productions" onClick="onShopTab4" position="335px 12px" size="304px 43px"/>
+            <Text profile="fpnNote" id="invLegend" position="668px 12px" size="851px 43px"/>
+            <GuiElement profile="fpnPanel" id="shopMapPanel" position="650px 136px" size="900px 660px">
+                <RoundCorner profile="ads_menuFleetSection" id="shopMapBorder" position="0px 0px" size="900px 660px"/>
+                <RoundCorner profile="ads_menuFleetSectionSurface" id="shopMapSurface" position="2px 2px" size="896px 656px"/>
+                <GuiElement profile="fpnPanel" id="shopMapCanvas" position="0px 0px" size="900px 660px" onDraw="onDrawPowerMapPanel">
+                    <Text profile="fpnTitle" id="shopMapTitle" position="16px 606px" size="156px 54px" textLayoutMode="resize"/>
+                    <GuiElement profile="fpnPanel" id="shopMapControls" position="179px 615px" size="707px 36px">
+                        <RoundCorner profile="ads_menuFleetButtonSurface" position="0px 0px" size="124px 36px"/>
+                        <Button profile="fpnButton" id="shopMapRanges" position="0px 0px" size="124px 36px" onClick="onPowerMapRanges" textLayoutMode="resize"/>
+                        <RoundCorner profile="ads_menuFleetButtonSurface" position="130px 0px" size="107px 36px"/>
+                        <Button profile="fpnButton" id="shopMapLinks" position="130px 0px" size="107px 36px" onClick="onPowerMapLinks" textLayoutMode="resize"/>
+                        <RoundCorner profile="ads_menuFleetButtonSurface" position="247px 0px" size="38px 36px"/>
+                        <Button profile="fpnButton" id="shopMapMinus" position="247px 0px" size="38px 36px" text="-" onClick="onPowerMapMinus"/>
+                        <RoundCorner profile="ads_menuFleetButtonSurface" position="291px 0px" size="38px 36px"/>
+                        <Button profile="fpnButton" id="shopMapPlus" position="291px 0px" size="38px 36px" text="+" onClick="onPowerMapPlus"/>
+                        <RoundCorner profile="ads_menuFleetButtonSurface" position="339px 0px" size="108px 36px"/>
+                        <Button profile="fpnButton" id="shopMapFit" position="339px 0px" size="108px 36px" onClick="onPowerMapFit" textLayoutMode="resize"/>
+                        <RoundCorner profile="ads_menuFleetButtonSurface" position="453px 0px" size="108px 36px"/>
+                        <Button profile="fpnButton" id="shopMapFocus" position="453px 0px" size="108px 36px" onClick="onPowerMapFocus" textLayoutMode="resize"/>
+                        <RoundCorner profile="ads_menuFleetButtonSurface" position="571px 0px" size="136px 36px"/>
+                        <Button profile="fpnButton" id="shopMapExpand" position="571px 0px" size="136px 36px" onClick="onPowerMapExpand" textLayoutMode="resize"/>
+                    </GuiElement>
+                    <GuiElement profile="fpnPanel" id="shopMapArea" position="6px 45px" size="888px 560px" onDraw="onDrawPowerMap"/>
+                    <Text profile="fpnText" id="shopMapSelection" position="277px 0px" size="605px 45px" textAlignment="right" textLayoutMode="resize"/>
+                </GuiElement>
+            </GuiElement>
+        </GuiElement>
+        <GuiElement profile="fpnPage" id="shopPage[4]" visible="false">
+            <RoundCorner profile="ads_menuFleetSection" position="0px 277px" size="1550px 519px"/>
+            <RoundCorner profile="ads_menuFleetSectionSurface" position="2px 279px" size="1546px 515px"/>
+            <Text profile="fpnTitle" text="$l10n_psa_shop_productions" position="22px 740px" size="570px 50px"/>
+            <GuiElement profile="fpnPanel" id="periodBox4" position="825px 750px" size="244px 37px">
+                <RoundCorner profile="ads_menuFleetButtonSurface" position="0px 0px" size="40px 37px"/>
+                <Button profile="fpnButton" onClick="onPeriodBack" position="0px 0px" size="40px 37px" text="&lt;"/>
+                <Text profile="fpnText" id="periodText4" position="43px 0px" size="158px 37px" textAlignment="center"/>
+                <RoundCorner profile="ads_menuFleetButtonSurface" position="204px 0px" size="40px 37px"/>
+                <Button profile="fpnButton" onClick="onPeriodNext" position="204px 0px" size="40px 37px" text="&gt;"/>
+            </GuiElement>
+            <RoundCorner profile="ads_menuFleetButtonSurface" position="1094px 746px" size="434px 43px"/>
+            <Button profile="fpnButton" id="enhancedButton" onClick="onEnhanced" position="1094px 746px" size="434px 43px"/>
+            <Button profile="fpnSort" id="prodListSort1" name="col1" onClick="onShopSort" position="18px 699px" size="305px 38px" text="$l10n_psa_shop_site"/>
+            <Button profile="fpnSort" id="prodListSort2" name="col2" onClick="onShopSort" position="323px 699px" size="245px 38px" text="$l10n_psa_shop_product"/>
+            <Button profile="fpnSort" id="prodListSort3" name="col3" onClick="onShopSort" position="568px 699px" size="150px 38px" text="$l10n_psa_shop_network"/>
+            <Button profile="fpnSort" id="prodListSort4" name="col4" onClick="onShopSort" position="718px 699px" size="273px 38px" text="$l10n_psa_shop_status"/>
+            <Button profile="fpnSort" id="prodListSort5" name="col5" onClick="onShopSort" position="991px 699px" size="165px 38px" text="$l10n_psa_shop_energy"/>
+            <Button profile="fpnSort" id="prodListSort6" name="col6" onClick="onShopSort" position="1156px 699px" size="163px 38px" text="$l10n_psa_shop_draw"/>
+            <Button profile="fpnSort" id="prodListSort7" name="col7" onClick="onShopSort" position="1319px 699px" size="182px 38px" text="$l10n_psa_shop_speed"/>
+            <SmoothList profile="fpnList" id="prodList" position="10px 341px" size="1510px 357px">
+                <ListItem profile="ads_menuTableListItem" name="prodListRow" id="prodListRow" size="1510px 37px">
+                    <RoundCorner profile="ads_menuFleetRowSurface" position="0px 0px" size="1510px 37px"/>
+                    <Text profile="fpnCellName" position="8px 0px" size="297px 37px" name="v1"/>
+                    <Text profile="fpnCell" position="313px 0px" size="237px 37px" name="v2"/>
+                    <Text profile="fpnCell" position="558px 0px" size="142px 37px" name="v3"/>
+                    <Text profile="fpnCell" position="708px 0px" size="265px 37px" name="v4"/>
+                    <Text profile="fpnCell" position="981px 0px" size="157px 37px" name="v5"/>
+                    <Text profile="fpnCell" position="1146px 0px" size="155px 37px" name="v6"/>
+                    <Text profile="fpnCell" position="1309px 0px" size="174px 37px" name="v7"/>
+                </ListItem>
+            </SmoothList>
+            <ThreePartBitmap profile="ads_menuFleetPlanSliderBox" id="prodListScroll" position="1526px 341px" size="9px 357px">
+                <Slider profile="ads_menuDockedSlider" dataElementId="prodList"/>
+            </ThreePartBitmap>
+            <Text profile="fpnNote" id="prodListEmpty" text="$l10n_psa_shop_empty" position="22px 502px" size="1486px 34px" textAlignment="center"/>
+            <Text profile="fpnTitle" id="prodTotals" position="21px 286px" size="1512px 42px"/>
+            <RoundCorner profile="ads_menuFleetSection" position="0px 0px" size="629px 264px"/>
+            <RoundCorner profile="ads_menuFleetSectionSurface" position="2px 2px" size="625px 260px"/>
+            <RoundCorner profile="ads_menuFleetSection" position="641px 0px" size="909px 264px"/>
+            <RoundCorner profile="ads_menuFleetSectionSurface" position="643px 2px" size="905px 260px"/>
+            <Text profile="fpnTitle" id="siteName" position="22px 204px" size="590px 50px"/>
+            <Text profile="fpnText" id="siteStatus" position="22px 150px" size="582px 45px"/>
+            <Text profile="fpnValue" id="siteDraw" position="22px 89px" size="582px 50px"/>
+            <RoundCorner profile="ads_menuFleetButtonSurface" position="20px 15px" size="285px 48px"/>
+            <Button profile="fpnButton" id="siteMap" text="$l10n_psa_shop_onMap" onClick="onSiteMap" position="20px 15px" size="285px 48px"/>
+            <RoundCorner profile="ads_menuFleetButtonSurface" position="317px 15px" size="293px 48px"/>
+            <Button profile="fpnButton" text="$l10n_psa_inventory_plant" onClick="onShopTab2" position="317px 15px" size="293px 48px"/>
+            <Text profile="fpnTitle" text="$l10n_psa_shop_speed" position="663px 205px" size="415px 46px"/>
+            <Text profile="fpnNote" id="siteDemand" position="1084px 205px" size="438px 45px" textAlignment="right"/>
+            <RoundCorner profile="ads_menuInvNavCardBorderActive" id="modeBorder0" position="661px 86px" size="427px 104px"/>
+            <RoundCorner profile="ads_menuInvNavCardSurface" position="663px 88px" size="423px 100px"/>
+            <Text profile="fpnTitle" id="modeLabel0" position="677px 138px" size="391px 41px"/>
+            <Text profile="fpnText" id="modeRate0" position="677px 98px" size="391px 34px"/>
+            <Button profile="ads_menuRowActionButton" id="mode0" onClick="onNormal" position="661px 86px" size="427px 104px"/>
+            <RoundCorner profile="ads_menuInvNavCardBorderActive" id="modeBorder1" position="1102px 86px" size="427px 104px"/>
+            <RoundCorner profile="ads_menuInvNavCardSurface" position="1104px 88px" size="423px 100px"/>
+            <Text profile="fpnTitle" id="modeLabel1" position="1118px 138px" size="391px 41px"/>
+            <Text profile="fpnText" id="modeRate1" position="1118px 98px" size="391px 34px"/>
+            <Button profile="ads_menuRowActionButton" id="mode1" onClick="onBoost" position="1102px 86px" size="427px 104px"/>
+            <Text profile="fpnNote" id="boostNote" position="665px 11px" size="858px 64px" textMaxNumLines="2"/>
+        </GuiElement>
+        <Text profile="fpnValue" id="shopWait" anchors="0 1 0 1" pivot="0 1" text="$l10n_psa_shop_waiting" position="15px -225px" size="1500px 60px" textAlignment="center"/>
+    </GuiElement>
+</GUI>

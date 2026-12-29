@@ -1,0 +1,64 @@
+<?xml version='1.0' encoding='iso-8859-1'?>
+<i3D xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" name="em150" version="1.6" xsi:noNamespaceSchemaLocation="http://i3d.giants.ch/schema/i3d-1.6.xsd">
+  <Asset>
+    <Export program="i3dConverter" version="1.0" />
+  </Asset>
+  <Files>
+    <File fileId="1" filename="../textures/em150_diffuse.dds" />
+    <File fileId="2" filename="../textures/em150_normal.dds" />
+    <File fileId="3" filename="../textures/em150_specular.dds" />
+    <File fileId="4" filename="../textures/em150_paintMask.dds" />
+    <File fileId="5" filename="../materials/adsPaintMaskShader.xml" />
+    <File fileId="6" filename="../materials/em100LcdShader.xml" />
+    <File fileId="7" filename="../textures/em150LcdNow_diffuse.dds" />
+    <File fileId="8" filename="../textures/em150LcdLevel_diffuse.dds" />
+    <File fileId="9" filename="../textures/em150LcdSum_diffuse.dds" />
+  </Files>
+  <Materials>
+    <Material name="ads_em100" materialId="1" customShaderId="5">
+      <Texture fileId="1" />
+      <Normalmap fileId="2" />
+      <Glossmap fileId="3" />
+      <Custommap name="mPaintMask" fileId="4" />
+      <CustomParameter name="colorScale" value="0.047 0.054 0.067" />
+    </Material>
+    <Material name="em150Glass" materialId="3" diffuseColor="0.619608 0.768628 0.831373 0.0588235" specularColor="0.721569 1 0" alphaBlending="true" />
+    <Material name="em150LcdNow" materialId="4" specularColor="0.0901961 1 0" alphaBlending="true" customShaderId="6">
+      <Texture fileId="7" />
+    </Material>
+    <Material name="em150LcdLevel" materialId="5" specularColor="0.0901961 1 0" alphaBlending="true" customShaderId="6">
+      <Texture fileId="8" />
+    </Material>
+    <Material name="em150LcdSum" materialId="6" specularColor="0.0901961 1 0" alphaBlending="true" customShaderId="6">
+      <Texture fileId="9" />
+    </Material>
+    <Material name="psaHelper" materialId="7" />
+  </Materials>
+  <Shapes externalShapesFile="em150.i3d.shapes">
+  </Shapes>
+  <Scene>
+    <TransformGroup name="em150" nodeId="14">
+      <TransformGroup name="monitor" lodDistance="0 24 70" clipDistance="150" nodeId="30">
+        <TransformGroup name="monitor_lod0" nodeId="31">
+          <Shape name="cabinet" shapeId="1" nodeId="15" castsShadows="true" receiveShadows="true" materialIds="1" />
+          <Shape name="doorPivot" translation="-0.2325 0 0.152" shapeId="2" nodeId="16" castsShadows="true" receiveShadows="true" materialIds="1">
+            <Shape name="latchPivot" translation="0.417 -0.018 -0.002" shapeId="3" nodeId="17" castsShadows="true" receiveShadows="true" materialIds="1" />
+            <Shape name="glass" shapeId="4" nodeId="18" castsShadows="false" receiveShadows="true" materialIds="3" />
+          </Shape>
+          <Shape name="menuButton" translation="0.102 0.0165 0.1315" shapeId="5" nodeId="19" castsShadows="true" receiveShadows="true" materialIds="1" />
+          <Shape name="resetButton" translation="0.0435 0.0165 0.1315" shapeId="6" nodeId="20" castsShadows="true" receiveShadows="true" materialIds="1" />
+          <Shape name="displayNow" translation="-0.05741 0.07982 0.00030" scale="0.76 0.76 1" shapeId="7" nodeId="41" castsShadows="false" receiveShadows="true" clipDistance="12" materialIds="4" />
+          <Shape name="displayMore" translation="-0.05741 0.03726 0.00030" scale="0.76 0.76 1" shapeId="7" nodeId="42" castsShadows="false" receiveShadows="true" clipDistance="12" materialIds="4" />
+          <Shape name="displayLevel" translation="0.03248 0.07982 0.00030" scale="0.76 0.76 1" shapeId="11" nodeId="43" castsShadows="false" receiveShadows="true" clipDistance="12" materialIds="5" />
+          <Shape name="displaySums" translation="0.03248 0.03726 0.00030" scale="0.76 0.76 1" shapeId="11" nodeId="44" castsShadows="false" receiveShadows="true" clipDistance="12" materialIds="6" />
+        </TransformGroup>
+        <Shape name="monitor_lod1" shapeId="9" nodeId="32" castsShadows="true" receiveShadows="true" materialIds="1" />
+        <Shape name="monitor_lod2" shapeId="10" nodeId="33" castsShadows="true" receiveShadows="true" materialIds="1" />
+      </TransformGroup>
+      <Shape name="em150Selection1" translation="-0.0775 -0.09875 0" shapeId="8" static="true" collisionFilterGroup="0x1002" collisionFilterMask="0x1" density="0.0001" nodeId="50" castsShadows="false" receiveShadows="false" nonRenderable="true" materialIds="7" />
+      <Shape name="em150Selection2" translation="0.0775 -0.09875 0" shapeId="8" static="true" collisionFilterGroup="0x1002" collisionFilterMask="0x1" density="0.0001" nodeId="51" castsShadows="false" receiveShadows="false" nonRenderable="true" materialIds="7" />
+      <Shape name="em150Selection3" translation="-0.0775 0.09875 0" shapeId="8" static="true" collisionFilterGroup="0x1002" collisionFilterMask="0x1" density="0.0001" nodeId="52" castsShadows="false" receiveShadows="false" nonRenderable="true" materialIds="7" />
+      <Shape name="em150Selection4" translation="0.0775 0.09875 0" shapeId="8" static="true" collisionFilterGroup="0x1002" collisionFilterMask="0x1" density="0.0001" nodeId="53" castsShadows="false" receiveShadows="false" nonRenderable="true" materialIds="7" />
+    </TransformGroup>
+  </Scene>
+</i3D>

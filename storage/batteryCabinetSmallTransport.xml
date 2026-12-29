@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!-- The small cabinet with six packs of 15 kWh, packed on its pallet. Swapped for the placeable by scripts/StorageDelivery.lua.
+     The price has to be the same in the placeable. -->
+<vehicle type="portableBatteryTransport">
+    <storeData>
+        <name>$l10n_psa_cabinetSmall_name</name>
+        <functions>
+            <function>$l10n_psa_cabinetSmall_function</function>
+        </functions>
+        <image>store/batteryCabinetSmallTransport.dds</image>
+        <price>4500</price>
+        <allowLeasing>false</allowLeasing>
+        <canBeSold>true</canBeSold>
+        <showInStore>true</showInStore>
+        <lifetime>240</lifetime>
+        <dailyUpkeep>0</dailyUpkeep>
+        <rotation>0</rotation>
+        <brand>NONE</brand>
+        <category>psaPower</category>
+        <financeCategory>OTHER</financeCategory>
+        <shopHeight>1.69</shopHeight>
+    </storeData>
+
+    <base>
+        <typeDesc>$l10n_psa_cabinetSmall_name</typeDesc>
+        <filename>models/cabinetSmallTransport.i3d</filename>
+        <size width="1.02" length="0.98" height="1.69"/>
+        <input allowed="false"/>
+        <supportsPickUp>false</supportsPickUp>
+        <canBeReset>true</canBeReset>
+        <components>
+            <component centerOfMass="0 0.75 0" solverIterationCount="10" mass="450"/>
+        </components>
+    </base>
+
+    <!-- The weight above is the whole unit, however many packs are in it. enclosurePrice is the price without
+         packs: 4500 = 1500 + 6 x 500. It has to match the placeable. -->
+    <batteryPackHolder kind="transport" packKind="BP15" numSlots="6" enclosurePrice="1500"/>
+
+    <storageDelivery mountPoint="mountPoint" placeable="storage/batteryCabinetSmall.xml" onUnownedLand="true"/>
+
+    <dynamicMount triggerNode="dynamicMountTrigger" triggerForceAcceleration="4" additionalMountDistance="1.68" jointTransY="0.131" jointLimitToRotY="true"/>
+    <tensionBeltObject>
+        <meshNodes>
+            <meshNode node="beltPackage"/>
+        </meshNodes>
+    </tensionBeltObject>
+
+    <i3dMappings>
+        <i3dMapping id="mountPoint" node="0&gt;5"/>
+        <i3dMapping id="dynamicMountTrigger" node="0&gt;2"/>
+        <i3dMapping id="beltPackage" node="0&gt;0"/>
+    </i3dMappings>
+</vehicle>

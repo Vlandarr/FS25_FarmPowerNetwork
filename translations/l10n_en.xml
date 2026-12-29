@@ -1,0 +1,307 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<l10n>
+    <texts>
+        <text name="psa_pack_name" text="Battery Pack 50 kWh"/>
+        <text name="psa_pack_function" text="A 50 kWh pack for a battery cabinet or battery skid. It keeps its charge and wear wherever it goes."/>
+        <text name="psa_packPallet_name" text="Battery Packs 50 kWh (Pallet)"/>
+        <text name="psa_packPallet_function" text="One to three 50 kWh packs, delivered uncharged. Take them off the pallet one by one and put them into an empty slot of a battery cabinet or skid."/>
+        <text name="psa_packSmall_name" text="Battery Pack 15 kWh"/>
+        <text name="psa_packSmall_function" text="A 15 kWh pack for the 90 kWh battery cabinet. It keeps its charge and wear wherever it goes."/>
+        <text name="psa_packSmallPallet_name" text="Battery Packs 15 kWh (Pallet)"/>
+        <text name="psa_packSmallPallet_function" text="One to three 15 kWh packs, delivered uncharged. Take them off the pallet one by one and put them into an empty slot of a 90 kWh battery cabinet. They don't fit the larger units."/>
+        <text name="psa_cabinet_name" text="Battery Cabinet 400 kWh"/>
+        <text name="psa_cabinet_function" text="Stores electricity from wind, sun, Heizo-ePower and Used Oil Generator: 8 packs of 50 kWh, delivered uncharged. Take it to the spot with forks and install it on foot. With an inverter it powers ADS equipment and electric charging stations. Once a year it needs its air filter (size S) cleaned, its 30 l of coolant checked and its batteries balanced."/>
+        <text name="psa_cabinetSmall_name" text="Battery Cabinet 90 kWh"/>
+        <text name="psa_cabinetSmall_function" text="The small one to start with. Stores electricity from wind, sun, Heizo-ePower and Used Oil Generator: 6 packs of 15 kWh, delivered uncharged. Take it to the spot with forks and install it on foot. The 12 kW hybrid inverter is enough for it. Once a year it needs its air filter (size S) cleaned, its 10 l of coolant checked and its batteries balanced."/>
+        <text name="psa_skid_name" text="Battery Skid 2 MWh"/>
+        <text name="psa_skid_function" text="Stores electricity from wind, sun, Heizo-ePower and Used Oil Generator: 40 packs of 50 kWh, delivered uncharged. Bring it to the spot and install it on foot. With an inverter it powers ADS equipment and electric charging stations. Wind and sun only charge it through a 350 kW inverter. Once a year it needs its air filter (size M) cleaned, its 150 l of coolant checked and its batteries balanced."/>
+        <text name="psa_config_amount" text="Quantity"/>
+        <text name="psa_amount_1" text="1 Pack"/>
+        <text name="psa_amount_2" text="2 Packs"/>
+        <text name="psa_amount_3" text="3 Packs"/>
+        <text name="psa_info_packs" text="Battery packs"/>
+        <text name="psa_info_stored" text="Stored"/>
+        <text name="psa_info_capacity" text="Capacity now / new"/>
+        <text name="psa_info_replace" text="Packs to replace"/>
+        <text name="psa_info_weakest" text="Pack holding others back"/>
+        <text name="psa_info_weakestDoor" text="DC %02d, no. %d from the bottom (%.0f %%)"/>
+        <text name="psa_info_weakestPack" text="No. %d from the bottom (%.0f %%)"/>
+        <text name="psa_advice_good" text="Good"/>
+        <text name="psa_advice_plan" text="Plan replacement"/>
+        <text name="psa_advice_replace" text="Replace"/>
+        <text name="psa_advice_worn" text="Worn out"/>
+        <text name="psa_screen_discharged" text="Discharged %s"/>
+        <text name="psa_screen_off" text="Off"/>
+        <text name="psa_screen_coolantLow" text="Coolant low"/>
+        <text name="psa_screen_noCoolant" text="No coolant"/>
+        <text name="psa_screen_coolantOld" text="Coolant old"/>
+        <text name="psa_screen_filterClogged" text="Filter clogged"/>
+        <text name="psa_screen_filterMissing" text="Air filter missing"/>
+        <text name="psa_screen_unbalanced" text="Packs out of balance"/>
+        <text name="psa_info_health" text="Battery health"/>
+        <text name="psa_info_generators" text="Wind and solar, last hour"/>
+        <text name="psa_care_filter" text="Air filter"/>
+        <text name="psa_care_coolant" text="Coolant"/>
+        <text name="psa_care_balancing" text="Balancing"/>
+        <text name="psa_care_fine" text="fine"/>
+        <text name="psa_care_due" text="due"/>
+        <text name="psa_care_overdue" text="overdue"/>
+        <text name="psa_care_attention" text="Needs attention"/>
+        <text name="psa_care_wearHigher" text="Faster wear"/>
+        <text name="psa_care_coolantLow" text="Coolant low"/>
+        <text name="psa_care_noCoolant" text="No coolant"/>
+        <text name="psa_care_coolantOld" text="Coolant old"/>
+        <text name="psa_care_filterClogged" text="Filter clogged"/>
+        <text name="psa_care_filterMissing" text="Air filter missing"/>
+        <text name="psa_care_unbalanced" text="Packs out of balance"/>
+        <text name="psa_care_switchOff" text="Switch the unit off first"/>
+        <text name="psa_care_level" text="Coolant: %.1f of %.0f l"/>
+        <text name="psa_care_filterTake" text="Take out air filter (%.0f %% clogged)"/>
+        <text name="psa_care_filterInsert" text="Insert air filter"/>
+        <text name="psa_care_filterSize" text="Needs an air filter of size %s"/>
+        <text name="psa_care_balance" text="Balance battery packs"/>
+        <text name="psa_care_balanceRunning" text="Balancing, stay here"/>
+        <text name="psa_care_balanceNone" text="Packs are balanced"/>
+        <text name="psa_care_service" text="Service everything: %s"/>
+        <text name="psa_care_show" text="Show condition"/>
+        <text name="psa_care_serviceNone" text="Nothing to service"/>
+        <text name="psa_care_serviceTitle" text="Workshop service"/>
+        <text name="psa_care_exactFilter" text="Air filter: %.0f %% clogged"/>
+        <text name="psa_care_exactCoolant" text="Coolant: %.1f of %.0f l"/>
+        <text name="psa_care_exactBalance" text="Balanced %.0f full cycles ago"/>
+        <text name="psa_care_exactWear" text="Extra battery wear: %.0f %%"/>
+        <text name="psa_care_jobFilter" text="New air filter: %s"/>
+        <text name="psa_care_jobTopUp" text="Top up coolant: %s"/>
+        <text name="psa_care_jobChange" text="Change coolant: %s"/>
+        <text name="psa_care_jobBalance" text="Balance packs: %s"/>
+        <text name="psa_care_total" text="Total: %s"/>
+        <text name="psa_care_noMoney" text="Not enough money."/>
+        <text name="psa_switch_on" text="Switch on"/>
+        <text name="psa_switch_off" text="Switch off"/>
+        <text name="psa_set_gridMode" text="Change grid charging: %s"/>
+        <text name="psa_set_gridLimit" text="Change grid charge limit: %d %%"/>
+        <text name="psa_set_sourceLimit" text="Change sun, wind and production limit: %d %%"/>
+        <text name="psa_set_reserve" text="Change reserve: %d %%"/>
+        <text name="psa_grid_off" text="off"/>
+        <text name="psa_grid_night" text="at night"/>
+        <text name="psa_grid_always" text="any time"/>
+        <text name="psa_info_switch" text="Main switch"/>
+        <text name="psa_info_off" text="Off"/>
+        <text name="psa_info_grid" text="Charges from the grid"/>
+        <text name="psa_info_sourceLimit" text="Sun, wind, production limit"/>
+        <text name="psa_info_reserve" text="Reserve"/>
+        <text name="psa_production_store" text="Charge storage first"/>
+        <text name="psa_production_sell" text="Sell power directly"/>
+        <text name="psa_set_sellOff" text="Sell stored power: off"/>
+        <text name="psa_set_sell" text="Sell stored power above %d %%"/>
+        <text name="psa_info_sell" text="Selling"/>
+        <text name="psa_info_sellAbove" text="Above %d %%"/>
+        <text name="psa_info_sellNoInverter" text="Above %d %%, needs a 350 kW inverter"/>
+        <text name="psa_power_title" text="Power"/>
+        <text name="psa_power_noInverter" text="Wasted: no inverter in range"/>
+        <text name="psa_power_noStorage" text="Wasted: no storage here, selling needs a 350 kW inverter in range"/>
+        <text name="psa_power_tooLarge" text="Wasted: the storage here is too large to charge, that needs a 350 kW inverter"/>
+        <text name="psa_power_stored" text="Charges storage"/>
+        <text name="psa_power_storedSold" text="Charges storage, the rest is sold"/>
+        <text name="psa_power_storedLost" text="Charges storage, the rest is wasted without a 350 kW inverter in range"/>
+        <text name="psa_power_sold" text="Sold"/>
+        <text name="psa_waste_noInverter" text="%s: power is wasted. It needs an inverter in range to be stored, and a 350 kW inverter to be sold."/>
+        <text name="psa_waste_noSale" text="%s: some power is wasted. What is not stored can only be sold with a 350 kW inverter in range."/>
+        <text name="psa_place_noInverter" text="No inverter in range: its power will be wasted"/>
+        <text name="psa_station_name" text="Electric Charging Station"/>
+        <text name="psa_station_function" text="Farm Power Network (ADS): charges electric vehicles from battery storage, free of charge, when both have an inverter in range. Without stored power it uses the grid if an EM-100 or EM-150 is within 100 m, billed by ADS."/>
+        <text name="psa_fastCharger_name" text="Fast Charger 270 kW"/>
+        <text name="psa_fastCharger_function" text="Farm Power Network (ADS): charges electric vehicles 5 times as fast as the Electric Charging Station, but 5 % of the power is lost. It uses stored electricity free of charge when it and the storage each have an inverter in range. Without stored power it uses the grid if an EM-100 or EM-150 is within 100 m, billed by ADS."/>
+        <text name="psa_ultraCharger_name" text="Ultra Charger 1080 kW"/>
+        <text name="psa_ultraCharger_function" text="Farm Power Network (ADS): charges electric vehicles 20 times as fast as the Electric Charging Station, but 10 % of the power is lost. It uses stored electricity free of charge when it and the storage each have an inverter in range. Without stored power it uses the grid if an EM-100 or EM-150 is within 100 m, billed by ADS."/>
+        <text name="psa_station_noPower" text="No power: no stored electricity and no EM-100 or EM-150 within %d m"/>
+        <text name="psa_station_storage" text="Charging from storage (free)"/>
+        <text name="psa_station_grid" text="Charging from the grid (billed by ADS)"/>
+        <text name="psa_info_network" text="All storage at these inverters"/>
+        <text name="psa_category" text="Power"/>
+        <text name="psa_wheel_title" text="Power settings"/>
+        <text name="psa_wheel_close" text="Close"/>
+        <text name="psa_wheel_hint" text="Click: next, right click: back"/>
+        <text name="psa_dismantle_ask" text="Remove and pack it?"/>
+        <text name="psa_door_open" text="Open door"/>
+        <text name="psa_door_close" text="Close door"/>
+        <text name="psa_pack_insert" text="Insert battery pack"/>
+        <text name="psa_pack_insertAction" text="Insert battery pack"/>
+        <text name="psa_pack_wrongKind" text="Doesn't fit: this unit takes %d kWh packs"/>
+        <text name="psa_pack_take" text="Take battery pack (%.0f kWh, health %.0f %%)"/>
+        <text name="psa_pack_takeWeakest" text="Take battery pack (%.0f kWh, health %.0f %%, holds others back)"/>
+        <text name="psa_shopFull" text="No free space at the shop"/>
+        <text name="psa_inventory_contents" text="%d of %d packs, %.0f kWh, health %.0f %%"/>
+        <text name="psa_reset_loses" text="The oil in its tank and its stored power will be lost."/>
+        <text name="psa_inventory_plant" text="Power generation"/>
+        <text name="psa_inventory_purpose" text="Power storage"/>
+        <text name="psa_delivery_install" text="Install"/>
+        <text name="psa_delivery_confirm" text="Install here"/>
+        <text name="psa_delivery_cancel" text="Cancel installation"/>
+        <text name="psa_delivery_noRoom" text="Doesn't fit here"/>
+        <text name="psa_delivery_needsWrench" text="Take the impact wrench to install this"/>
+        <text name="psa_delivery_blocked" text="It can't be installed here"/>
+        <text name="psa_delivery_otherFarm" text="This belongs to another farm"/>
+        <text name="psa_delivery_notYourLand" text="You have to own this land"/>
+        <text name="psa_delivery_notFlat" text="The ground isn't flat here"/>
+        <text name="psa_delivery_snap" text="15° steps"/>
+        <text name="psa_snap_turnOn" text="Snap angle: turn on"/>
+        <text name="psa_snap_turnOff" text="Snap angle: turn off"/>
+        <text name="input_PSA_ROTATE" text="Turn storage"/>
+        <text name="input_PSA_ROTATE_1" text="Turn storage left"/>
+        <text name="input_PSA_ROTATE_2" text="Turn storage right"/>
+        <text name="input_PSA_SNAP" text="Snap storage angle"/>
+        <text name="psa_station_noInverter" text="No power: no inverter in range and no EM-100 or EM-150 within %d m"/>
+        <text name="psa_info_inverter" text="Inverter"/>
+        <text name="psa_info_noInverter" text="None in range, only storing"/>
+        <text name="psa_inverter_name" text="String Inverter 100 kW"/>
+        <text name="psa_inverter_function" text="Connects battery cabinets and battery skids: ADS equipment and electric charging stations use stored power, and wind turbines, solar panels and productions charge it, when they and the storage are within 100 m of the inverter. It can't charge battery skids. It can't sell: power that finds no room in storage is lost. Delivered on a pallet. Take it to a building with forks and hang it on a wall on foot."/>
+        <text name="psa_inverter_range" text="Range"/>
+        <text name="psa_inverter_link" text="Inverters in range of each other work as one network. In its range greenhouses get water when a water pump is in the network, 20 kWh for 1,000 litres, and with Enhanced power usage (game settings) productions pay 90 % of their running costs with stored power. With empty hands you can show its range as a ring on the ground. Linked inverters pass stored power on without loss. From other networks of the farm it also arrives, at any distance: sent through the grid, with 20 % lost on the way. For greenhouses the grid helps out when stored power runs short and an EM-100 or EM-150 is within 100 m of the pump, billed by ADS."/>
+        <text name="psa_inverter_storage" text="Storage in its network"/>
+        <text name="psa_inverter_others" text="From other networks"/>
+        <text name="psa_inverter_none" text="None"/>
+        <text name="psa_info_smallInverter" text="Supplies power, too large to charge here"/>
+        <text name="psa_inverter_tooLarge" text="Too large to charge"/>
+        <text name="psa_inverterLarge_name" text="String Inverter 350 kW"/>
+        <text name="psa_inverterLarge_function" text="Connects battery cabinets and battery skids: ADS equipment and electric charging stations use stored power, and wind turbines, solar panels and productions charge it, when they and the storage are within 150 m of the inverter. It also sells their power. Delivered on a pallet. Take it to the spot with forks and set it up on the ground on foot."/>
+        <text name="psa_hybrid_name" text="Hybrid Inverter 12 kW"/>
+        <text name="psa_hybrid_function" text="Inverter for the 90 kWh battery cabinet, it can't sell. It also supplies power from larger storage, but can't charge it. It reaches 50 m. Delivered on a pallet, for a wall or with a stand. Install it on foot."/>
+        <text name="psa_config_mounting" text="Mounting"/>
+        <text name="psa_mounting_wall" text="On a wall"/>
+        <text name="psa_mounting_stand" text="With a stand"/>
+        <text name="psa_box_water" text="Greenhouse water"/>
+        <text name="psa_box_hasPump" text="Ready"/>
+        <text name="psa_box_noPower" text="No stored power"/>
+        <text name="psa_box_grid" text="Grid power"/>
+        <text name="psa_menu_title" text="Farm Power Network"/>
+        <text name="psa_menu_enhanced" text="Enhanced power usage"/>
+        <text name="psa_menu_enhancedHelp" text="%.0f %% of the running costs of productions in range of an inverter are paid with stored power instead of money. What storage can't cover is still paid with money."/>
+        <text name="psa_menu_ring" text="Show inverter range for"/>
+        <text name="psa_menu_ringHelp" text="How long the ring around an inverter stays when you show its range with empty hands. You can also hide it earlier at the inverter. Only you see the ring."/>
+        <text name="psa_menu_minutes" text="%d minutes"/>
+        <text name="psa_ring_show" text="Show range (%.0f m)"/>
+        <text name="psa_ring_hide" text="Hide range"/>
+        <text name="psa_heizo_function" text="Makes 168 kWh of electric charge an hour on months of one day, and the same per month on longer ones, out of wood chips or straw, worth about 10 % more than selling the fuel. With both running it makes half from each. Set the electricity to distribute in the production menu to fill battery cabinets and skids anywhere on the map. Tip loose material or drop straw bales on the grate at the back."/>
+        <text name="psa_usedOil_line" text="Used oil"/>
+        <text name="psa_monitor_name" text="Power Monitor EM-150"/>
+        <text name="psa_monitor_function" text="Shows the electricity of your farm on its screen: how much is stored, coming in, going out and sold right now, and the sums of today, yesterday and this month. It counts all storage, wherever the monitor hangs. Delivered in a carton that can be carried by hand. Hang it on a wall on foot. Behind its door, MENU goes on to the next period and RESET back to today. It also connects charging stations and water pumps within 100 m to the grid, like an EM-100. Greenhouses within 100 m of it get water from such a pump, too."/>
+        <text name="psa_pump_name" text="Electric Water Pump VPT 750"/>
+        <text name="psa_pump_function" text="Farm Power Network (ADS): a well that fills tankers with water, 800 litres a second, for electricity instead of money: 10 kWh for 1,000 litres. It uses stored electricity free of charge when it and the storage each have an inverter in range. Without stored power it uses the grid if an EM-100 or EM-150 is within 100 m, billed by ADS. Once an hour it also gives water to greenhouses in the network of an inverter near it, or within 100 m of the same EM-100 or EM-150."/>
+        <text name="psa_pump_storage" text="Pumping with stored power (free)"/>
+        <text name="psa_pump_grid" text="Pumping with grid power (billed by ADS)"/>
+        <text name="psa_usedOil_function" text="Makes 95 kWh of electric charge out of 8 litres of used oil, in an hour on months of one day and the same per month on longer ones. The tank holds 946 litres and is filled by hand: with the gun of the oil trolley, with a canister, with the LP-200 hand pump out of a drum beside the filler, or straight out of a drain pan, a drain cart or the waste hose of a service truck. Used coolant and mixed fluids are not accepted. Set the electricity to distribute in the production menu to fill battery cabinets and skids anywhere on the map."/>
+        <text name="psa_usedOil_install" text="From the store it arrives as one piece: take it to the spot with forks or on a trailer and install it on foot. It runs once it is installed. Empty 850 kg, about 1.7 t with a full tank."/>
+        <text name="psa_color_graphite" text="Graphite"/>
+        <text name="psa_color_navy" text="Navy"/>
+        <text name="psa_color_olive" text="Olive"/>
+        <text name="psa_usedOil_level" text="Used oil tank: %.0f of %.0f l"/>
+        <text name="psa_usedOil_pump" text="Pump out of the drum"/>
+        <text name="psa_usedOil_stop" text="Stop pumping"/>
+        <text name="psa_delivery_noWall" text="Aim at a wall within reach"/>
+<!-- VARIO V2 off
+        <text name="psa_info_operation" text="On the trailer"/>
+        <text name="psa_operation_on" text="Supplying power"/>
+        <text name="psa_operation_driving" text="Only storing while driving"/>
+        <text name="psa_skid_vario" text="It can also stay locked onto a Fliegl Vario V2 and works there while it stands."/>
+VARIO V2 end -->
+        <!-- Farm Power Network shop -->
+        <text name="psa_shop_overview" text="Overview"/>
+        <text name="psa_shop_inverters" text="Inverters"/>
+        <text name="psa_shop_productions" text="Productions"/>
+        <text name="psa_shop_today" text="Today"/>
+        <text name="psa_shop_yesterday" text="Yesterday"/>
+        <text name="psa_shop_month" text="This month"/>
+        <text name="psa_shop_last" text="Last full hour"/>
+        <text name="psa_shop_stored" text="Stored now"/>
+        <text name="psa_shop_capacity" text="Capacity  %s"/>
+        <text name="psa_shop_bought" text="From grid  %s"/>
+        <text name="psa_shop_soldDirect" text="Direct sales  %s"/>
+        <text name="psa_shop_charged" text="Charged"/>
+        <text name="psa_shop_used" text="Consumed"/>
+        <text name="psa_shop_sold" text="Sold"/>
+        <text name="psa_shop_where" text="Where power goes"/>
+        <text name="psa_shop_destination" text="Destination"/>
+        <text name="psa_shop_share" text="Share"/>
+        <text name="psa_shop_energy" text="Energy used"/>
+        <text name="psa_shop_charger" text="EV chargers"/>
+        <text name="psa_shop_ads" text="ADS equipment"/>
+        <text name="psa_shop_pump" text="Water pump"/>
+        <text name="psa_shop_irrigation" text="Greenhouse irrigation"/>
+        <text name="psa_shop_transmission" text="Lost in transmission"/>
+        <text name="psa_shop_empty" text="No entries for this period"/>
+        <text name="psa_shop_totalUse" text="Total battery use   %s"/>
+        <text name="psa_shop_ofTotal" text="%s of battery use"/>
+        <text name="psa_shop_partial" text="Earlier totals include energy recorded before detailed metering began."/>
+        <text name="psa_shop_useNote" text="Includes charging and transmission losses. Grid power used directly is excluded."/>
+        <text name="psa_shop_net" text="Net battery flow   %s"/>
+        <text name="psa_shop_batteries" text="Battery storage now"/>
+        <text name="psa_shop_reserve" text="Reserve %s"/>
+        <text name="psa_shop_onMap" text="On map"/>
+        <text name="psa_shop_incoming" text="Incoming electricity"/>
+        <text name="psa_shop_source" text="Source"/>
+        <text name="psa_shop_type" text="Type"/>
+        <text name="psa_shop_network" text="Network"/>
+        <text name="psa_shop_made" text="Generated"/>
+        <text name="psa_shop_direct" text="Sold directly"/>
+        <text name="psa_shop_lost" text="Unused"/>
+        <text name="psa_shop_distribution" text="Energy from this source"/>
+        <text name="psa_shop_solar" text="Solar"/>
+        <text name="psa_shop_wind" text="Wind"/>
+        <text name="psa_shop_plant" text="Power production"/>
+        <text name="psa_shop_grid" text="ADS grid supply"/>
+        <text name="psa_shop_purchase" text="Grid purchase"/>
+        <text name="psa_shop_farm" text="Farm-wide"/>
+        <text name="psa_shop_genTotal" text="Generated  %s      Stored locally  %s      Grid purchases  %s      Unused  %s"/>
+        <text name="psa_shop_sales" text="Direct sales  %s      Battery sales  %s"/>
+        <text name="psa_shop_power" text="Power"/>
+        <text name="psa_shop_networks" text="Networks  %d"/>
+        <text name="psa_shop_members" text="Network %s     Inverters %d     Storage units %d"/>
+        <text name="psa_shop_arriving" text="From other networks  %s     Storage units %d"/>
+        <text name="psa_shop_saleYes" text="Can sell surplus power"/>
+        <text name="psa_shop_saleNo" text="No selling inverter on this network"/>
+        <text name="psa_shop_usable" text="Available now  %s     Reserve setting  %s"/>
+        <text name="psa_shop_max" text="Largest inverter  %d kW"/>
+        <text name="psa_shop_excluded" text="Storage too large to charge  %d"/>
+        <text name="psa_shop_legend" text="Orange  12 kW / 50 m       Green  100 kW / 100 m       Blue  350 kW / 150 m"/>
+        <text name="psa_shop_map" text="Farm map"/>
+        <text name="psa_shop_ranges" text="Ranges"/>
+        <text name="psa_shop_links" text="Links"/>
+        <text name="psa_shop_fit" text="Show all"/>
+        <text name="psa_shop_focus" text="Center"/>
+        <text name="psa_shop_expand" text="Expand"/>
+        <text name="psa_shop_collapse" text="Reduce"/>
+        <text name="psa_shop_noInverters" text="No inverters installed"/>
+        <text name="psa_shop_site" text="Facility"/>
+        <text name="psa_shop_product" text="Active recipes"/>
+        <text name="psa_shop_status" text="Power status"/>
+        <text name="psa_shop_draw" text="Current draw"/>
+        <text name="psa_shop_speed" text="Production speed"/>
+        <text name="psa_shop_normal" text="Normal"/>
+        <text name="psa_shop_boost" text="Boost"/>
+        <text name="psa_shop_generator" text="Power generator"/>
+        <text name="psa_shop_off" text="Enhanced power usage off"/>
+        <text name="psa_shop_range" text="Outside inverter range"/>
+        <text name="psa_shop_idle" text="Idle"/>
+        <text name="psa_shop_inputs" text="Missing ingredients"/>
+        <text name="psa_shop_outputs" text="Output storage full"/>
+        <text name="psa_shop_low" text="Insufficient power above reserve"/>
+        <text name="psa_shop_switchedOff" text="Battery switched off"/>
+        <text name="psa_shop_noBattery" text="No battery connected"/>
+        <text name="psa_shop_noBilling" text="Power billing not available"/>
+        <text name="psa_shop_paused" text="Boost waiting for power"/>
+        <text name="psa_shop_ready" text="Using stored power"/>
+        <text name="psa_shop_active" text="Boost active"/>
+        <text name="psa_shop_prodTotal" text="Facilities  %d      Boosted  %d      Battery use  %s"/>
+        <text name="psa_shop_siteUse" text="Now  %s      Period  %s"/>
+        <text name="psa_shop_estimate" text="Estimated demand while running"/>
+        <text name="psa_shop_blocked" text="Facilities that generate electricity cannot use Boost."/>
+        <text name="psa_shop_enableHint" text="A host or admin can enable enhanced power usage for all farms."/>
+        <text name="psa_shop_permission" text="Managing productions requires farm permission."/>
+        <text name="psa_shop_boostHint" text="Boost runs active recipes %.0f%% faster at %.0f× their normal hourly electricity use. On low power it pauses and resumes once the batteries have recharged."/>
+        <text name="psa_shop_turnOn" text="Enable enhanced power usage for all farms? Eligible productions will use stored electricity to cover running costs."/>
+        <text name="psa_shop_turnOff" text="Turn off enhanced power usage for all farms and reset boosted facilities to Normal?"/>
+        <text name="psa_shop_waiting" text="Reading farm meters…"/>
+        <text name="psa_shop_join" text="Join a farm to see its power network."/>
+    </texts>
+</l10n>

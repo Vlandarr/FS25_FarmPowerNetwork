@@ -1,0 +1,19 @@
+<?xml version='1.0' encoding='iso-8859-1'?>
+<i3D xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" name="rangeRing" version="1.6" xsi:noNamespaceSchemaLocation="http://i3d.giants.ch/schema/i3d-1.6.xsd">
+  <Asset>
+    <Export program="i3dConverter" version="1.0" />
+  </Asset>
+  <Files />
+  <Materials>
+    <Material name="psaRingSmall" materialId="1" diffuseColor="1 0.5 0.05 0.3" alphaBlending="true" emissiveColor="0.6 0.26 0.02 1" specularColor="0.1 1 0" />
+    <Material name="psaRingMedium" materialId="2" diffuseColor="0.15 0.9 0.3 0.3" alphaBlending="true" emissiveColor="0.05 0.5 0.14 1" specularColor="0.1 1 0" />
+    <Material name="psaRingLarge" materialId="3" diffuseColor="0.1 0.55 1 0.3" alphaBlending="true" emissiveColor="0.03 0.28 0.6 1" specularColor="0.1 1 0" />
+  </Materials>
+  <Shapes externalShapesFile="rangeRing.i3d.shapes">
+  </Shapes>
+  <Scene>
+    <Shape name="ringSmall" shapeId="1" nodeId="1" castsShadows="false" receiveShadows="false" materialIds="1" />
+    <Shape name="ringMedium" shapeId="2" nodeId="2" castsShadows="false" receiveShadows="false" materialIds="2" />
+    <Shape name="ringLarge" shapeId="3" nodeId="3" castsShadows="false" receiveShadows="false" materialIds="3" />
+  </Scene>
+</i3D>

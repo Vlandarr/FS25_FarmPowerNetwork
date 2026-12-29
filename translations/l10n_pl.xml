@@ -1,0 +1,307 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<l10n>
+    <texts>
+        <text name="psa_pack_name" text="Moduł akumulatorowy 50 kWh"/>
+        <text name="psa_pack_function" text="Moduł 50 kWh do szafy lub kontenera akumulatorowego. Zachowuje naładowanie i zużycie, gdziekolwiek trafi."/>
+        <text name="psa_packPallet_name" text="Moduły akumulatorowe 50 kWh (paleta)"/>
+        <text name="psa_packPallet_function" text="Od jednego do trzech modułów 50 kWh, dostarczanych bez ładunku. Zdejmuj je z palety pojedynczo i wkładaj w wolne miejsca szafy lub kontenera akumulatorowego."/>
+        <text name="psa_packSmall_name" text="Moduł akumulatorowy 15 kWh"/>
+        <text name="psa_packSmall_function" text="Moduł 15 kWh do szafy akumulatorowej 90 kWh. Zachowuje naładowanie i zużycie, gdziekolwiek trafi."/>
+        <text name="psa_packSmallPallet_name" text="Moduły akumulatorowe 15 kWh (paleta)"/>
+        <text name="psa_packSmallPallet_function" text="Od jednego do trzech modułów 15 kWh, dostarczanych bez ładunku. Zdejmuj je z palety pojedynczo i wkładaj w wolne miejsca szafy akumulatorowej 90 kWh. Do większych magazynów nie pasują."/>
+        <text name="psa_cabinet_name" text="Szafa akumulatorowa 400 kWh"/>
+        <text name="psa_cabinet_function" text="Magazynuje prąd z wiatru, słońca, Heizo-ePower i Used Oil Generator: 8 modułów po 50 kWh, dostarczanych bez ładunku. Zawieź ją na miejsce widłami i zamontuj pieszo. Z falownikiem zasila urządzenia ADS i stacje ładowania pojazdów elektrycznych. Raz w roku trzeba wyczyścić filtr powietrza (rozmiar S), sprawdzić 30 l płynu chłodniczego i zbalansować akumulatory."/>
+        <text name="psa_cabinetSmall_name" text="Szafa akumulatorowa 90 kWh"/>
+        <text name="psa_cabinetSmall_function" text="Mała szafa na początek. Magazynuje prąd z wiatru, słońca, Heizo-ePower i Used Oil Generator: 6 modułów po 15 kWh, dostarczanych bez ładunku. Zawieź ją na miejsce widłami i zamontuj pieszo. Wystarczy do niej falownik hybrydowy 12 kW. Raz w roku trzeba wyczyścić filtr powietrza (rozmiar S), sprawdzić 10 l płynu chłodniczego i zbalansować akumulatory."/>
+        <text name="psa_skid_name" text="Kontener akumulatorowy 2 MWh"/>
+        <text name="psa_skid_function" text="Magazynuje prąd z wiatru, słońca, Heizo-ePower i Used Oil Generator: 40 modułów po 50 kWh, dostarczanych bez ładunku. Przywieź go na miejsce i zamontuj pieszo. Z falownikiem zasila urządzenia ADS i stacje ładowania pojazdów elektrycznych. Wiatr i słońce ładują go tylko przez falownik 350 kW. Raz w roku trzeba wyczyścić filtr powietrza (rozmiar M), sprawdzić 150 l płynu chłodniczego i zbalansować akumulatory."/>
+        <text name="psa_config_amount" text="Ilość"/>
+        <text name="psa_amount_1" text="1 moduł"/>
+        <text name="psa_amount_2" text="2 moduły"/>
+        <text name="psa_amount_3" text="3 moduły"/>
+        <text name="psa_info_packs" text="Moduły akumulatorowe"/>
+        <text name="psa_info_stored" text="Zmagazynowano"/>
+        <text name="psa_info_capacity" text="Pojemność teraz / nowa"/>
+        <text name="psa_info_replace" text="Moduły do wymiany"/>
+        <text name="psa_info_weakest" text="Moduł ograniczający inne"/>
+        <text name="psa_info_weakestDoor" text="DC %02d, nr %d od dołu (%.0f %%)"/>
+        <text name="psa_info_weakestPack" text="Nr %d od dołu (%.0f %%)"/>
+        <text name="psa_advice_good" text="Dobry"/>
+        <text name="psa_advice_plan" text="Zaplanuj wymianę"/>
+        <text name="psa_advice_replace" text="Wymień"/>
+        <text name="psa_advice_worn" text="Zużyty"/>
+        <text name="psa_screen_discharged" text="Rozladowano %s"/>
+        <text name="psa_screen_off" text="Wylaczone"/>
+        <text name="psa_screen_coolantLow" text="Niski poziom plynu"/>
+        <text name="psa_screen_noCoolant" text="Brak plynu"/>
+        <text name="psa_screen_coolantOld" text="Stary plyn chlodniczy"/>
+        <text name="psa_screen_filterClogged" text="Filtr zapchany"/>
+        <text name="psa_screen_filterMissing" text="Brak filtra powietrza"/>
+        <text name="psa_screen_unbalanced" text="Moduly niezbalansowane"/>
+        <text name="psa_info_health" text="Stan akumulatorów"/>
+        <text name="psa_info_generators" text="Wiatr i słońce, ostatnia godzina"/>
+        <text name="psa_care_filter" text="Filtr powietrza"/>
+        <text name="psa_care_coolant" text="Płyn chłodniczy"/>
+        <text name="psa_care_balancing" text="Balansowanie"/>
+        <text name="psa_care_fine" text="w porządku"/>
+        <text name="psa_care_due" text="do zrobienia"/>
+        <text name="psa_care_overdue" text="po terminie"/>
+        <text name="psa_care_attention" text="Wymaga uwagi"/>
+        <text name="psa_care_wearHigher" text="Duże zużycie"/>
+        <text name="psa_care_coolantLow" text="Niski poziom płynu"/>
+        <text name="psa_care_noCoolant" text="Brak płynu"/>
+        <text name="psa_care_coolantOld" text="Stary płyn chłodniczy"/>
+        <text name="psa_care_filterClogged" text="Filtr zapchany"/>
+        <text name="psa_care_filterMissing" text="Brak filtra powietrza"/>
+        <text name="psa_care_unbalanced" text="Moduły niezbalansowane"/>
+        <text name="psa_care_switchOff" text="Najpierw wyłącz urządzenie"/>
+        <text name="psa_care_level" text="Płyn chłodniczy: %.1f z %.0f l"/>
+        <text name="psa_care_filterTake" text="Wyjmij filtr powietrza (zapchany %.0f %%)"/>
+        <text name="psa_care_filterInsert" text="Włóż filtr powietrza"/>
+        <text name="psa_care_filterSize" text="Wymaga filtra powietrza w rozmiarze %s"/>
+        <text name="psa_care_balance" text="Zbalansuj moduły akumulatorowe"/>
+        <text name="psa_care_balanceRunning" text="Balansowanie, zostań tutaj"/>
+        <text name="psa_care_balanceNone" text="Moduły są zbalansowane"/>
+        <text name="psa_care_service" text="Pełny serwis: %s"/>
+        <text name="psa_care_show" text="Pokaż stan"/>
+        <text name="psa_care_serviceNone" text="Nic do serwisowania"/>
+        <text name="psa_care_serviceTitle" text="Serwis warsztatowy"/>
+        <text name="psa_care_exactFilter" text="Filtr powietrza: zapchany %.0f %%"/>
+        <text name="psa_care_exactCoolant" text="Płyn chłodniczy: %.1f z %.0f l"/>
+        <text name="psa_care_exactBalance" text="Balansowanie: %.0f pełnych cykli temu"/>
+        <text name="psa_care_exactWear" text="Dodatkowe zużycie akumulatorów: %.0f %%"/>
+        <text name="psa_care_jobFilter" text="Nowy filtr powietrza: %s"/>
+        <text name="psa_care_jobTopUp" text="Dopełnij płyn chłodniczy: %s"/>
+        <text name="psa_care_jobChange" text="Wymień płyn chłodniczy: %s"/>
+        <text name="psa_care_jobBalance" text="Zbalansuj moduły: %s"/>
+        <text name="psa_care_total" text="Razem: %s"/>
+        <text name="psa_care_noMoney" text="Za mało pieniędzy."/>
+        <text name="psa_switch_on" text="Włącz"/>
+        <text name="psa_switch_off" text="Wyłącz"/>
+        <text name="psa_set_gridMode" text="Zmień ładowanie z sieci: %s"/>
+        <text name="psa_set_gridLimit" text="Zmień limit ładowania z sieci: %d %%"/>
+        <text name="psa_set_sourceLimit" text="Zmień limit ładowania ze słońca, wiatru i produkcji: %d %%"/>
+        <text name="psa_set_reserve" text="Zmień rezerwę: %d %%"/>
+        <text name="psa_grid_off" text="wył."/>
+        <text name="psa_grid_night" text="w nocy"/>
+        <text name="psa_grid_always" text="zawsze"/>
+        <text name="psa_info_switch" text="Wyłącznik główny"/>
+        <text name="psa_info_off" text="Wyłączony"/>
+        <text name="psa_info_grid" text="Ładowanie z sieci"/>
+        <text name="psa_info_sourceLimit" text="Limit: słońce, wiatr, produkcja"/>
+        <text name="psa_info_reserve" text="Rezerwa"/>
+        <text name="psa_production_store" text="Najpierw ładuj magazyn"/>
+        <text name="psa_production_sell" text="Sprzedawaj prąd od razu"/>
+        <text name="psa_set_sellOff" text="Sprzedaż prądu z magazynu: wył."/>
+        <text name="psa_set_sell" text="Sprzedaż prądu z magazynu powyżej %d %%"/>
+        <text name="psa_info_sell" text="Sprzedaż"/>
+        <text name="psa_info_sellAbove" text="Powyżej %d %%"/>
+        <text name="psa_info_sellNoInverter" text="Powyżej %d %%, wymaga falownika 350 kW"/>
+        <text name="psa_power_title" text="Prąd"/>
+        <text name="psa_power_noInverter" text="Przepada: brak falownika w zasięgu"/>
+        <text name="psa_power_noStorage" text="Przepada: brak magazynu, a sprzedaż wymaga falownika 350 kW w zasięgu"/>
+        <text name="psa_power_tooLarge" text="Przepada: magazyn jest tu za duży do ładowania, potrzebny falownik 350 kW"/>
+        <text name="psa_power_stored" text="Ładuje magazyn"/>
+        <text name="psa_power_storedSold" text="Ładuje magazyn, reszta na sprzedaż"/>
+        <text name="psa_power_storedLost" text="Ładuje magazyn, reszta przepada bez falownika 350 kW w zasięgu"/>
+        <text name="psa_power_sold" text="Sprzedawany"/>
+        <text name="psa_waste_noInverter" text="%s: prąd przepada. Do magazynowania potrzebny jest falownik w zasięgu, a do sprzedaży falownik 350 kW."/>
+        <text name="psa_waste_noSale" text="%s: część prądu przepada. To, co nie trafi do magazynu, można sprzedać tylko z falownikiem 350 kW w zasięgu."/>
+        <text name="psa_place_noInverter" text="Brak falownika w zasięgu: prąd będzie przepadał"/>
+        <text name="psa_station_name" text="Stacja ładowania pojazdów"/>
+        <text name="psa_station_function" text="Farm Power Network (ADS): ładuje pojazdy elektryczne z magazynów energii za darmo, gdy stacja i magazyn mają w zasięgu dowolny falownik. Bez zmagazynowanego prądu korzysta z sieci, jeśli w promieniu 100 m jest EM-100 lub EM-150, a koszty rozlicza ADS."/>
+        <text name="psa_fastCharger_name" text="Szybka ładowarka 270 kW"/>
+        <text name="psa_fastCharger_function" text="Farm Power Network (ADS): ładuje pojazdy elektryczne 5 razy szybciej niż stacja ładowania pojazdów, ale 5 % prądu przepada. Korzysta za darmo ze zmagazynowanego prądu, gdy ładowarka i magazyn mają w zasięgu dowolny falownik. Bez zmagazynowanego prądu korzysta z sieci, jeśli w promieniu 100 m jest EM-100 lub EM-150, a koszty rozlicza ADS."/>
+        <text name="psa_ultraCharger_name" text="Ultraszybka ładowarka 1080 kW"/>
+        <text name="psa_ultraCharger_function" text="Farm Power Network (ADS): ładuje pojazdy elektryczne 20 razy szybciej niż stacja ładowania pojazdów, ale 10 % prądu przepada. Korzysta za darmo ze zmagazynowanego prądu, gdy ładowarka i magazyn mają w zasięgu dowolny falownik. Bez zmagazynowanego prądu korzysta z sieci, jeśli w promieniu 100 m jest EM-100 lub EM-150, a koszty rozlicza ADS."/>
+        <text name="psa_station_noPower" text="Brak zasilania: brak prądu w magazynie i brak EM-100 lub EM-150 w promieniu %d m"/>
+        <text name="psa_station_storage" text="Ładowanie z magazynu (za darmo)"/>
+        <text name="psa_station_grid" text="Ładowanie z sieci (rozlicza ADS)"/>
+        <text name="psa_info_network" text="Wszystkie magazyny przy tych falownikach"/>
+        <text name="psa_category" text="Prąd"/>
+        <text name="psa_wheel_title" text="Ustawienia prądu"/>
+        <text name="psa_wheel_close" text="Zamknij"/>
+        <text name="psa_wheel_hint" text="Klik: dalej, prawy klik: wstecz"/>
+        <text name="psa_dismantle_ask" text="Zdemontować i zapakować?"/>
+        <text name="psa_door_open" text="Otwórz drzwi"/>
+        <text name="psa_door_close" text="Zamknij drzwi"/>
+        <text name="psa_pack_insert" text="Włóż moduł akumulatorowy"/>
+        <text name="psa_pack_insertAction" text="Włóż moduł akumulatorowy"/>
+        <text name="psa_pack_wrongKind" text="Nie pasuje: tu wchodzą moduły %d kWh"/>
+        <text name="psa_pack_take" text="Weź moduł akumulatorowy (%.0f kWh, stan %.0f %%)"/>
+        <text name="psa_pack_takeWeakest" text="Weź moduł akumulatorowy (%.0f kWh, stan %.0f %%, ogranicza inne)"/>
+        <text name="psa_shopFull" text="Brak wolnego miejsca przy sklepie"/>
+        <text name="psa_inventory_contents" text="Moduły: %d z %d, %.0f kWh, stan %.0f %%"/>
+        <text name="psa_reset_loses" text="Olej ze zbiornika i zmagazynowany prąd przepadną."/>
+        <text name="psa_inventory_plant" text="Wytwarzanie prądu"/>
+        <text name="psa_inventory_purpose" text="Magazyn energii"/>
+        <text name="psa_delivery_install" text="Zamontuj"/>
+        <text name="psa_delivery_confirm" text="Zamontuj tutaj"/>
+        <text name="psa_delivery_cancel" text="Anuluj montaż"/>
+        <text name="psa_delivery_noRoom" text="Nie mieści się tutaj"/>
+        <text name="psa_delivery_needsWrench" text="Do montażu weź klucz udarowy"/>
+        <text name="psa_delivery_blocked" text="Tutaj nie można tego zamontować"/>
+        <text name="psa_delivery_otherFarm" text="To należy do innego gospodarstwa"/>
+        <text name="psa_delivery_notYourLand" text="Ta ziemia musi należeć do ciebie"/>
+        <text name="psa_delivery_notFlat" text="Podłoże nie jest tu równe"/>
+        <text name="psa_delivery_snap" text="Co 15°"/>
+        <text name="psa_snap_turnOn" text="Przyciąganie kąta: włącz"/>
+        <text name="psa_snap_turnOff" text="Przyciąganie kąta: wyłącz"/>
+        <text name="input_PSA_ROTATE" text="Obróć magazyn"/>
+        <text name="input_PSA_ROTATE_1" text="Obróć magazyn w lewo"/>
+        <text name="input_PSA_ROTATE_2" text="Obróć magazyn w prawo"/>
+        <text name="input_PSA_SNAP" text="Przyciąganie kąta magazynu"/>
+        <text name="psa_station_noInverter" text="Brak zasilania: brak falownika w zasięgu i EM-100 lub EM-150 w promieniu %d m"/>
+        <text name="psa_info_inverter" text="Falownik"/>
+        <text name="psa_info_noInverter" text="Brak w zasięgu, tylko magazynuje"/>
+        <text name="psa_inverter_name" text="Falownik stringowy 100 kW"/>
+        <text name="psa_inverter_function" text="Łączy szafy i kontenery akumulatorowe: urządzenia ADS i stacje ładowania pojazdów korzystają ze zmagazynowanego prądu, a turbiny wiatrowe, panele słoneczne i produkcje ładują magazyn, gdy one i magazyn są w promieniu 100 m od falownika. Nie może ładować kontenerów akumulatorowych. Nie może sprzedawać: prąd, który nie zmieści się w magazynie, przepada. Dostarczany na palecie. Zawieź go widłami do budynku i zawieś pieszo na ścianie."/>
+        <text name="psa_inverter_range" text="Zasięg"/>
+        <text name="psa_inverter_link" text="Falowniki, które są w swoim zasięgu, działają jako jedna sieć. W jego zasięgu szklarnie dostają wodę, gdy w sieci jest pompa wody, 20 kWh na 1000 litrów, a przy rozszerzonym użyciu prądu (ustawienia gry) produkcje płacą 90 % kosztów działania zmagazynowanym prądem. Z pustymi rękami możesz pokazać jego zasięg jako pierścień na ziemi. Połączone falowniki przekazują zmagazynowany prąd bez strat. Dociera on też z innych sieci gospodarstwa, z dowolnej odległości: przesłany siecią energetyczną, ze stratą 20 % po drodze. Szklarniom pomaga sieć energetyczna, gdy zmagazynowanego prądu jest za mało, a w promieniu 100 m od pompy jest EM-100 lub EM-150; koszty rozlicza ADS."/>
+        <text name="psa_inverter_storage" text="Magazyny w jego sieci"/>
+        <text name="psa_inverter_others" text="Z innych sieci"/>
+        <text name="psa_inverter_none" text="Brak"/>
+        <text name="psa_info_smallInverter" text="Dostarcza prąd, za duży do ładowania tutaj"/>
+        <text name="psa_inverter_tooLarge" text="Za duże do ładowania"/>
+        <text name="psa_inverterLarge_name" text="Falownik stringowy 350 kW"/>
+        <text name="psa_inverterLarge_function" text="Łączy szafy i kontenery akumulatorowe: urządzenia ADS i stacje ładowania pojazdów korzystają ze zmagazynowanego prądu, a turbiny wiatrowe, panele słoneczne i produkcje ładują magazyn, gdy one i magazyn są w promieniu 150 m od falownika. Sprzedaje też ich prąd. Dostarczany na palecie. Zawieź go widłami na miejsce i ustaw pieszo na ziemi."/>
+        <text name="psa_hybrid_name" text="Falownik hybrydowy 12 kW"/>
+        <text name="psa_hybrid_function" text="Falownik do szafy akumulatorowej 90 kWh, nie może sprzedawać. Dostarcza też prąd z większych magazynów, ale nie może ich ładować. Jego zasięg to 50 m. Dostarczany na palecie, na ścianę lub ze stojakiem. Zamontuj go pieszo."/>
+        <text name="psa_config_mounting" text="Montaż"/>
+        <text name="psa_mounting_wall" text="Na ścianie"/>
+        <text name="psa_mounting_stand" text="Ze stojakiem"/>
+        <text name="psa_box_water" text="Woda do szklarni"/>
+        <text name="psa_box_hasPump" text="Gotowe"/>
+        <text name="psa_box_noPower" text="Brak prądu"/>
+        <text name="psa_box_grid" text="Prąd z sieci"/>
+        <text name="psa_menu_title" text="Farm Power Network"/>
+        <text name="psa_menu_enhanced" text="Rozszerzone użycie prądu"/>
+        <text name="psa_menu_enhancedHelp" text="%.0f %% kosztów działania produkcji w zasięgu falownika jest opłacane zmagazynowanym prądem zamiast pieniędzmi. Czego magazyn nie pokryje, nadal kosztuje pieniądze."/>
+        <text name="psa_menu_ring" text="Pokazuj zasięg falownika przez"/>
+        <text name="psa_menu_ringHelp" text="Jak długo pierścień wokół falownika pozostaje widoczny, gdy pokażesz jego zasięg z pustymi rękami. Przy falowniku możesz go też ukryć wcześniej. Pierścień widzisz tylko ty."/>
+        <text name="psa_menu_minutes" text="%d min"/>
+        <text name="psa_ring_show" text="Pokaż zasięg (%.0f m)"/>
+        <text name="psa_ring_hide" text="Ukryj zasięg"/>
+        <text name="psa_heizo_function" text="Wytwarza ze zrębków lub słomy 168 kWh prądu na godzinę przy miesiącach jednodniowych, a przy dłuższych tyle samo na miesiąc. Prąd jest wart około 10 % więcej niż sprzedaż paliwa. Gdy działają obie linie, każda daje połowę. Ustaw w menu produkcji dystrybucję prądu, aby ładować szafy i kontenery akumulatorowe na całej mapie. Wysyp luźny materiał lub zrzuć bele słomy na ruszt z tyłu."/>
+        <text name="psa_usedOil_line" text="Olej przepracowany"/>
+        <text name="psa_monitor_name" text="Monitor energii EM-150"/>
+        <text name="psa_monitor_function" text="Pokazuje na ekranie prąd twojego gospodarstwa: ile jest teraz zmagazynowane, ile wpływa, wypływa i jest sprzedawane, oraz sumy z dzisiaj, z wczoraj i z tego miesiąca. Liczy wszystkie magazyny, niezależnie od tego, gdzie wisi. Dostarczany w kartonie, który można przenieść w rękach. Powieś go na ścianie pieszo. Za drzwiczkami MENU przechodzi do następnego okresu, a RESET wraca do dzisiaj. Łączy też z siecią stacje ładowania i pompy wody w promieniu 100 m, tak jak EM-100. Szklarnie w promieniu 100 m też dostają wodę z takiej pompy."/>
+        <text name="psa_pump_name" text="Elektryczna pompa wody VPT 750"/>
+        <text name="psa_pump_function" text="Farm Power Network (ADS): studnia, która napełnia cysterny wodą, 800 litrów na sekundę, za prąd zamiast za pieniądze: 10 kWh na 1000 litrów. Korzysta za darmo ze zmagazynowanego prądu, gdy studnia i magazyn mają w zasięgu dowolny falownik. Bez zmagazynowanego prądu korzysta z sieci, jeśli w promieniu 100 m jest EM-100 lub EM-150, a koszty rozlicza ADS. Raz na godzinę daje też wodę szklarniom w sieci pobliskiego falownika lub w promieniu 100 m od tego samego EM-100 lub EM-150."/>
+        <text name="psa_pump_storage" text="Pompuje prądem z magazynu (za darmo)"/>
+        <text name="psa_pump_grid" text="Pompuje prądem z sieci (rozlicza ADS)"/>
+        <text name="psa_usedOil_function" text="Wytwarza 95 kWh prądu z 8 litrów oleju przepracowanego: w godzinę przy miesiącach jednodniowych, a przy dłuższych tyle samo na miesiąc. Zbiornik mieści 946 litrów i napełnia się go ręcznie: pistoletem wózka dystrybutora oleju, kanistrem, ręczną pompą LP-200 z beczki stojącej obok wlewu albo prosto z przenośnej lub mobilnej wanny do zlewania płynów czy z węża zużytego oleju pojazdu serwisowego. Zużyty płyn chłodniczy i mieszaniny nie są przyjmowane. Ustaw w menu produkcji dystrybucję prądu, aby ładować szafy i kontenery akumulatorowe na całej mapie."/>
+        <text name="psa_usedOil_install" text="Ze sklepu przyjeżdża w całości: zawieź go na miejsce widłami lub na przyczepie i zamontuj pieszo. Działa dopiero po zamontowaniu. Pusty waży 850 kg, z pełnym zbiornikiem około 1,7 t."/>
+        <text name="psa_color_graphite" text="Grafitowy"/>
+        <text name="psa_color_navy" text="Granatowy"/>
+        <text name="psa_color_olive" text="Oliwkowy"/>
+        <text name="psa_usedOil_level" text="Olej przepracowany: %.0f z %.0f l"/>
+        <text name="psa_usedOil_pump" text="Pompuj z beczki"/>
+        <text name="psa_usedOil_stop" text="Zatrzymaj pompowanie"/>
+        <text name="psa_delivery_noWall" text="Wyceluj w ścianę w zasięgu"/>
+<!-- VARIO V2 off
+        <text name="psa_info_operation" text="Na przyczepie"/>
+        <text name="psa_operation_on" text="Dostarcza prąd"/>
+        <text name="psa_operation_driving" text="Podczas jazdy tylko magazynuje"/>
+        <text name="psa_skid_vario" text="Może też pozostać zablokowany na Fliegl Vario V2 i działa tam na postoju."/>
+VARIO V2 end -->
+        <!-- Farm Power Network shop -->
+        <text name="psa_shop_overview" text="Przegląd"/>
+        <text name="psa_shop_inverters" text="Falowniki"/>
+        <text name="psa_shop_productions" text="Produkcje"/>
+        <text name="psa_shop_today" text="Dzisiaj"/>
+        <text name="psa_shop_yesterday" text="Wczoraj"/>
+        <text name="psa_shop_month" text="Ten miesiąc"/>
+        <text name="psa_shop_last" text="Ostatnia pełna godzina"/>
+        <text name="psa_shop_stored" text="Teraz w magazynach"/>
+        <text name="psa_shop_capacity" text="Pojemność  %s"/>
+        <text name="psa_shop_bought" text="Z sieci  %s"/>
+        <text name="psa_shop_soldDirect" text="Sprzedaż bezpośrednia  %s"/>
+        <text name="psa_shop_charged" text="Naładowano"/>
+        <text name="psa_shop_used" text="Zużyto"/>
+        <text name="psa_shop_sold" text="Sprzedano"/>
+        <text name="psa_shop_where" text="Dokąd płynie prąd"/>
+        <text name="psa_shop_destination" text="Odbiorca"/>
+        <text name="psa_shop_share" text="Udział"/>
+        <text name="psa_shop_energy" text="Zużycie"/>
+        <text name="psa_shop_charger" text="Stacje ładowania"/>
+        <text name="psa_shop_ads" text="Sprzęt ADS"/>
+        <text name="psa_shop_pump" text="Pompa wody"/>
+        <text name="psa_shop_irrigation" text="Nawadnianie szklarni"/>
+        <text name="psa_shop_transmission" text="Straty przesyłu"/>
+        <text name="psa_shop_empty" text="Brak danych za ten okres"/>
+        <text name="psa_shop_totalUse" text="Łączne zużycie z magazynów   %s"/>
+        <text name="psa_shop_ofTotal" text="%s zużycia z magazynów"/>
+        <text name="psa_shop_partial" text="Wcześniejsze sumy zawierają energię sprzed szczegółowego pomiaru."/>
+        <text name="psa_shop_useNote" text="Zawiera straty ładowania i przesyłu. Bez prądu pobranego wprost z sieci."/>
+        <text name="psa_shop_net" text="Bilans magazynów   %s"/>
+        <text name="psa_shop_batteries" text="Magazyny energii teraz"/>
+        <text name="psa_shop_reserve" text="Rezerwa %s"/>
+        <text name="psa_shop_onMap" text="Na mapie"/>
+        <text name="psa_shop_incoming" text="Prąd przychodzący"/>
+        <text name="psa_shop_source" text="Źródło"/>
+        <text name="psa_shop_type" text="Rodzaj"/>
+        <text name="psa_shop_network" text="Sieć"/>
+        <text name="psa_shop_made" text="Wytworzono"/>
+        <text name="psa_shop_direct" text="Sprzedano od razu"/>
+        <text name="psa_shop_lost" text="Niewykorzystano"/>
+        <text name="psa_shop_distribution" text="Energia z tego źródła"/>
+        <text name="psa_shop_solar" text="Słońce"/>
+        <text name="psa_shop_wind" text="Wiatr"/>
+        <text name="psa_shop_plant" text="Wytwarzanie prądu"/>
+        <text name="psa_shop_grid" text="Sieć ADS"/>
+        <text name="psa_shop_purchase" text="Zakup z sieci"/>
+        <text name="psa_shop_farm" text="Całe gospodarstwo"/>
+        <text name="psa_shop_genTotal" text="Wytworzono  %s      Zmagazynowano z własnej produkcji  %s      Zakup z sieci  %s      Niewykorzystano  %s"/>
+        <text name="psa_shop_sales" text="Sprzedaż bezpośrednia  %s      Sprzedaż z magazynów  %s"/>
+        <text name="psa_shop_power" text="Moc"/>
+        <text name="psa_shop_networks" text="Sieci  %d"/>
+        <text name="psa_shop_members" text="Sieć %s     Falowniki %d     Magazyny %d"/>
+        <text name="psa_shop_arriving" text="Z innych sieci  %s     Magazyny %d"/>
+        <text name="psa_shop_saleYes" text="Może sprzedawać nadwyżki"/>
+        <text name="psa_shop_saleNo" text="Brak falownika do sprzedaży w tej sieci"/>
+        <text name="psa_shop_usable" text="Dostępne teraz  %s     Ustawiona rezerwa  %s"/>
+        <text name="psa_shop_max" text="Największy falownik  %d kW"/>
+        <text name="psa_shop_excluded" text="Magazyny za duże do ładowania  %d"/>
+        <text name="psa_shop_legend" text="Pomarańczowy  12 kW / 50 m       Zielony  100 kW / 100 m       Niebieski  350 kW / 150 m"/>
+        <text name="psa_shop_map" text="Mapa gospodarstwa"/>
+        <text name="psa_shop_ranges" text="Zasięgi"/>
+        <text name="psa_shop_links" text="Łącza"/>
+        <text name="psa_shop_fit" text="Pokaż całość"/>
+        <text name="psa_shop_focus" text="Wyśrodkuj"/>
+        <text name="psa_shop_expand" text="Powiększ"/>
+        <text name="psa_shop_collapse" text="Pomniejsz"/>
+        <text name="psa_shop_noInverters" text="Brak zainstalowanych falowników"/>
+        <text name="psa_shop_site" text="Zakład"/>
+        <text name="psa_shop_product" text="Aktywne receptury"/>
+        <text name="psa_shop_status" text="Stan zasilania"/>
+        <text name="psa_shop_draw" text="Pobór mocy"/>
+        <text name="psa_shop_speed" text="Szybkość produkcji"/>
+        <text name="psa_shop_normal" text="Normalna"/>
+        <text name="psa_shop_boost" text="Boost"/>
+        <text name="psa_shop_generator" text="Wytwórca prądu"/>
+        <text name="psa_shop_off" text="Rozszerzone użycie prądu wyłączone"/>
+        <text name="psa_shop_range" text="Poza zasięgiem falownika"/>
+        <text name="psa_shop_idle" text="Bezczynny"/>
+        <text name="psa_shop_inputs" text="Brak składników"/>
+        <text name="psa_shop_outputs" text="Magazyn wyrobów pełny"/>
+        <text name="psa_shop_low" text="Za mało prądu ponad rezerwą"/>
+        <text name="psa_shop_switchedOff" text="Magazyn wyłączony"/>
+        <text name="psa_shop_noBattery" text="Brak podłączonego magazynu"/>
+        <text name="psa_shop_noBilling" text="Rozliczenie prądu niedostępne"/>
+        <text name="psa_shop_paused" text="Boost czeka na prąd"/>
+        <text name="psa_shop_ready" text="Korzysta z prądu z magazynu"/>
+        <text name="psa_shop_active" text="Boost aktywny"/>
+        <text name="psa_shop_prodTotal" text="Zakłady  %d      Z Boostem  %d      Zużycie z magazynów  %s"/>
+        <text name="psa_shop_siteUse" text="Teraz  %s      Okres  %s"/>
+        <text name="psa_shop_estimate" text="Szacowany pobór podczas pracy"/>
+        <text name="psa_shop_blocked" text="Zakłady wytwarzające prąd nie mogą używać Boostu."/>
+        <text name="psa_shop_enableHint" text="Host lub administrator może włączyć rozszerzone użycie prądu dla wszystkich gospodarstw."/>
+        <text name="psa_shop_permission" text="Zarządzanie produkcjami wymaga uprawnień w gospodarstwie."/>
+        <text name="psa_shop_boostHint" text="Boost przyspiesza aktywne receptury o %.0f %% przy %.0f× normalnym godzinowym zużyciu prądu. Gdy prądu brakuje, wstrzymuje się i wraca po naładowaniu magazynów."/>
+        <text name="psa_shop_turnOn" text="Włączyć rozszerzone użycie prądu dla wszystkich gospodarstw? Odpowiednie produkcje pokryją koszty działania prądem z magazynów."/>
+        <text name="psa_shop_turnOff" text="Wyłączyć rozszerzone użycie prądu dla wszystkich gospodarstw i przywrócić normalną szybkość produkcjom z Boostem?"/>
+        <text name="psa_shop_waiting" text="Odczyt liczników gospodarstwa…"/>
+        <text name="psa_shop_join" text="Dołącz do gospodarstwa, aby zobaczyć jego sieć elektryczną."/>
+    </texts>
+</l10n>

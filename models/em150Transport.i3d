@@ -1,0 +1,35 @@
+<?xml version='1.0' encoding='iso-8859-1'?>
+<i3D xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" name="em150Transport" version="1.6" xsi:noNamespaceSchemaLocation="http://i3d.giants.ch/schema/i3d-1.6.xsd">
+  <Asset>
+    <Export program="i3dConverter" version="1.0" />
+  </Asset>
+  <Files>
+    <File fileId="1" filename="../textures/em150Box_diffuse.dds" />
+    <File fileId="2" filename="../materials/adsPaintMaskShader.xml" />
+    <File fileId="3" filename="../textures/em150Box_paintMask.dds" />
+  </Files>
+  <Materials>
+    <Material name="psaHelper" materialId="1" />
+    <Material name="ads_cartonPrint" materialId="2" specularColor="0.219608 1 0" customShaderId="2">
+      <Texture fileId="1" />
+      <Custommap name="mPaintMask" fileId="3" />
+      <CustomParameter name="colorScale" value="0.047 0.054 0.067" />
+    </Material>
+  </Materials>
+  <Shapes externalShapesFile="em150Transport.i3d.shapes">
+  </Shapes>
+  <Scene>
+    <Shape name="em150Transport" shapeId="1" dynamic="true" compound="true" ccd="true" collisionFilterGroup="0x10004" collisionFilterMask="0xfe3ffb83" staticFriction="0.85" dynamicFriction="0.72" solverIterationCount="10" clipDistance="150" nodeId="7" castsShadows="false" receiveShadows="false" nonRenderable="true" materialIds="1">
+      <TransformGroup name="mountPoint" translation="0 0.705 0" nodeId="8" />
+      <Shape name="beltBox" collision="false" shapeId="3" nodeId="10" castsShadows="false" receiveShadows="false" nonRenderable="true" materialIds="1" />
+      <Shape name="cartonCollision1" translation="-0.08875 0 0" shapeId="1" compoundChild="true" collisionFilterGroup="0x10004" collisionFilterMask="0xfe3ffb83" nodeId="20" castsShadows="false" receiveShadows="false" nonRenderable="true" materialIds="1" density="0.001" staticFriction="0.85" dynamicFriction="0.72" />
+      <Shape name="cartonCollision2" translation="0.08875 0 0" shapeId="1" compoundChild="true" collisionFilterGroup="0x10004" collisionFilterMask="0xfe3ffb83" nodeId="21" castsShadows="false" receiveShadows="false" nonRenderable="true" materialIds="1" density="0.001" staticFriction="0.85" dynamicFriction="0.72" />
+      <Shape name="cartonCollision3" translation="-0.08875 0.235 0" shapeId="1" compoundChild="true" collisionFilterGroup="0x10004" collisionFilterMask="0xfe3ffb83" nodeId="22" castsShadows="false" receiveShadows="false" nonRenderable="true" materialIds="1" density="0.001" staticFriction="0.85" dynamicFriction="0.72" />
+      <Shape name="cartonCollision4" translation="0.08875 0.235 0" shapeId="1" compoundChild="true" collisionFilterGroup="0x10004" collisionFilterMask="0xfe3ffb83" nodeId="23" castsShadows="false" receiveShadows="false" nonRenderable="true" materialIds="1" density="0.001" staticFriction="0.85" dynamicFriction="0.72" />
+      <TransformGroup name="carton" lodDistance="0 24" clipDistance="150" nodeId="30">
+        <Shape name="carton_lod0" collision="false" shapeId="2" nodeId="9" castsShadows="true" receiveShadows="true" materialIds="2" />
+        <Shape name="carton_lod1" collision="false" shapeId="4" nodeId="31" castsShadows="true" receiveShadows="true" materialIds="2" />
+      </TransformGroup>
+    </Shape>
+  </Scene>
+</i3D>

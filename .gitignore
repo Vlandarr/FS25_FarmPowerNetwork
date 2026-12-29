@@ -1,0 +1,10 @@
+# Sources, builds and local files
+*.zip
+*.blend
+*.blend1
+*.log
+__pycache__/
+*.pyc
+.work/
+tmp/
+savegame*/

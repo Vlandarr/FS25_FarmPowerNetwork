@@ -1,0 +1,150 @@
+<?xml version="1.0" encoding="utf-8" standalone="no" ?>
+<!-- Used oil generator: used oil of ADS to electric charge, 8 l and 95 kWh in a game hour. Model by Vlandarr.
+     In the construction menu, and in the store as usedOilGeneratorTransport.xml, which becomes this one when it is installed.
+     The price has to be the same in both files. -->
+<placeable type="storagePowerPlant">
+    <storeData>
+        <name>Used Oil Generator</name>
+        <functions>
+            <function>$l10n_psa_usedOil_function</function>
+        </functions>
+        <image>store/usedOilGenerator.dds</image>
+        <price>30000</price>
+        <canBeSold>true</canBeSold>
+        <showInStore>true</showInStore>
+        <lifetime>1000</lifetime>
+        <dailyUpkeep>0</dailyUpkeep>
+        <rotation>0</rotation>
+        <brand>NONE</brand>
+        <species>PLACEABLE</species>
+        <category>productionPoints</category>
+        <brush>
+            <type>placeable</type>
+            <category>psaPower</category>
+            <tab>psaPower</tab>
+        </brush>
+    </storeData>
+
+    <base>
+        <filename>models/usedOilGenerator.i3d</filename>
+        <canBeRenamed>true</canBeRenamed>
+        <boughtWithFarmland>false</boughtWithFarmland>
+    </base>
+
+    <!-- The paints of ADS's equipment, its graphite first -->
+    <colorConfigurations title="$l10n_configuration_baseColor">
+        <colorConfiguration name="$l10n_psa_color_graphite" color="0.0725 0.0886 0.1128" saveId="GRAPHITE" isDefault="true"/>
+        <colorConfiguration name="$l10n_psa_color_navy" color="0.017 0.043 0.119" saveId="NAVY"/>
+        <colorConfiguration name="$l10n_psa_color_olive" color="0.073 0.084 0.030" saveId="OLIVE"/>
+        <colorConfiguration name="$l10n_ui_colorBlueDark" color="0.070 0.135 0.200" saveId="SLATE_BLUE"/>
+        <colorConfiguration name="$l10n_ui_colorRedCrimson" color="0.178 0.059 0.061" saveId="OXBLOOD"/>
+        <colorConfiguration name="$l10n_ui_colorBeige" color="0.290 0.236 0.172" saveId="WARM_SAND"/>
+        <colorConfiguration name="$l10n_ui_colorBlack" color="0.024 0.027 0.032" saveId="BLACK"/>
+        <colorConfiguration name="$l10n_ui_colorSilver" color="0.360 0.390 0.420" saveId="SILVER"/>
+        <colorConfiguration name="$l10n_ui_colorTurquoise" color="0.026 0.165 0.157" saveId="PETROL"/>
+        <colorConfiguration name="$l10n_ui_colorNatureGreen" color="0.123 0.178 0.101" saveId="MOSS"/>
+        <colorConfiguration name="$l10n_ui_colorOrange" color="0.315 0.137 0.084" saveId="COPPER"/>
+        <colorConfiguration name="$l10n_ui_colorPurple" color="0.168 0.098 0.172" saveId="PLUM"/>
+        <colorConfiguration name="$l10n_ui_colorGold" color="0.360 0.237 0.066" saveId="OCHRE"/>
+        <colorConfiguration name="$l10n_ui_colorWhite" color="0.590 0.553 0.470" saveId="IVORY"/>
+    </colorConfigurations>
+
+    <placement useRandomYRotation="false" useManualYRotation="true">
+        <testAreas>
+            <testArea startNode="testArea" endNode="testAreaEnd"/>
+        </testAreas>
+        <sounds>
+            <place template="smallImp"/>
+        </sounds>
+    </placement>
+    <clearAreas>
+        <clearArea startNode="clearArea" widthNode="clearAreaWidth" heightNode="clearAreaHeight"/>
+    </clearAreas>
+    <leveling requireLeveling="true" maxSmoothDistance="10" maxSlope="75" maxEdgeAngle="30">
+        <levelAreas>
+            <levelArea startNode="levelArea" widthNode="levelAreaWidth" heightNode="levelAreaHeight" groundType="gravel"/>
+        </levelAreas>
+    </leveling>
+    <tipOcclusionUpdateAreas>
+        <tipOcclusionUpdateArea startNode="tipOcclusionArea" endNode="tipOcclusionAreaEnd"/>
+    </tipOcclusionUpdateAreas>
+    <indoorAreas/>
+
+    <ai>
+        <updateAreas>
+            <updateArea startNode="tipOcclusionArea" endNode="tipOcclusionAreaEnd"/>
+        </updateAreas>
+    </ai>
+    <infoTrigger triggerNode="infoTrigger"/>
+    <hotspots>
+        <hotspot type="PRODUCTION_POINT" linkNode="playerTriggerMarker" teleportNode="teleportNode"/>
+    </hotspots>
+    <triggerMarkers>
+        <triggerMarker node="playerTriggerMarker" adjustToGround="true" filename="$data/shared/assets/marker/markerIconWrench.i3d"/>
+    </triggerMarkers>
+    <dynamicallyLoadedParts>
+        <dynamicallyLoadedPart filename="$data/effects/chimneySmoke/smokeTrailSubUV.i3d" node="0" linkNode="smoke" shaderParameterName="colorAlpha" shaderParameter="1 1 1 0.25"/>
+    </dynamicallyLoadedParts>
+
+    <storagePowerPlant smokeNode="smoke" paintSlot="psaPaint" pallet="productions/usedOilGeneratorTransport.xml">
+        <filler node="oilFiller" capNode="oilCap" fillType="ADS_USED_OIL"/>
+        <delivery>
+            <!-- tank and frame, then the furnace on top -->
+            <box min="-1.49 0 -0.45" max="1.49 1.06 0.37"/>
+            <box min="-1.53 2.36 -0.45" max="1.53 3.27 0.46"/>
+        </delivery>
+    </storagePowerPlant>
+
+    <productionPoint name="Used Oil Generator">
+        <!-- 95 kW. The game divides by the length of the month, scripts/StoragePowerPlant.lua makes up for it. -->
+        <productions>
+            <production id="usedOil" name="$l10n_psa_usedOil_line" cyclesPerHour="1" costsPerActiveHour="0">
+                <inputs>
+                    <input fillType="ADS_USED_OIL" amount="8"/>
+                </inputs>
+                <outputs>
+                    <output fillType="ELECTRICCHARGE" amount="95"/>
+                </outputs>
+            </production>
+        </productions>
+        <!-- The game wants a station for every input. Nothing can tip used oil: the player fills it by hand through the filler above. -->
+        <sellingStation node="sellingStation" appearsOnStats="true" supportsExtension="false" allowMissions="false">
+            <unloadTrigger exactFillRootNode="exactFillRootNode" fillTypes="ADS_USED_OIL"/>
+        </sellingStation>
+        <loadingStation fillTypes="ADS_USED_OIL"/>
+        <storage isExtension="false" fillLevelSyncThreshold="1">
+            <!-- 250 US gallons -->
+            <capacity fillType="ADS_USED_OIL" capacity="946"/>
+            <!-- one hour of output, worked out by the script -->
+            <capacity fillType="ELECTRICCHARGE" capacity="95"/>
+        </storage>
+        <playerTrigger node="playerTrigger"/>
+        <sounds>
+            <idle template="sugarMillIdle" linkNode="soundNode" innerRadius="5" outerRadius="15" volumeScale="0.4" fadeOut="0.1" pitchScale="1.3"/>
+            <active template="biomassPlantActive" linkNode="soundNode" innerRadius="5" outerRadius="20" fadeOut="0.1"/>
+        </sounds>
+    </productionPoint>
+
+    <i3dMappings>
+        <i3dMapping id="testArea" node="0&gt;27"/>
+        <i3dMapping id="testAreaEnd" node="0&gt;27|0"/>
+        <i3dMapping id="clearArea" node="0&gt;1"/>
+        <i3dMapping id="clearAreaWidth" node="0&gt;1|1"/>
+        <i3dMapping id="clearAreaHeight" node="0&gt;1|0"/>
+        <i3dMapping id="levelArea" node="0&gt;11"/>
+        <i3dMapping id="levelAreaWidth" node="0&gt;11|1"/>
+        <i3dMapping id="levelAreaHeight" node="0&gt;11|0"/>
+        <i3dMapping id="tipOcclusionArea" node="0&gt;28"/>
+        <i3dMapping id="tipOcclusionAreaEnd" node="0&gt;28|0"/>
+        <i3dMapping id="infoTrigger" node="0&gt;5"/>
+        <i3dMapping id="playerTriggerMarker" node="0&gt;17"/>
+        <i3dMapping id="teleportNode" node="0&gt;26"/>
+        <i3dMapping id="smoke" node="0&gt;23"/>
+        <i3dMapping id="oilFiller" node="0&gt;15"/>
+        <i3dMapping id="oilCap" node="0&gt;14"/>
+        <i3dMapping id="sellingStation" node="0&gt;22"/>
+        <i3dMapping id="exactFillRootNode" node="0&gt;22|0"/>
+        <i3dMapping id="playerTrigger" node="0&gt;16"/>
+        <i3dMapping id="soundNode" node="0&gt;24"/>
+    </i3dMappings>
+</placeable>

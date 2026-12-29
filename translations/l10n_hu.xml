@@ -1,0 +1,307 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<l10n>
+    <texts>
+        <text name="psa_pack_name" text="Akkumulátormodul 50 kWh"/>
+        <text name="psa_pack_function" text="50 kWh-s modul akkumulátorszekrénybe vagy akkumulátorkonténerbe. Töltöttségét és elhasználódását mindenhol megőrzi."/>
+        <text name="psa_packPallet_name" text="Akkumulátormodulok 50 kWh (raklap)"/>
+        <text name="psa_packPallet_function" text="Egy–három darab 50 kWh-s modul, töltetlenül szállítva. Vedd le őket egyenként a raklapról, és tedd be egy akkumulátorszekrény vagy akkumulátorkonténer üres helyére."/>
+        <text name="psa_packSmall_name" text="Akkumulátormodul 15 kWh"/>
+        <text name="psa_packSmall_function" text="15 kWh-s modul a 90 kWh-s akkumulátorszekrénybe. Töltöttségét és elhasználódását mindenhol megőrzi."/>
+        <text name="psa_packSmallPallet_name" text="Akkumulátormodulok 15 kWh (raklap)"/>
+        <text name="psa_packSmallPallet_function" text="Egy–három darab 15 kWh-s modul, töltetlenül szállítva. Vedd le őket egyenként a raklapról, és tedd be egy 90 kWh-s akkumulátorszekrény üres helyére. A nagyobb tárolókba nem illenek."/>
+        <text name="psa_cabinet_name" text="Akkumulátorszekrény 400 kWh"/>
+        <text name="psa_cabinet_function" text="Szélből, napból, a Heizo-ePower és a Used Oil Generator termeléséből származó áramot tárol: 8 darab 50 kWh-s modul, töltetlenül szállítva. Vidd a helyére villával, és gyalogosan telepítsd. Inverterrel ellátja az ADS-berendezéseket és az elektromos töltőállomásokat. Évente egyszer ki kell tisztítani a légszűrőjét (S méret), ellenőrizni a 30 l hűtőfolyadékát és kiegyenlíteni az akkumulátorait."/>
+        <text name="psa_cabinetSmall_name" text="Akkumulátorszekrény 90 kWh"/>
+        <text name="psa_cabinetSmall_function" text="A kicsi, kezdéshez. Szélből, napból, a Heizo-ePower és a Used Oil Generator termeléséből származó áramot tárol: 6 darab 15 kWh-s modul, töltetlenül szállítva. Vidd a helyére villával, és gyalogosan telepítsd. Elég hozzá a 12 kW-os hibrid inverter. Évente egyszer ki kell tisztítani a légszűrőjét (S méret), ellenőrizni a 10 l hűtőfolyadékát és kiegyenlíteni az akkumulátorait."/>
+        <text name="psa_skid_name" text="Akkumulátorkonténer 2 MWh"/>
+        <text name="psa_skid_function" text="Szélből, napból, a Heizo-ePower és a Used Oil Generator termeléséből származó áramot tárol: 40 darab 50 kWh-s modul, töltetlenül szállítva. Vidd a helyére, és gyalogosan telepítsd. Inverterrel ellátja az ADS-berendezéseket és az elektromos töltőállomásokat. A szél és a nap csak 350 kW-os inverteren keresztül tölti. Évente egyszer ki kell tisztítani a légszűrőjét (M méret), ellenőrizni a 150 l hűtőfolyadékát és kiegyenlíteni az akkumulátorait."/>
+        <text name="psa_config_amount" text="Mennyiség"/>
+        <text name="psa_amount_1" text="1 modul"/>
+        <text name="psa_amount_2" text="2 modul"/>
+        <text name="psa_amount_3" text="3 modul"/>
+        <text name="psa_info_packs" text="Akkumulátormodulok"/>
+        <text name="psa_info_stored" text="Tárolva"/>
+        <text name="psa_info_capacity" text="Kapacitás most / új"/>
+        <text name="psa_info_replace" text="Cserélendő modulok"/>
+        <text name="psa_info_weakest" text="Többit visszafogó modul"/>
+        <text name="psa_info_weakestDoor" text="DC %02d, alulról %d. (%.0f %%)"/>
+        <text name="psa_info_weakestPack" text="Alulról %d. (%.0f %%)"/>
+        <text name="psa_advice_good" text="Jó"/>
+        <text name="psa_advice_plan" text="Tervezz cserét"/>
+        <text name="psa_advice_replace" text="Csere"/>
+        <text name="psa_advice_worn" text="Elhasználódott"/>
+        <text name="psa_screen_discharged" text="Kisutve %s"/>
+        <text name="psa_screen_off" text="Ki"/>
+        <text name="psa_screen_coolantLow" text="Keves hutofolyadek"/>
+        <text name="psa_screen_noCoolant" text="Nincs hutofolyadek"/>
+        <text name="psa_screen_coolantOld" text="Regi hutofolyadek"/>
+        <text name="psa_screen_filterClogged" text="Eltomodott szuro"/>
+        <text name="psa_screen_filterMissing" text="Hianyzo legszuro"/>
+        <text name="psa_screen_unbalanced" text="Kiegyenlitetlen modulok"/>
+        <text name="psa_info_health" text="Akkuk állapota"/>
+        <text name="psa_info_generators" text="Szél és nap, utolsó óra"/>
+        <text name="psa_care_filter" text="Légszűrő"/>
+        <text name="psa_care_coolant" text="Hűtőfolyadék"/>
+        <text name="psa_care_balancing" text="Kiegyenlítés"/>
+        <text name="psa_care_fine" text="rendben"/>
+        <text name="psa_care_due" text="esedékes"/>
+        <text name="psa_care_overdue" text="késésben"/>
+        <text name="psa_care_attention" text="Karbantartás"/>
+        <text name="psa_care_wearHigher" text="Gyors kopás"/>
+        <text name="psa_care_coolantLow" text="Kevés hűtőfolyadék"/>
+        <text name="psa_care_noCoolant" text="Nincs hűtőfolyadék"/>
+        <text name="psa_care_coolantOld" text="Régi hűtőfolyadék"/>
+        <text name="psa_care_filterClogged" text="Eltömődött szűrő"/>
+        <text name="psa_care_filterMissing" text="Hiányzó légszűrő"/>
+        <text name="psa_care_unbalanced" text="Kiegyenlítetlen modulok"/>
+        <text name="psa_care_switchOff" text="Előbb kapcsold ki a berendezést"/>
+        <text name="psa_care_level" text="Hűtőfolyadék: %.1f / %.0f l"/>
+        <text name="psa_care_filterTake" text="Légszűrő kivétele (%.0f %% eltömődve)"/>
+        <text name="psa_care_filterInsert" text="Légszűrő behelyezése"/>
+        <text name="psa_care_filterSize" text="Szükséges légszűrőméret: %s"/>
+        <text name="psa_care_balance" text="Akkumulátormodulok kiegyenlítése"/>
+        <text name="psa_care_balanceRunning" text="Kiegyenlítés, maradj itt"/>
+        <text name="psa_care_balanceNone" text="A modulok kiegyenlítve"/>
+        <text name="psa_care_service" text="Teljes szerviz: %s"/>
+        <text name="psa_care_show" text="Állapot megjelenítése"/>
+        <text name="psa_care_serviceNone" text="Nincs szükség szervizre"/>
+        <text name="psa_care_serviceTitle" text="Műhelyszerviz"/>
+        <text name="psa_care_exactFilter" text="Légszűrő: %.0f %% eltömődve"/>
+        <text name="psa_care_exactCoolant" text="Hűtőfolyadék: %.1f / %.0f l"/>
+        <text name="psa_care_exactBalance" text="Kiegyenlítve %.0f teljes ciklusa"/>
+        <text name="psa_care_exactWear" text="Többletkopás az akkukon: %.0f %%"/>
+        <text name="psa_care_jobFilter" text="Új légszűrő: %s"/>
+        <text name="psa_care_jobTopUp" text="Hűtőfolyadék utántöltése: %s"/>
+        <text name="psa_care_jobChange" text="Hűtőfolyadék cseréje: %s"/>
+        <text name="psa_care_jobBalance" text="Modulok kiegyenlítése: %s"/>
+        <text name="psa_care_total" text="Összesen: %s"/>
+        <text name="psa_care_noMoney" text="Nincs elég pénz."/>
+        <text name="psa_switch_on" text="Bekapcsolás"/>
+        <text name="psa_switch_off" text="Kikapcsolás"/>
+        <text name="psa_set_gridMode" text="Hálózati töltés módosítása: %s"/>
+        <text name="psa_set_gridLimit" text="Hálózati töltési határ módosítása: %d %%"/>
+        <text name="psa_set_sourceLimit" text="Nap-, szél- és termelési töltési határ módosítása: %d %%"/>
+        <text name="psa_set_reserve" text="Tartalék módosítása: %d %%"/>
+        <text name="psa_grid_off" text="ki"/>
+        <text name="psa_grid_night" text="éjjel"/>
+        <text name="psa_grid_always" text="bármikor"/>
+        <text name="psa_info_switch" text="Főkapcsoló"/>
+        <text name="psa_info_off" text="Ki"/>
+        <text name="psa_info_grid" text="Töltés a hálózatról"/>
+        <text name="psa_info_sourceLimit" text="Határ: nap, szél, termelés"/>
+        <text name="psa_info_reserve" text="Tartalék"/>
+        <text name="psa_production_store" text="Először a tároló töltése"/>
+        <text name="psa_production_sell" text="Áram közvetlen eladása"/>
+        <text name="psa_set_sellOff" text="Tárolt áram eladása: ki"/>
+        <text name="psa_set_sell" text="Tárolt áram eladása %d %% felett"/>
+        <text name="psa_info_sell" text="Eladás"/>
+        <text name="psa_info_sellAbove" text="%d %% felett"/>
+        <text name="psa_info_sellNoInverter" text="%d %% felett, 350 kW-os inverter kell"/>
+        <text name="psa_power_title" text="Áram"/>
+        <text name="psa_power_noInverter" text="Kárba vész: nincs inverter hatótávolságon belül"/>
+        <text name="psa_power_noStorage" text="Kárba vész: nincs itt tároló, az eladáshoz 350 kW-os inverter kell hatótávolságon belül"/>
+        <text name="psa_power_tooLarge" text="Kárba vész: az itteni tároló túl nagy a töltéshez, ahhoz 350 kW-os inverter kell"/>
+        <text name="psa_power_stored" text="Tárolót tölt"/>
+        <text name="psa_power_storedSold" text="Tárolót tölt, a többit eladja"/>
+        <text name="psa_power_storedLost" text="Tárolót tölt, a többi kárba vész 350 kW-os inverter nélkül hatótávolságon belül"/>
+        <text name="psa_power_sold" text="Eladva"/>
+        <text name="psa_waste_noInverter" text="%s: az áram kárba vész. A tároláshoz inverter kell hatótávolságon belül, az eladáshoz pedig 350 kW-os inverter."/>
+        <text name="psa_waste_noSale" text="%s: az áram egy része kárba vész. Ami nem kerül tárolóba, csak akkor adható el, ha van 350 kW-os inverter hatótávolságon belül."/>
+        <text name="psa_place_noInverter" text="Nincs inverter hatótávolságon belül: az áram kárba vész"/>
+        <text name="psa_station_name" text="Elektromos töltőállomás"/>
+        <text name="psa_station_function" text="Farm Power Network (ADS): ingyen tölti az elektromos járműveket akkumulátoros tárolóból, ha az állomás és a tároló is egy-egy inverter hatótávolságán belül van. Tárolt áram nélkül a hálózatot használja, ha 100 m-en belül van EM-100 vagy EM-150; ezt az ADS számlázza."/>
+        <text name="psa_fastCharger_name" text="Gyorstöltő 270 kW"/>
+        <text name="psa_fastCharger_function" text="Farm Power Network (ADS): 5-ször olyan gyorsan tölti az elektromos járműveket, mint az elektromos töltőállomás, de az áram 5 %-a elvész. A tárolt áramot ingyen használja, ha a töltő és a tároló is egy-egy inverter hatótávolságán belül van. Tárolt áram nélkül a hálózatot használja, ha 100 m-en belül van EM-100 vagy EM-150; ezt az ADS számlázza."/>
+        <text name="psa_ultraCharger_name" text="Ultragyors töltő 1080 kW"/>
+        <text name="psa_ultraCharger_function" text="Farm Power Network (ADS): 20-szor olyan gyorsan tölti az elektromos járműveket, mint az elektromos töltőállomás, de az áram 10 %-a elvész. A tárolt áramot ingyen használja, ha a töltő és a tároló is egy-egy inverter hatótávolságán belül van. Tárolt áram nélkül a hálózatot használja, ha 100 m-en belül van EM-100 vagy EM-150; ezt az ADS számlázza."/>
+        <text name="psa_station_noPower" text="Nincs áram: nincs tárolt áram, és nincs EM-100 vagy EM-150 %d m-en belül"/>
+        <text name="psa_station_storage" text="Töltés tárolóból (ingyenes)"/>
+        <text name="psa_station_grid" text="Töltés a hálózatról (ADS számlázza)"/>
+        <text name="psa_info_network" text="Az inverterek összes tárolója"/>
+        <text name="psa_category" text="Áram"/>
+        <text name="psa_wheel_title" text="Árambeállítások"/>
+        <text name="psa_wheel_close" text="Bezárás"/>
+        <text name="psa_wheel_hint" text="Kattintás: tovább, jobb gomb: vissza"/>
+        <text name="psa_dismantle_ask" text="Leszereled és becsomagolod?"/>
+        <text name="psa_door_open" text="Ajtó kinyitása"/>
+        <text name="psa_door_close" text="Ajtó bezárása"/>
+        <text name="psa_pack_insert" text="Akkumulátormodul behelyezése"/>
+        <text name="psa_pack_insertAction" text="Akkumulátormodul behelyezése"/>
+        <text name="psa_pack_wrongKind" text="Nem illik bele: ide %d kWh-s modulok valók"/>
+        <text name="psa_pack_take" text="Akkumulátormodul kivétele (%.0f kWh, állapot %.0f %%)"/>
+        <text name="psa_pack_takeWeakest" text="Akkumulátormodul kivétele (%.0f kWh, állapot %.0f %%, visszafogja a többit)"/>
+        <text name="psa_shopFull" text="Nincs szabad hely a boltnál"/>
+        <text name="psa_inventory_contents" text="%d / %d modul, %.0f kWh, állapot %.0f %%"/>
+        <text name="psa_reset_loses" text="A tartályában lévő olaj és a tárolt áram elvész."/>
+        <text name="psa_inventory_plant" text="Áramtermelés"/>
+        <text name="psa_inventory_purpose" text="Áramtárolás"/>
+        <text name="psa_delivery_install" text="Telepítés"/>
+        <text name="psa_delivery_confirm" text="Telepítés ide"/>
+        <text name="psa_delivery_cancel" text="Telepítés megszakítása"/>
+        <text name="psa_delivery_noRoom" text="Ide nem fér el"/>
+        <text name="psa_delivery_needsWrench" text="A telepítéshez vedd kézbe az ütvecsavarozót"/>
+        <text name="psa_delivery_blocked" text="Ide nem telepíthető"/>
+        <text name="psa_delivery_otherFarm" text="Ez egy másik gazdaságé"/>
+        <text name="psa_delivery_notYourLand" text="Ennek a földnek a tiédnek kell lennie"/>
+        <text name="psa_delivery_notFlat" text="Itt nem sík a talaj"/>
+        <text name="psa_delivery_snap" text="15°-os lépések"/>
+        <text name="psa_snap_turnOn" text="Szögrögzítés: bekapcsolás"/>
+        <text name="psa_snap_turnOff" text="Szögrögzítés: kikapcsolás"/>
+        <text name="input_PSA_ROTATE" text="Tároló forgatása"/>
+        <text name="input_PSA_ROTATE_1" text="Tároló forgatása balra"/>
+        <text name="input_PSA_ROTATE_2" text="Tároló forgatása jobbra"/>
+        <text name="input_PSA_SNAP" text="Tároló szögrögzítése"/>
+        <text name="psa_station_noInverter" text="Nincs áram: nincs inverter hatótávolságon belül, és nincs EM-100 vagy EM-150 %d m-en belül"/>
+        <text name="psa_info_inverter" text="Inverter"/>
+        <text name="psa_info_noInverter" text="Nincs hatótávolságon belül, csak tárol"/>
+        <text name="psa_inverter_name" text="String inverter 100 kW"/>
+        <text name="psa_inverter_function" text="Akkumulátorszekrényeket és akkumulátorkonténereket köt össze: az ADS-berendezések és az elektromos töltőállomások a tárolt áramot használják, a szélturbinák, napelemek és termelőüzemek pedig töltik a tárolót, ha ezek és a tároló is az inverter 100 m-es körzetében vannak. Akkumulátorkonténert nem tud tölteni. Eladni nem tud: a tárolóba már nem férő áram elvész. Raklapon érkezik. Vidd villával egy épülethez, és gyalogosan szereld fel a falra."/>
+        <text name="psa_inverter_range" text="Hatótávolság"/>
+        <text name="psa_inverter_link" text="Az egymás hatótávolságán belül lévő inverterek egyetlen hálózatként működnek. A hatótávolságán belül az üvegházak vizet kapnak, ha van vízszivattyú a hálózatban, 1000 literhez 20 kWh kell, bővített áramfelhasználással (játékbeállítások) pedig a termelőüzemek működési költségük 90 %-át tárolt árammal fizetik. Üres kézzel a hatótávolsága gyűrűként megjeleníthető a talajon. Az összekapcsolt inverterek veszteség nélkül adják tovább a tárolt áramot. A farm más hálózataiból is megérkezik, bármilyen távolságból: a közcélú hálózaton át küldve, útközben 20 % veszteséggel. Az üvegházaknál a közcélú hálózat segít ki, ha kevés a tárolt áram, és a szivattyútól 100 m-en belül van EM-100 vagy EM-150; ezt az ADS számlázza."/>
+        <text name="psa_inverter_storage" text="Tárolók a hálózatában"/>
+        <text name="psa_inverter_others" text="Más hálózatokból"/>
+        <text name="psa_inverter_none" text="Nincs"/>
+        <text name="psa_info_smallInverter" text="Áramot ad, itt túl nagy a töltéshez"/>
+        <text name="psa_inverter_tooLarge" text="Túl nagy a töltéshez"/>
+        <text name="psa_inverterLarge_name" text="String inverter 350 kW"/>
+        <text name="psa_inverterLarge_function" text="Akkumulátorszekrényeket és akkumulátorkonténereket köt össze: az ADS-berendezések és az elektromos töltőállomások a tárolt áramot használják, a szélturbinák, napelemek és termelőüzemek pedig töltik a tárolót, ha ezek és a tároló is az inverter 150 m-es körzetében vannak. Az áramukat el is adja. Raklapon érkezik. Vidd villával a helyére, és gyalogosan állítsd fel a talajon."/>
+        <text name="psa_hybrid_name" text="Hibrid inverter 12 kW"/>
+        <text name="psa_hybrid_function" text="Inverter a 90 kWh-s akkumulátorszekrényhez, eladni nem tud. Nagyobb tárolók áramát is továbbítja, de tölteni nem tudja őket. Hatótávolsága 50 m. Raklapon érkezik, falra vagy állvánnyal. Gyalogosan telepítsd."/>
+        <text name="psa_config_mounting" text="Rögzítés"/>
+        <text name="psa_mounting_wall" text="Falra"/>
+        <text name="psa_mounting_stand" text="Állvánnyal"/>
+        <text name="psa_box_water" text="Üvegházak vize"/>
+        <text name="psa_box_hasPump" text="Kész"/>
+        <text name="psa_box_noPower" text="Nincs tárolt áram"/>
+        <text name="psa_box_grid" text="Hálózati áram"/>
+        <text name="psa_menu_title" text="Farm Power Network"/>
+        <text name="psa_menu_enhanced" text="Bővített áramfelhasználás"/>
+        <text name="psa_menu_enhancedHelp" text="Az inverter hatótávolságán belüli termelőüzemek működési költségének %.0f %%-át tárolt árammal kell fizetni pénz helyett. Amit a tároló nem fedez, azt továbbra is pénzzel kell fizetni."/>
+        <text name="psa_menu_ring" text="Inverter hatótávolságának mutatása"/>
+        <text name="psa_menu_ringHelp" text="Mennyi ideig marad látható a gyűrű az inverter körül, ha üres kézzel megjeleníted a hatótávolságát. Az inverternél korábban is elrejtheted. A gyűrűt csak te látod."/>
+        <text name="psa_menu_minutes" text="%d perc"/>
+        <text name="psa_ring_show" text="Hatótávolság mutatása (%.0f m)"/>
+        <text name="psa_ring_hide" text="Hatótávolság elrejtése"/>
+        <text name="psa_heizo_function" text="Faaprítékból vagy szalmából óránként 168 kWh áramot termel egynapos hónapoknál, hosszabbaknál havonta ugyanennyit. Az áram kb. 10 %-kal többet ér, mint a tüzelőanyag eladása. Ha mindkettő működik, fele-fele arányban termel belőlük. Állítsd az áramot elosztásra a termelés menüben, hogy a térképen bárhol töltse az akkumulátorszekrényeket és -konténereket. Az ömlesztett anyagot vagy a szalmabálákat a hátul lévő rostélyra öntsd, illetve ejtsd."/>
+        <text name="psa_usedOil_line" text="Fáradt olaj"/>
+        <text name="psa_monitor_name" text="EM-150 árammonitor"/>
+        <text name="psa_monitor_function" text="A képernyőjén mutatja a gazdaságod áramát: mennyi van most tárolva, mennyi jön be, megy ki és kerül eladásra, valamint a mai, a tegnapi és az e havi összegeket. Minden tárolót számol, bárhol is lóg. Kézben vihető dobozban érkezik. Gyalogosan akaszd fel egy falra. Az ajtó mögött a MENU a következő időszakra lép, a RESET vissza a mai napra. A 100 m-en belüli töltőállomásokat és vízszivattyúkat is a hálózatra köti, mint az EM-100. A 100 m-en belüli üvegházak is kapnak vizet egy ilyen szivattyútól."/>
+        <text name="psa_pump_name" text="VPT 750 elektromos vízszivattyú"/>
+        <text name="psa_pump_function" text="Farm Power Network (ADS): kút, amely másodpercenként 800 liter vízzel tölti a tartálykocsikat, pénz helyett áramért: 1000 literhez 10 kWh kell. A tárolt áramot ingyen használja, ha a kút és a tároló is egy-egy inverter hatótávolságán belül van. Tárolt áram nélkül a hálózatot használja, ha 100 m-en belül van EM-100 vagy EM-150; ezt az ADS számlázza. Óránként egyszer az üvegházaknak is ad vizet, ha azok egy közeli inverter hálózatában vagy ugyanattól az EM-100-tól vagy EM-150-től 100 m-en belül vannak."/>
+        <text name="psa_pump_storage" text="Szivattyúzás tárolt árammal (ingyenes)"/>
+        <text name="psa_pump_grid" text="Szivattyúzás hálózati árammal (ADS számlázza)"/>
+        <text name="psa_usedOil_function" text="8 liter fáradt olajból 95 kWh áramot termel: egynapos hónapoknál egy óra alatt, hosszabbaknál havonta ugyanennyit. A tartály 946 literes, és kézzel tölthető: az olajadagoló kocsi pisztolyával, kannával, az LP-200 kézi szivattyúval a betöltőnyílás mellett álló hordóból, vagy közvetlenül leeresztőtálcából, gurulós leeresztőtálcából vagy egy szervizautó fáradtolaj-tömlőjéből. Használt hűtőfolyadékot és keveréket nem fogad el. Állítsd az áramot elosztásra a termelés menüben, hogy a térképen bárhol töltse az akkumulátorszekrényeket és -konténereket."/>
+        <text name="psa_usedOil_install" text="A boltból egy darabban érkezik: vidd a helyére villával vagy pótkocsin, és gyalogosan telepítsd. Csak telepítés után működik. Üresen 850 kg, tele tartállyal kb. 1,7 t."/>
+        <text name="psa_color_graphite" text="Grafit"/>
+        <text name="psa_color_navy" text="Sötétkék"/>
+        <text name="psa_color_olive" text="Olívazöld"/>
+        <text name="psa_usedOil_level" text="Fáradtolaj-tartály: %.0f / %.0f l"/>
+        <text name="psa_usedOil_pump" text="Szivattyúzás a hordóból"/>
+        <text name="psa_usedOil_stop" text="Szivattyúzás leállítása"/>
+        <text name="psa_delivery_noWall" text="Célozz egy elérhető falra"/>
+<!-- VARIO V2 off
+        <text name="psa_info_operation" text="Pótkocsin"/>
+        <text name="psa_operation_on" text="Áramot ad"/>
+        <text name="psa_operation_driving" text="Menet közben csak tárol"/>
+        <text name="psa_skid_vario" text="A Fliegl Vario V2-n rögzítve is maradhat, és álló helyzetben ott is működik."/>
+VARIO V2 end -->
+        <!-- Farm Power Network shop -->
+        <text name="psa_shop_overview" text="Áttekintés"/>
+        <text name="psa_shop_inverters" text="Inverterek"/>
+        <text name="psa_shop_productions" text="Termelések"/>
+        <text name="psa_shop_today" text="Ma"/>
+        <text name="psa_shop_yesterday" text="Tegnap"/>
+        <text name="psa_shop_month" text="E hónap"/>
+        <text name="psa_shop_last" text="Utolsó teljes óra"/>
+        <text name="psa_shop_stored" text="Most tárolva"/>
+        <text name="psa_shop_capacity" text="Kapacitás  %s"/>
+        <text name="psa_shop_bought" text="Hálózatról  %s"/>
+        <text name="psa_shop_soldDirect" text="Közvetlen eladás  %s"/>
+        <text name="psa_shop_charged" text="Betöltve"/>
+        <text name="psa_shop_used" text="Felhasználva"/>
+        <text name="psa_shop_sold" text="Eladva"/>
+        <text name="psa_shop_where" text="Hová megy az áram"/>
+        <text name="psa_shop_destination" text="Fogyasztó"/>
+        <text name="psa_shop_share" text="Arány"/>
+        <text name="psa_shop_energy" text="Fogyasztás"/>
+        <text name="psa_shop_charger" text="Töltőállomások"/>
+        <text name="psa_shop_ads" text="ADS-eszközök"/>
+        <text name="psa_shop_pump" text="Vízszivattyú"/>
+        <text name="psa_shop_irrigation" text="Üvegházak öntözése"/>
+        <text name="psa_shop_transmission" text="Átviteli veszteség"/>
+        <text name="psa_shop_empty" text="Nincs adat erre az időszakra"/>
+        <text name="psa_shop_totalUse" text="Teljes fogyasztás a tárolókból   %s"/>
+        <text name="psa_shop_ofTotal" text="A tárolókból vett áram %s része"/>
+        <text name="psa_shop_partial" text="A korábbi összegek a részletes mérés előtti energiát is tartalmazzák."/>
+        <text name="psa_shop_useNote" text="Töltési és átviteli veszteséggel együtt. A közvetlenül használt hálózati áram nélkül."/>
+        <text name="psa_shop_net" text="A tárolók mérlege   %s"/>
+        <text name="psa_shop_batteries" text="Tárolók most"/>
+        <text name="psa_shop_reserve" text="Tartalék %s"/>
+        <text name="psa_shop_onMap" text="Térképen"/>
+        <text name="psa_shop_incoming" text="Bejövő áram"/>
+        <text name="psa_shop_source" text="Forrás"/>
+        <text name="psa_shop_type" text="Típus"/>
+        <text name="psa_shop_network" text="Hálózat"/>
+        <text name="psa_shop_made" text="Termelt"/>
+        <text name="psa_shop_direct" text="Közvetlenül eladva"/>
+        <text name="psa_shop_lost" text="Kihasználatlan"/>
+        <text name="psa_shop_distribution" text="Energia ebből a forrásból"/>
+        <text name="psa_shop_solar" text="Nap"/>
+        <text name="psa_shop_wind" text="Szél"/>
+        <text name="psa_shop_plant" text="Áramtermelés"/>
+        <text name="psa_shop_grid" text="ADS hálózati áram"/>
+        <text name="psa_shop_purchase" text="Hálózati vásárlás"/>
+        <text name="psa_shop_farm" text="Az egész farm"/>
+        <text name="psa_shop_genTotal" text="Termelt  %s      Saját termelésből tárolva  %s      Hálózati vásárlás  %s      Kihasználatlan  %s"/>
+        <text name="psa_shop_sales" text="Közvetlen eladás  %s      Eladás a tárolókból  %s"/>
+        <text name="psa_shop_power" text="Teljesítmény"/>
+        <text name="psa_shop_networks" text="Hálózatok  %d"/>
+        <text name="psa_shop_members" text="Hálózat: %s     Inverterek: %d     Tárolók: %d"/>
+        <text name="psa_shop_arriving" text="Más hálózatokból: %s     Tárolók: %d"/>
+        <text name="psa_shop_saleYes" text="A felesleg eladható"/>
+        <text name="psa_shop_saleNo" text="Nincs eladásra alkalmas inverter a hálózatban"/>
+        <text name="psa_shop_usable" text="Most elérhető  %s     Beállított tartalék  %s"/>
+        <text name="psa_shop_max" text="Legnagyobb inverter  %d kW"/>
+        <text name="psa_shop_excluded" text="Töltéshez túl nagy tárolók  %d"/>
+        <text name="psa_shop_legend" text="Narancs  12 kW / 50 m       Zöld  100 kW / 100 m       Kék  350 kW / 150 m"/>
+        <text name="psa_shop_map" text="A farm térképe"/>
+        <text name="psa_shop_ranges" text="Távok"/>
+        <text name="psa_shop_links" text="Kötések"/>
+        <text name="psa_shop_fit" text="Mind látszik"/>
+        <text name="psa_shop_focus" text="Középre"/>
+        <text name="psa_shop_expand" text="Nagyítás"/>
+        <text name="psa_shop_collapse" text="Kicsinyítés"/>
+        <text name="psa_shop_noInverters" text="Nincs telepített inverter"/>
+        <text name="psa_shop_site" text="Üzem"/>
+        <text name="psa_shop_product" text="Aktív receptek"/>
+        <text name="psa_shop_status" text="Áramellátás"/>
+        <text name="psa_shop_draw" text="Jelenlegi igény"/>
+        <text name="psa_shop_speed" text="Termelési sebesség"/>
+        <text name="psa_shop_normal" text="Normál"/>
+        <text name="psa_shop_boost" text="Boost"/>
+        <text name="psa_shop_generator" text="Áramtermelő"/>
+        <text name="psa_shop_off" text="Bővített áramfelhasználás ki"/>
+        <text name="psa_shop_range" text="Inverter hatótávolságán kívül"/>
+        <text name="psa_shop_idle" text="Tétlen"/>
+        <text name="psa_shop_inputs" text="Hiányzó alapanyagok"/>
+        <text name="psa_shop_outputs" text="A kimeneti raktár megtelt"/>
+        <text name="psa_shop_low" text="Kevés áram a tartalék felett"/>
+        <text name="psa_shop_switchedOff" text="A tároló ki van kapcsolva"/>
+        <text name="psa_shop_noBattery" text="Nincs csatlakoztatott tároló"/>
+        <text name="psa_shop_noBilling" text="Az áram elszámolása nem elérhető"/>
+        <text name="psa_shop_paused" text="A Boost áramra vár"/>
+        <text name="psa_shop_ready" text="Tárolt áramot használ"/>
+        <text name="psa_shop_active" text="Boost aktív"/>
+        <text name="psa_shop_prodTotal" text="Üzemek  %d      Boosttal  %d      Fogyasztás a tárolókból  %s"/>
+        <text name="psa_shop_siteUse" text="Most  %s      Időszak  %s"/>
+        <text name="psa_shop_estimate" text="Becsült igény működés közben"/>
+        <text name="psa_shop_blocked" text="Az áramot termelő üzemek nem használhatják a Boostot."/>
+        <text name="psa_shop_enableHint" text="A bővített áramfelhasználást a házigazda vagy egy admin kapcsolhatja be minden farmnak."/>
+        <text name="psa_shop_permission" text="A termelések kezeléséhez a farm engedélye szükséges."/>
+        <text name="psa_shop_boostHint" text="A Boost %.0f %%-kal gyorsítja az aktív recepteket, a szokásos óránkénti áramfogyasztás %.0f×-ával. Kevés áramnál szünetel, majd a tárolók feltöltése után folytatódik."/>
+        <text name="psa_shop_turnOn" text="Bekapcsolod a bővített áramfelhasználást minden farmnak? Az alkalmas termelések tárolt árammal fedezik a működési költségeiket."/>
+        <text name="psa_shop_turnOff" text="Kikapcsolod a bővített áramfelhasználást minden farmnak, és visszaállítod normálra a Boosttal működő üzemeket?"/>
+        <text name="psa_shop_waiting" text="A farm mérőinek leolvasása…"/>
+        <text name="psa_shop_join" text="Csatlakozz egy farmhoz, hogy lásd az áramhálózatát."/>
+    </texts>
+</l10n>

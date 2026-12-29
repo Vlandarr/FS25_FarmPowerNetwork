@@ -1,0 +1,267 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!-- Battery skid: 40 packs, 2 MWh. Set up from storage/batterySkidTransport.xml, not in the construction menu. -->
+<placeable type="batteryStorage">
+    <storeData>
+        <name>$l10n_psa_skid_name</name>
+        <functions>
+            <function>$l10n_psa_skid_function</function>
+        </functions>
+        <image>store/batterySkid.dds</image>
+        <price>70000</price>
+        <canBeSold>true</canBeSold>
+        <showInStore>false</showInStore>
+        <lifetime>240</lifetime>
+        <dailyUpkeep>0</dailyUpkeep>
+        <rotation>0</rotation>
+        <brand>NONE</brand>
+        <species>PLACEABLE</species>
+        <category>placeableMisc</category>
+        <brush>
+            <type>placeable</type>
+            <category>psaPower</category>
+            <tab>psaPower</tab>
+        </brush>
+    </storeData>
+
+    <base>
+        <filename>models/skid.i3d</filename>
+        <canBeRenamed>true</canBeRenamed>
+    </base>
+
+    <placement useRandomYRotation="false" useManualYRotation="true">
+        <testAreas>
+            <testArea startNode="testArea" endNode="testAreaEnd"/>
+        </testAreas>
+    </placement>
+
+    <clearAreas>
+        <clearArea startNode="clearArea" widthNode="clearAreaWidth" heightNode="clearAreaHeight"/>
+    </clearAreas>
+
+    <leveling requireLeveling="true" maxSmoothDistance="2" maxSlope="75" maxEdgeAngle="30">
+        <levelAreas>
+            <levelArea startNode="levelArea" widthNode="levelAreaWidth" heightNode="levelAreaHeight" groundType="gravel"/>
+        </levelAreas>
+    </leveling>
+
+    <indoorAreas/>
+
+    <ai>
+        <updateAreas/>
+    </ai>
+
+    <tipOcclusionUpdateAreas>
+        <tipOcclusionUpdateArea startNode="tipOcclusionArea" endNode="tipOcclusionAreaEnd"/>
+    </tipOcclusionUpdateAreas>
+
+    <infoTrigger triggerNode="infoTrigger"/>
+
+    <!-- enclosurePrice: price without packs, as in the transport form -->
+    <batteryStorage enclosurePrice="10000" pallet="storage/batterySkidTransport.xml">
+        <door node="door1" openRotation="0 -88 0" markerOffset="0.6 -0.2 0.05"/>
+        <door node="door2" openRotation="0 88 0" markerOffset="-0.6 -0.2 0.05"/>
+        <door node="door3" openRotation="0 -88 0" markerOffset="0.6 -0.2 0.05"/>
+        <door node="door4" openRotation="0 88 0" markerOffset="-0.6 -0.2 0.05"/>
+        <door node="door5" openRotation="0 -88 0" markerOffset="0.6 -0.2 0.05"/>
+        <door node="door6" openRotation="0 88 0" markerOffset="-0.6 -0.2 0.05"/>
+        <!-- Five racks of eight. Rack 1 is behind door 2, rack 5 behind door 6; door 1 is the switchgear. -->
+        <pack node="pack01" door="2"/>
+        <pack node="pack02" door="2"/>
+        <pack node="pack03" door="2"/>
+        <pack node="pack04" door="2"/>
+        <pack node="pack05" door="2"/>
+        <pack node="pack06" door="2"/>
+        <pack node="pack07" door="2"/>
+        <pack node="pack08" door="2"/>
+        <pack node="pack09" door="3"/>
+        <pack node="pack10" door="3"/>
+        <pack node="pack11" door="3"/>
+        <pack node="pack12" door="3"/>
+        <pack node="pack13" door="3"/>
+        <pack node="pack14" door="3"/>
+        <pack node="pack15" door="3"/>
+        <pack node="pack16" door="3"/>
+        <pack node="pack17" door="4"/>
+        <pack node="pack18" door="4"/>
+        <pack node="pack19" door="4"/>
+        <pack node="pack20" door="4"/>
+        <pack node="pack21" door="4"/>
+        <pack node="pack22" door="4"/>
+        <pack node="pack23" door="4"/>
+        <pack node="pack24" door="4"/>
+        <pack node="pack25" door="5"/>
+        <pack node="pack26" door="5"/>
+        <pack node="pack27" door="5"/>
+        <pack node="pack28" door="5"/>
+        <pack node="pack29" door="5"/>
+        <pack node="pack30" door="5"/>
+        <pack node="pack31" door="5"/>
+        <pack node="pack32" door="5"/>
+        <pack node="pack33" door="6"/>
+        <pack node="pack34" door="6"/>
+        <pack node="pack35" door="6"/>
+        <pack node="pack36" door="6"/>
+        <pack node="pack37" door="6"/>
+        <pack node="pack38" door="6"/>
+        <pack node="pack39" door="6"/>
+        <pack node="pack40" door="6"/>
+        <cables node="packCables01_01" first="1" last="1"/>
+        <cables node="packCables01_02" first="1" last="2"/>
+        <cables node="packCables02_03" first="2" last="3"/>
+        <cables node="packCables03_04" first="3" last="4"/>
+        <cables node="packCables04_05" first="4" last="5"/>
+        <cables node="packCables05_06" first="5" last="6"/>
+        <cables node="packCables06_07" first="6" last="7"/>
+        <cables node="packCables07_08" first="7" last="8"/>
+        <cables node="packCables08_08" first="8" last="8"/>
+        <cables node="packCables09_09" first="9" last="9"/>
+        <cables node="packCables09_10" first="9" last="10"/>
+        <cables node="packCables10_11" first="10" last="11"/>
+        <cables node="packCables11_12" first="11" last="12"/>
+        <cables node="packCables12_13" first="12" last="13"/>
+        <cables node="packCables13_14" first="13" last="14"/>
+        <cables node="packCables14_15" first="14" last="15"/>
+        <cables node="packCables15_16" first="15" last="16"/>
+        <cables node="packCables16_16" first="16" last="16"/>
+        <cables node="packCables17_17" first="17" last="17"/>
+        <cables node="packCables17_18" first="17" last="18"/>
+        <cables node="packCables18_19" first="18" last="19"/>
+        <cables node="packCables19_20" first="19" last="20"/>
+        <cables node="packCables20_21" first="20" last="21"/>
+        <cables node="packCables21_22" first="21" last="22"/>
+        <cables node="packCables22_23" first="22" last="23"/>
+        <cables node="packCables23_24" first="23" last="24"/>
+        <cables node="packCables24_24" first="24" last="24"/>
+        <cables node="packCables25_25" first="25" last="25"/>
+        <cables node="packCables25_26" first="25" last="26"/>
+        <cables node="packCables26_27" first="26" last="27"/>
+        <cables node="packCables27_28" first="27" last="28"/>
+        <cables node="packCables28_29" first="28" last="29"/>
+        <cables node="packCables29_30" first="29" last="30"/>
+        <cables node="packCables30_31" first="30" last="31"/>
+        <cables node="packCables31_32" first="31" last="32"/>
+        <cables node="packCables32_32" first="32" last="32"/>
+        <cables node="packCables33_33" first="33" last="33"/>
+        <cables node="packCables33_34" first="33" last="34"/>
+        <cables node="packCables34_35" first="34" last="35"/>
+        <cables node="packCables35_36" first="35" last="36"/>
+        <cables node="packCables36_37" first="36" last="37"/>
+        <cables node="packCables37_38" first="37" last="38"/>
+        <cables node="packCables38_39" first="38" last="39"/>
+        <cables node="packCables39_40" first="39" last="40"/>
+        <cables node="packCables40_40" first="40" last="40"/>
+        <panel switchNode="powerSwitch" node="climatePanel" door="1"/>
+        <screen node="screen"/>
+        <delivery>
+            <box min="-3.03 0 -1.22" max="3.03 2.9 1.22"/>
+        </delivery>
+    </batteryStorage>
+
+    <i3dMappings>
+        <i3dMapping id="testArea" node="0&gt;6"/>
+        <i3dMapping id="testAreaEnd" node="0&gt;6|0"/>
+        <i3dMapping id="clearArea" node="0&gt;0"/>
+        <i3dMapping id="clearAreaWidth" node="0&gt;0|1"/>
+        <i3dMapping id="clearAreaHeight" node="0&gt;0|0"/>
+        <i3dMapping id="levelArea" node="0&gt;3"/>
+        <i3dMapping id="levelAreaWidth" node="0&gt;3|1"/>
+        <i3dMapping id="levelAreaHeight" node="0&gt;3|0"/>
+        <i3dMapping id="tipOcclusionArea" node="0&gt;7"/>
+        <i3dMapping id="tipOcclusionAreaEnd" node="0&gt;7|0"/>
+        <i3dMapping id="infoTrigger" node="0&gt;2"/>
+        <i3dMapping id="door1" node="0&gt;8|0|0"/>
+        <i3dMapping id="door2" node="0&gt;8|0|1"/>
+        <i3dMapping id="door3" node="0&gt;8|0|2"/>
+        <i3dMapping id="door4" node="0&gt;8|0|3"/>
+        <i3dMapping id="door5" node="0&gt;8|0|4"/>
+        <i3dMapping id="door6" node="0&gt;8|0|5"/>
+        <i3dMapping id="pack01" node="0&gt;8|0|10"/>
+        <i3dMapping id="pack02" node="0&gt;8|0|11"/>
+        <i3dMapping id="pack03" node="0&gt;8|0|12"/>
+        <i3dMapping id="pack04" node="0&gt;8|0|13"/>
+        <i3dMapping id="pack05" node="0&gt;8|0|14"/>
+        <i3dMapping id="pack06" node="0&gt;8|0|15"/>
+        <i3dMapping id="pack07" node="0&gt;8|0|16"/>
+        <i3dMapping id="pack08" node="0&gt;8|0|17"/>
+        <i3dMapping id="pack09" node="0&gt;8|0|18"/>
+        <i3dMapping id="pack10" node="0&gt;8|0|19"/>
+        <i3dMapping id="pack11" node="0&gt;8|0|20"/>
+        <i3dMapping id="pack12" node="0&gt;8|0|21"/>
+        <i3dMapping id="pack13" node="0&gt;8|0|22"/>
+        <i3dMapping id="pack14" node="0&gt;8|0|23"/>
+        <i3dMapping id="pack15" node="0&gt;8|0|24"/>
+        <i3dMapping id="pack16" node="0&gt;8|0|25"/>
+        <i3dMapping id="pack17" node="0&gt;8|0|26"/>
+        <i3dMapping id="pack18" node="0&gt;8|0|27"/>
+        <i3dMapping id="pack19" node="0&gt;8|0|28"/>
+        <i3dMapping id="pack20" node="0&gt;8|0|29"/>
+        <i3dMapping id="pack21" node="0&gt;8|0|30"/>
+        <i3dMapping id="pack22" node="0&gt;8|0|31"/>
+        <i3dMapping id="pack23" node="0&gt;8|0|32"/>
+        <i3dMapping id="pack24" node="0&gt;8|0|33"/>
+        <i3dMapping id="pack25" node="0&gt;8|0|34"/>
+        <i3dMapping id="pack26" node="0&gt;8|0|35"/>
+        <i3dMapping id="pack27" node="0&gt;8|0|36"/>
+        <i3dMapping id="pack28" node="0&gt;8|0|37"/>
+        <i3dMapping id="pack29" node="0&gt;8|0|38"/>
+        <i3dMapping id="pack30" node="0&gt;8|0|39"/>
+        <i3dMapping id="pack31" node="0&gt;8|0|40"/>
+        <i3dMapping id="pack32" node="0&gt;8|0|41"/>
+        <i3dMapping id="pack33" node="0&gt;8|0|42"/>
+        <i3dMapping id="pack34" node="0&gt;8|0|43"/>
+        <i3dMapping id="pack35" node="0&gt;8|0|44"/>
+        <i3dMapping id="pack36" node="0&gt;8|0|45"/>
+        <i3dMapping id="pack37" node="0&gt;8|0|46"/>
+        <i3dMapping id="pack38" node="0&gt;8|0|47"/>
+        <i3dMapping id="pack39" node="0&gt;8|0|48"/>
+        <i3dMapping id="pack40" node="0&gt;8|0|49"/>
+        <i3dMapping id="packCables01_01" node="0&gt;8|0|50"/>
+        <i3dMapping id="packCables01_02" node="0&gt;8|0|51"/>
+        <i3dMapping id="packCables02_03" node="0&gt;8|0|52"/>
+        <i3dMapping id="packCables03_04" node="0&gt;8|0|53"/>
+        <i3dMapping id="packCables04_05" node="0&gt;8|0|54"/>
+        <i3dMapping id="packCables05_06" node="0&gt;8|0|55"/>
+        <i3dMapping id="packCables06_07" node="0&gt;8|0|56"/>
+        <i3dMapping id="packCables07_08" node="0&gt;8|0|57"/>
+        <i3dMapping id="packCables08_08" node="0&gt;8|0|58"/>
+        <i3dMapping id="packCables09_09" node="0&gt;8|0|59"/>
+        <i3dMapping id="packCables09_10" node="0&gt;8|0|60"/>
+        <i3dMapping id="packCables10_11" node="0&gt;8|0|61"/>
+        <i3dMapping id="packCables11_12" node="0&gt;8|0|62"/>
+        <i3dMapping id="packCables12_13" node="0&gt;8|0|63"/>
+        <i3dMapping id="packCables13_14" node="0&gt;8|0|64"/>
+        <i3dMapping id="packCables14_15" node="0&gt;8|0|65"/>
+        <i3dMapping id="packCables15_16" node="0&gt;8|0|66"/>
+        <i3dMapping id="packCables16_16" node="0&gt;8|0|67"/>
+        <i3dMapping id="packCables17_17" node="0&gt;8|0|68"/>
+        <i3dMapping id="packCables17_18" node="0&gt;8|0|69"/>
+        <i3dMapping id="packCables18_19" node="0&gt;8|0|70"/>
+        <i3dMapping id="packCables19_20" node="0&gt;8|0|71"/>
+        <i3dMapping id="packCables20_21" node="0&gt;8|0|72"/>
+        <i3dMapping id="packCables21_22" node="0&gt;8|0|73"/>
+        <i3dMapping id="packCables22_23" node="0&gt;8|0|74"/>
+        <i3dMapping id="packCables23_24" node="0&gt;8|0|75"/>
+        <i3dMapping id="packCables24_24" node="0&gt;8|0|76"/>
+        <i3dMapping id="packCables25_25" node="0&gt;8|0|77"/>
+        <i3dMapping id="packCables25_26" node="0&gt;8|0|78"/>
+        <i3dMapping id="packCables26_27" node="0&gt;8|0|79"/>
+        <i3dMapping id="packCables27_28" node="0&gt;8|0|80"/>
+        <i3dMapping id="packCables28_29" node="0&gt;8|0|81"/>
+        <i3dMapping id="packCables29_30" node="0&gt;8|0|82"/>
+        <i3dMapping id="packCables30_31" node="0&gt;8|0|83"/>
+        <i3dMapping id="packCables31_32" node="0&gt;8|0|84"/>
+        <i3dMapping id="packCables32_32" node="0&gt;8|0|85"/>
+        <i3dMapping id="packCables33_33" node="0&gt;8|0|86"/>
+        <i3dMapping id="packCables33_34" node="0&gt;8|0|87"/>
+        <i3dMapping id="packCables34_35" node="0&gt;8|0|88"/>
+        <i3dMapping id="packCables35_36" node="0&gt;8|0|89"/>
+        <i3dMapping id="packCables36_37" node="0&gt;8|0|90"/>
+        <i3dMapping id="packCables37_38" node="0&gt;8|0|91"/>
+        <i3dMapping id="packCables38_39" node="0&gt;8|0|92"/>
+        <i3dMapping id="packCables39_40" node="0&gt;8|0|93"/>
+        <i3dMapping id="packCables40_40" node="0&gt;8|0|94"/>
+        <i3dMapping id="powerSwitch" node="0&gt;8|0|95"/>
+        <i3dMapping id="climatePanel" node="0&gt;1"/>
+        <i3dMapping id="screen" node="0&gt;4"/>
+    </i3dMappings>
+</placeable>

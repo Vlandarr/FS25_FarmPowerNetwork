@@ -1,0 +1,307 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<l10n>
+    <texts>
+        <text name="psa_pack_name" text="Akü Paketi 50 kWh"/>
+        <text name="psa_pack_function" text="Akü dolabı veya akü konteyneri için 50 kWh'lik paket. Nereye taşınırsa taşınsın şarjını ve aşınmasını korur."/>
+        <text name="psa_packPallet_name" text="Akü Paketleri 50 kWh (Palet)"/>
+        <text name="psa_packPallet_function" text="Bir ila üç adet 50 kWh'lik paket, şarjsız teslim edilir. Paletten tek tek al ve bir akü dolabının veya akü konteynerinin boş yuvasına tak."/>
+        <text name="psa_packSmall_name" text="Akü Paketi 15 kWh"/>
+        <text name="psa_packSmall_function" text="90 kWh'lik akü dolabı için 15 kWh'lik paket. Nereye taşınırsa taşınsın şarjını ve aşınmasını korur."/>
+        <text name="psa_packSmallPallet_name" text="Akü Paketleri 15 kWh (Palet)"/>
+        <text name="psa_packSmallPallet_function" text="Bir ila üç adet 15 kWh'lik paket, şarjsız teslim edilir. Paletten tek tek al ve 90 kWh'lik bir akü dolabının boş yuvasına tak. Daha büyük depolara uymaz."/>
+        <text name="psa_cabinet_name" text="Akü Dolabı 400 kWh"/>
+        <text name="psa_cabinet_function" text="Rüzgâr, güneş, Heizo-ePower ve Used Oil Generator elektriğini depolar: 50 kWh'lik 8 paket, şarjsız teslim edilir. Çatalla yerine götür ve araçtan inip kur. Bir invertörle ADS ekipmanlarını ve elektrikli araç şarj istasyonlarını besler. Yılda bir kez hava filtresinin (boyut S) temizlenmesi, 30 l soğutma sıvısının kontrol edilmesi ve akülerinin dengelenmesi gerekir."/>
+        <text name="psa_cabinetSmall_name" text="Akü Dolabı 90 kWh"/>
+        <text name="psa_cabinetSmall_function" text="Başlangıç için küçük dolap. Rüzgâr, güneş, Heizo-ePower ve Used Oil Generator elektriğini depolar: 15 kWh'lik 6 paket, şarjsız teslim edilir. Çatalla yerine götür ve araçtan inip kur. 12 kW'lık hibrit invertör ona yeter. Yılda bir kez hava filtresinin (boyut S) temizlenmesi, 10 l soğutma sıvısının kontrol edilmesi ve akülerinin dengelenmesi gerekir."/>
+        <text name="psa_skid_name" text="Akü Konteyneri 2 MWh"/>
+        <text name="psa_skid_function" text="Rüzgâr, güneş, Heizo-ePower ve Used Oil Generator elektriğini depolar: 50 kWh'lik 40 paket, şarjsız teslim edilir. Yerine götür ve araçtan inip kur. Bir invertörle ADS ekipmanlarını ve elektrikli araç şarj istasyonlarını besler. Rüzgâr ve güneş onu yalnızca 350 kW'lık bir invertör üzerinden şarj eder. Yılda bir kez hava filtresinin (boyut M) temizlenmesi, 150 l soğutma sıvısının kontrol edilmesi ve akülerinin dengelenmesi gerekir."/>
+        <text name="psa_config_amount" text="Adet"/>
+        <text name="psa_amount_1" text="1 Paket"/>
+        <text name="psa_amount_2" text="2 Paket"/>
+        <text name="psa_amount_3" text="3 Paket"/>
+        <text name="psa_info_packs" text="Akü paketleri"/>
+        <text name="psa_info_stored" text="Depolanan"/>
+        <text name="psa_info_capacity" text="Kapasite şimdi / yeni"/>
+        <text name="psa_info_replace" text="Değişecek paketler"/>
+        <text name="psa_info_weakest" text="Diğerlerini kısıtlayan paket"/>
+        <text name="psa_info_weakestDoor" text="DC %02d, alttan %d. paket (%.0f %%)"/>
+        <text name="psa_info_weakestPack" text="Alttan %d. paket (%.0f %%)"/>
+        <text name="psa_advice_good" text="İyi"/>
+        <text name="psa_advice_plan" text="Değişim planla"/>
+        <text name="psa_advice_replace" text="Değiştir"/>
+        <text name="psa_advice_worn" text="Aşınmış"/>
+        <text name="psa_screen_discharged" text="Desarj %s"/>
+        <text name="psa_screen_off" text="Kapali"/>
+        <text name="psa_screen_coolantLow" text="Sogutma sivisi az"/>
+        <text name="psa_screen_noCoolant" text="Sogutma sivisi yok"/>
+        <text name="psa_screen_coolantOld" text="Sogutma sivisi eski"/>
+        <text name="psa_screen_filterClogged" text="Filtre tikali"/>
+        <text name="psa_screen_filterMissing" text="Hava filtresi eksik"/>
+        <text name="psa_screen_unbalanced" text="Paketler dengesiz"/>
+        <text name="psa_info_health" text="Akü sağlığı"/>
+        <text name="psa_info_generators" text="Rüzgâr ve güneş, son saat"/>
+        <text name="psa_care_filter" text="Hava filtresi"/>
+        <text name="psa_care_coolant" text="Soğutma sıvısı"/>
+        <text name="psa_care_balancing" text="Dengeleme"/>
+        <text name="psa_care_fine" text="iyi"/>
+        <text name="psa_care_due" text="zamanı geldi"/>
+        <text name="psa_care_overdue" text="gecikti"/>
+        <text name="psa_care_attention" text="Bakım gerekiyor"/>
+        <text name="psa_care_wearHigher" text="Hızlı aşınma"/>
+        <text name="psa_care_coolantLow" text="Soğutma sıvısı az"/>
+        <text name="psa_care_noCoolant" text="Soğutma sıvısı yok"/>
+        <text name="psa_care_coolantOld" text="Soğutma sıvısı eski"/>
+        <text name="psa_care_filterClogged" text="Filtre tıkalı"/>
+        <text name="psa_care_filterMissing" text="Hava filtresi eksik"/>
+        <text name="psa_care_unbalanced" text="Paketler dengesiz"/>
+        <text name="psa_care_switchOff" text="Önce üniteyi kapat"/>
+        <text name="psa_care_level" text="Soğutma sıvısı: %.1f / %.0f l"/>
+        <text name="psa_care_filterTake" text="Hava filtresini çıkar (%.0f %% tıkalı)"/>
+        <text name="psa_care_filterInsert" text="Hava filtresini tak"/>
+        <text name="psa_care_filterSize" text="Gereken hava filtresi boyutu: %s"/>
+        <text name="psa_care_balance" text="Akü paketlerini dengele"/>
+        <text name="psa_care_balanceRunning" text="Dengeleniyor, burada kal"/>
+        <text name="psa_care_balanceNone" text="Paketler dengeli"/>
+        <text name="psa_care_service" text="Tüm bakımı yaptır: %s"/>
+        <text name="psa_care_show" text="Durumu göster"/>
+        <text name="psa_care_serviceNone" text="Bakım gerekmiyor"/>
+        <text name="psa_care_serviceTitle" text="Atölye bakımı"/>
+        <text name="psa_care_exactFilter" text="Hava filtresi: %.0f %% tıkalı"/>
+        <text name="psa_care_exactCoolant" text="Soğutma sıvısı: %.1f / %.0f l"/>
+        <text name="psa_care_exactBalance" text="Son dengeleme: %.0f tam döngü önce"/>
+        <text name="psa_care_exactWear" text="Ek akü aşınması: %.0f %%"/>
+        <text name="psa_care_jobFilter" text="Yeni hava filtresi: %s"/>
+        <text name="psa_care_jobTopUp" text="Soğutma sıvısı ekle: %s"/>
+        <text name="psa_care_jobChange" text="Soğutma sıvısını değiştir: %s"/>
+        <text name="psa_care_jobBalance" text="Paketleri dengele: %s"/>
+        <text name="psa_care_total" text="Toplam: %s"/>
+        <text name="psa_care_noMoney" text="Yeterli para yok."/>
+        <text name="psa_switch_on" text="Aç"/>
+        <text name="psa_switch_off" text="Kapat"/>
+        <text name="psa_set_gridMode" text="Şebekeden şarjı değiştir: %s"/>
+        <text name="psa_set_gridLimit" text="Şebekeden şarj sınırını değiştir: %d %%"/>
+        <text name="psa_set_sourceLimit" text="Güneş, rüzgâr ve üretim şarj sınırını değiştir: %d %%"/>
+        <text name="psa_set_reserve" text="Rezervi değiştir: %d %%"/>
+        <text name="psa_grid_off" text="kapalı"/>
+        <text name="psa_grid_night" text="geceleri"/>
+        <text name="psa_grid_always" text="her zaman"/>
+        <text name="psa_info_switch" text="Ana şalter"/>
+        <text name="psa_info_off" text="Kapalı"/>
+        <text name="psa_info_grid" text="Şebekeden şarj"/>
+        <text name="psa_info_sourceLimit" text="Sınır: güneş, rüzgâr, üretim"/>
+        <text name="psa_info_reserve" text="Rezerv"/>
+        <text name="psa_production_store" text="Önce depolamayı şarj et"/>
+        <text name="psa_production_sell" text="Elektriği doğrudan sat"/>
+        <text name="psa_set_sellOff" text="Depolanan elektriği sat: kapalı"/>
+        <text name="psa_set_sell" text="Depolanan elektriği sat: %d %% üzeri"/>
+        <text name="psa_info_sell" text="Satış"/>
+        <text name="psa_info_sellAbove" text="%d %% üzeri"/>
+        <text name="psa_info_sellNoInverter" text="%d %% üzeri, 350 kW invertör gerekli"/>
+        <text name="psa_power_title" text="Elektrik"/>
+        <text name="psa_power_noInverter" text="Boşa gidiyor: menzilde invertör yok"/>
+        <text name="psa_power_noStorage" text="Boşa gidiyor: burada depolama yok, satış için menzilde 350 kW'lık invertör gerekli"/>
+        <text name="psa_power_tooLarge" text="Boşa gidiyor: buradaki depolama şarj için çok büyük, 350 kW'lık invertör gerekli"/>
+        <text name="psa_power_stored" text="Depolamayı şarj ediyor"/>
+        <text name="psa_power_storedSold" text="Depolamayı şarj ediyor, kalanı satılıyor"/>
+        <text name="psa_power_storedLost" text="Depolamayı şarj ediyor, menzilde 350 kW'lık invertör olmadığından kalanı boşa gidiyor"/>
+        <text name="psa_power_sold" text="Satılıyor"/>
+        <text name="psa_waste_noInverter" text="%s: elektrik boşa gidiyor. Depolanması için menzilde bir invertör, satılması için 350 kW'lık bir invertör gerekir."/>
+        <text name="psa_waste_noSale" text="%s: elektriğin bir kısmı boşa gidiyor. Depolanmayan elektrik yalnızca menzildeki 350 kW'lık bir invertörle satılabilir."/>
+        <text name="psa_place_noInverter" text="Menzilde invertör yok: elektriği boşa gidecek"/>
+        <text name="psa_station_name" text="Elektrikli Araç Şarj İstasyonu"/>
+        <text name="psa_station_function" text="Farm Power Network (ADS): istasyon ve akü deposu ayrı ayrı bir invertörün menzilindeyse elektrikli araçları depolanan elektrikle ücretsiz şarj eder. Depolanan elektrik yoksa ve 100 m içinde bir EM-100 veya EM-150 varsa şebekeyi kullanır; ücreti ADS faturalandırır."/>
+        <text name="psa_fastCharger_name" text="Hızlı Şarj İstasyonu 270 kW"/>
+        <text name="psa_fastCharger_function" text="Farm Power Network (ADS): elektrikli araçları elektrikli araç şarj istasyonundan 5 kat hızlı şarj eder, ama elektriğin yüzde 5'i kaybolur. İstasyon ve akü deposu ayrı ayrı bir invertörün menzilindeyse depolanan elektriği ücretsiz kullanır. Depolanan elektrik yoksa ve 100 m içinde bir EM-100 veya EM-150 varsa şebekeyi kullanır; ücreti ADS faturalandırır."/>
+        <text name="psa_ultraCharger_name" text="Ultra Hızlı Şarj İstasyonu 1080 kW"/>
+        <text name="psa_ultraCharger_function" text="Farm Power Network (ADS): elektrikli araçları elektrikli araç şarj istasyonundan 20 kat hızlı şarj eder, ama elektriğin yüzde 10'u kaybolur. İstasyon ve akü deposu ayrı ayrı bir invertörün menzilindeyse depolanan elektriği ücretsiz kullanır. Depolanan elektrik yoksa ve 100 m içinde bir EM-100 veya EM-150 varsa şebekeyi kullanır; ücreti ADS faturalandırır."/>
+        <text name="psa_station_noPower" text="Elektrik yok: %d m içinde depolanan elektrik ve EM-100 veya EM-150 yok"/>
+        <text name="psa_station_storage" text="Depodan şarj ediliyor (ücretsiz)"/>
+        <text name="psa_station_grid" text="Şebekeden şarj ediliyor (ADS faturalandırır)"/>
+        <text name="psa_info_network" text="Bu invertörlerdeki tüm depolama"/>
+        <text name="psa_category" text="Elektrik"/>
+        <text name="psa_wheel_title" text="Elektrik ayarları"/>
+        <text name="psa_wheel_close" text="Kapat"/>
+        <text name="psa_wheel_hint" text="Tık: ileri, sağ tık: geri"/>
+        <text name="psa_dismantle_ask" text="Sökülüp paketlensin mi?"/>
+        <text name="psa_door_open" text="Kapağı aç"/>
+        <text name="psa_door_close" text="Kapağı kapat"/>
+        <text name="psa_pack_insert" text="Akü paketini tak"/>
+        <text name="psa_pack_insertAction" text="Akü paketini tak"/>
+        <text name="psa_pack_wrongKind" text="Uymuyor: buraya %d kWh'lik paketler takılır"/>
+        <text name="psa_pack_take" text="Akü paketini al (%.0f kWh, sağlık %.0f %%)"/>
+        <text name="psa_pack_takeWeakest" text="Akü paketini al (%.0f kWh, sağlık %.0f %%, diğerlerini kısıtlıyor)"/>
+        <text name="psa_shopFull" text="Mağazada boş alan yok"/>
+        <text name="psa_inventory_contents" text="%d / %d paket, %.0f kWh, sağlık %.0f %%"/>
+        <text name="psa_reset_loses" text="Deposundaki yağ ve depolanan elektrik kaybolacak."/>
+        <text name="psa_inventory_plant" text="Elektrik üretimi"/>
+        <text name="psa_inventory_purpose" text="Elektrik depolama"/>
+        <text name="psa_delivery_install" text="Kur"/>
+        <text name="psa_delivery_confirm" text="Buraya kur"/>
+        <text name="psa_delivery_cancel" text="Kurulumu iptal et"/>
+        <text name="psa_delivery_noRoom" text="Buraya sığmıyor"/>
+        <text name="psa_delivery_needsWrench" text="Kurmak için darbeli somun sıkmayı eline al"/>
+        <text name="psa_delivery_blocked" text="Buraya kurulamaz"/>
+        <text name="psa_delivery_otherFarm" text="Burası başka bir çiftliğe ait"/>
+        <text name="psa_delivery_notYourLand" text="Bu arazi senin olmalı"/>
+        <text name="psa_delivery_notFlat" text="Zemin burada düz değil"/>
+        <text name="psa_delivery_snap" text="15° adımlar"/>
+        <text name="psa_snap_turnOn" text="Açı sabitleme: aç"/>
+        <text name="psa_snap_turnOff" text="Açı sabitleme: kapat"/>
+        <text name="input_PSA_ROTATE" text="Depolamayı döndür"/>
+        <text name="input_PSA_ROTATE_1" text="Depolamayı sola döndür"/>
+        <text name="input_PSA_ROTATE_2" text="Depolamayı sağa döndür"/>
+        <text name="input_PSA_SNAP" text="Depolama açısını sabitle"/>
+        <text name="psa_station_noInverter" text="Elektrik yok: menzilde invertör, %d m içinde de EM-100 veya EM-150 yok"/>
+        <text name="psa_info_inverter" text="İnvertör"/>
+        <text name="psa_info_noInverter" text="Menzilde yok, yalnızca depoluyor"/>
+        <text name="psa_inverter_name" text="Dizi İnvertör 100 kW"/>
+        <text name="psa_inverter_function" text="Akü dolaplarını ve akü konteynerlerini bağlar: invertörün en fazla 100 m uzağında olduklarında ADS ekipmanları ve elektrikli araç şarj istasyonları depolanan elektriği kullanır; rüzgâr türbinleri, güneş panelleri ve üretim tesisleri de depolamayı şarj eder. Akü konteynerlerini şarj edemez. Satış yapamaz: depolamaya sığmayan elektrik kaybolur. Palet üzerinde teslim edilir. Çatalla bir binaya götür, araçtan in ve duvara as."/>
+        <text name="psa_inverter_range" text="Menzil"/>
+        <text name="psa_inverter_link" text="Birbirinin menzilinde olan invertörler tek bir ağ olarak çalışır. Ağda bir su pompası varsa menzilindeki seralar su alır, 1.000 litre için 20 kWh; genişletilmiş elektrik kullanımı açıkken (oyun ayarları) üretim tesisleri işletme giderlerinin yüzde 90'ını depolanan elektrikle öder. Ellerin boşken menzilini yerde bir halka olarak gösterebilirsin. Bağlı invertörler depolanan elektriği kayıpsız iletir. Çiftliğin diğer ağlarından da her mesafeden elektrik gelir: şebeke üzerinden gönderilir ve yüzde 20'si yolda kaybolur. Depolanan elektrik yetmezse ve pompanın 100 m içinde bir EM-100 veya EM-150 varsa seralar için şebeke devreye girer; ücreti ADS faturalandırır."/>
+        <text name="psa_inverter_storage" text="Ağındaki depolama"/>
+        <text name="psa_inverter_others" text="Diğer ağlardan"/>
+        <text name="psa_inverter_none" text="Yok"/>
+        <text name="psa_info_smallInverter" text="Elektrik veriyor, burada şarj için çok büyük"/>
+        <text name="psa_inverter_tooLarge" text="Şarj için çok büyük"/>
+        <text name="psa_inverterLarge_name" text="Dizi İnvertör 350 kW"/>
+        <text name="psa_inverterLarge_function" text="Akü dolaplarını ve akü konteynerlerini bağlar: invertörün en fazla 150 m uzağında olduklarında ADS ekipmanları ve elektrikli araç şarj istasyonları depolanan elektriği kullanır; rüzgâr türbinleri, güneş panelleri ve üretim tesisleri de depolamayı şarj eder. Bunların elektriğini de satar. Palet üzerinde teslim edilir. Çatalla yerine götür, araçtan in ve zemine kur."/>
+        <text name="psa_hybrid_name" text="Hibrit İnvertör 12 kW"/>
+        <text name="psa_hybrid_function" text="90 kWh'lik akü dolabı için invertör, satış yapamaz. Daha büyük depoların elektriğini de iletir ama onları şarj edemez. Menzili 50 m'dir. Palet üzerinde teslim edilir, duvar için veya ayaklı. Araçtan inip kur."/>
+        <text name="psa_config_mounting" text="Montaj"/>
+        <text name="psa_mounting_wall" text="Duvara"/>
+        <text name="psa_mounting_stand" text="Ayaklı"/>
+        <text name="psa_box_water" text="Sera suyu"/>
+        <text name="psa_box_hasPump" text="Hazır"/>
+        <text name="psa_box_noPower" text="Depolanmış elektrik yok"/>
+        <text name="psa_box_grid" text="Şebeke elektriği"/>
+        <text name="psa_menu_title" text="Farm Power Network"/>
+        <text name="psa_menu_enhanced" text="Genişletilmiş elektrik kullanımı"/>
+        <text name="psa_menu_enhancedHelp" text="Bir invertörün menzilindeki üretim tesislerinin işletme giderlerinin %.0f %% kadarı para yerine depolanan elektrikle ödenir. Deponun karşılamadığı kısım yine parayla ödenir."/>
+        <text name="psa_menu_ring" text="İnvertör menzilini gösterme süresi"/>
+        <text name="psa_menu_ringHelp" text="Ellerin boşken bir invertörün menzilini gösterdiğinde halkanın ne kadar süre kalacağı. İnvertörde daha erken de gizleyebilirsin. Halkayı yalnızca sen görürsün."/>
+        <text name="psa_menu_minutes" text="%d dakika"/>
+        <text name="psa_ring_show" text="Menzili göster (%.0f m)"/>
+        <text name="psa_ring_hide" text="Menzili gizle"/>
+        <text name="psa_heizo_function" text="Odun yongası veya samandan, bir günlük aylarda saatte 168 kWh elektrik üretir; daha uzun aylarda aylık toplam aynı kalır. Bu elektrik, yakıtı satmaktan yaklaşık yüzde 10 daha değerlidir. İkisi birlikte çalışırken üretimin yarısı birinden, yarısı diğerinden gelir. Haritanın herhangi bir yerindeki akü dolaplarını ve konteynerlerini doldurmak için üretim menüsünde elektriği dağıtıma ayarla. Dökme malzemeyi veya saman balyalarını arkadaki ızgaraya boşalt."/>
+        <text name="psa_usedOil_line" text="Atık yağ"/>
+        <text name="psa_monitor_name" text="Elektrik Monitörü EM-150"/>
+        <text name="psa_monitor_function" text="Çiftliğinin elektriğini ekranında gösterir: şu anda ne kadarının depolandığını, geldiğini, çıktığını ve satıldığını, ayrıca bugünün, dünün ve bu ayın toplamlarını. Nereye asılırsa asılsın tüm depolamayı sayar. Elle taşınabilen bir kutuda teslim edilir. Yaya olarak bir duvara as. Kapağın arkasında MENU sonraki döneme geçer, RESET bugüne döner. EM-100 gibi, 100 m içindeki şarj istasyonlarını ve su pompalarını da şebekeye bağlar. 100 m içindeki seralar da böyle bir pompadan su alır."/>
+        <text name="psa_pump_name" text="Elektrikli Su Pompası VPT 750"/>
+        <text name="psa_pump_function" text="Farm Power Network (ADS): tankerleri para yerine elektrikle, saniyede 800 litre suyla dolduran bir kuyu: 1.000 litre için 10 kWh. Kuyu ve akü deposu ayrı ayrı bir invertörün menzilindeyse depolanan elektriği ücretsiz kullanır. Depolanan elektrik yoksa ve 100 m içinde bir EM-100 veya EM-150 varsa şebekeyi kullanır; ücreti ADS faturalandırır. Saatte bir kez, yakınındaki bir invertörün ağında veya aynı EM-100 ya da EM-150'nin 100 m içinde olan seralara da su verir."/>
+        <text name="psa_pump_storage" text="Depolanan elektrikle pompalanıyor (ücretsiz)"/>
+        <text name="psa_pump_grid" text="Şebeke elektriğiyle pompalanıyor (ADS faturalandırır)"/>
+        <text name="psa_usedOil_function" text="8 litre atık yağdan 95 kWh elektrik üretir: bir günlük aylarda bir saatte, daha uzun aylarda ise ayda toplam aynı miktarda. Deposu 946 litre alır ve elle doldurulur: yağ dağıtım arabasının tabancasıyla, bidonla, dolum ağzının yanındaki bir varilden LP-200 manuel pompayla ya da doğrudan tahliye teknesinden, tekerlekli tahliye teknesinden veya servis kamyonunun atık yağ hortumundan. Kullanılmış soğutma sıvısı ve karışık sıvılar kabul edilmez. Haritanın herhangi bir yerindeki akü dolaplarını ve konteynerlerini doldurmak için üretim menüsünde elektriği dağıtıma ayarla."/>
+        <text name="psa_usedOil_install" text="Mağazadan tek parça hâlinde gelir: çatalla veya römorkla yerine götür ve araçtan inip kur. Kurulduktan sonra çalışır. Boşken 850 kg, deposu doluyken yaklaşık 1,7 t."/>
+        <text name="psa_color_graphite" text="Grafit"/>
+        <text name="psa_color_navy" text="Lacivert"/>
+        <text name="psa_color_olive" text="Zeytin yeşili"/>
+        <text name="psa_usedOil_level" text="Atık yağ deposu: %.0f / %.0f l"/>
+        <text name="psa_usedOil_pump" text="Varilden pompala"/>
+        <text name="psa_usedOil_stop" text="Pompalamayı durdur"/>
+        <text name="psa_delivery_noWall" text="Yakındaki bir duvara nişan al"/>
+<!-- VARIO V2 off
+        <text name="psa_info_operation" text="Römork üzerinde"/>
+        <text name="psa_operation_on" text="Elektrik veriyor"/>
+        <text name="psa_operation_driving" text="Sürüşte yalnızca depoluyor"/>
+        <text name="psa_skid_vario" text="Fliegl Vario V2 üzerinde kilitli de kalabilir ve araç dururken orada çalışır."/>
+VARIO V2 end -->
+        <!-- Farm Power Network shop -->
+        <text name="psa_shop_overview" text="Genel bakış"/>
+        <text name="psa_shop_inverters" text="İnvertörler"/>
+        <text name="psa_shop_productions" text="Üretimler"/>
+        <text name="psa_shop_today" text="Bugün"/>
+        <text name="psa_shop_yesterday" text="Dün"/>
+        <text name="psa_shop_month" text="Bu ay"/>
+        <text name="psa_shop_last" text="Son tam saat"/>
+        <text name="psa_shop_stored" text="Şu an depolanan"/>
+        <text name="psa_shop_capacity" text="Kapasite  %s"/>
+        <text name="psa_shop_bought" text="Şebekeden  %s"/>
+        <text name="psa_shop_soldDirect" text="Doğrudan satış  %s"/>
+        <text name="psa_shop_charged" text="Şarj edilen"/>
+        <text name="psa_shop_used" text="Tüketilen"/>
+        <text name="psa_shop_sold" text="Satılan"/>
+        <text name="psa_shop_where" text="Elektrik nereye gidiyor"/>
+        <text name="psa_shop_destination" text="Hedef"/>
+        <text name="psa_shop_share" text="Pay"/>
+        <text name="psa_shop_energy" text="Tüketim"/>
+        <text name="psa_shop_charger" text="Şarj istasyonları"/>
+        <text name="psa_shop_ads" text="ADS ekipmanı"/>
+        <text name="psa_shop_pump" text="Su pompası"/>
+        <text name="psa_shop_irrigation" text="Sera sulaması"/>
+        <text name="psa_shop_transmission" text="İletim kayıpları"/>
+        <text name="psa_shop_empty" text="Bu dönem için kayıt yok"/>
+        <text name="psa_shop_totalUse" text="Depolamadan toplam tüketim   %s"/>
+        <text name="psa_shop_ofTotal" text="Depolama tüketiminin %s kadarı"/>
+        <text name="psa_shop_partial" text="Önceki toplamlar, ayrıntılı ölçümden önce kaydedilen enerjiyi de içerir."/>
+        <text name="psa_shop_useNote" text="Şarj ve iletim kayıpları dahildir. Doğrudan kullanılan şebeke elektriği hariçtir."/>
+        <text name="psa_shop_net" text="Depolama dengesi   %s"/>
+        <text name="psa_shop_batteries" text="Şu anki depolama"/>
+        <text name="psa_shop_reserve" text="Rezerv %s"/>
+        <text name="psa_shop_onMap" text="Haritada"/>
+        <text name="psa_shop_incoming" text="Gelen elektrik"/>
+        <text name="psa_shop_source" text="Kaynak"/>
+        <text name="psa_shop_type" text="Tür"/>
+        <text name="psa_shop_network" text="Ağ"/>
+        <text name="psa_shop_made" text="Üretilen"/>
+        <text name="psa_shop_direct" text="Doğrudan satılan"/>
+        <text name="psa_shop_lost" text="Kullanılmayan"/>
+        <text name="psa_shop_distribution" text="Bu kaynağın enerjisi"/>
+        <text name="psa_shop_solar" text="Güneş"/>
+        <text name="psa_shop_wind" text="Rüzgâr"/>
+        <text name="psa_shop_plant" text="Elektrik üretimi"/>
+        <text name="psa_shop_grid" text="ADS şebeke elektriği"/>
+        <text name="psa_shop_purchase" text="Şebekeden alım"/>
+        <text name="psa_shop_farm" text="Tüm çiftlik"/>
+        <text name="psa_shop_genTotal" text="Üretilen  %s      Kendi üretiminden depolanan  %s      Şebekeden alım  %s      Kullanılmayan  %s"/>
+        <text name="psa_shop_sales" text="Doğrudan satış  %s      Depolamadan satış  %s"/>
+        <text name="psa_shop_power" text="Güç"/>
+        <text name="psa_shop_networks" text="Ağlar  %d"/>
+        <text name="psa_shop_members" text="Ağ %s     İnvertör %d     Depolama birimi %d"/>
+        <text name="psa_shop_arriving" text="Diğer ağlardan  %s     Depolama birimi %d"/>
+        <text name="psa_shop_saleYes" text="Fazla elektriği satabilir"/>
+        <text name="psa_shop_saleNo" text="Bu ağda satış yapan invertör yok"/>
+        <text name="psa_shop_usable" text="Şu an kullanılabilir  %s     Ayarlanan rezerv  %s"/>
+        <text name="psa_shop_max" text="En büyük invertör  %d kW"/>
+        <text name="psa_shop_excluded" text="Şarj için çok büyük depolar  %d"/>
+        <text name="psa_shop_legend" text="Turuncu  12 kW / 50 m       Yeşil  100 kW / 100 m       Mavi  350 kW / 150 m"/>
+        <text name="psa_shop_map" text="Çiftlik haritası"/>
+        <text name="psa_shop_ranges" text="Menziller"/>
+        <text name="psa_shop_links" text="Bağlar"/>
+        <text name="psa_shop_fit" text="Tümünü göster"/>
+        <text name="psa_shop_focus" text="Ortala"/>
+        <text name="psa_shop_expand" text="Büyüt"/>
+        <text name="psa_shop_collapse" text="Küçült"/>
+        <text name="psa_shop_noInverters" text="Kurulu invertör yok"/>
+        <text name="psa_shop_site" text="Tesis"/>
+        <text name="psa_shop_product" text="Etkin tarifler"/>
+        <text name="psa_shop_status" text="Elektrik durumu"/>
+        <text name="psa_shop_draw" text="Anlık çekiş"/>
+        <text name="psa_shop_speed" text="Üretim hızı"/>
+        <text name="psa_shop_normal" text="Normal"/>
+        <text name="psa_shop_boost" text="Boost"/>
+        <text name="psa_shop_generator" text="Elektrik üreticisi"/>
+        <text name="psa_shop_off" text="Genişletilmiş kullanım kapalı"/>
+        <text name="psa_shop_range" text="İnvertör menzili dışında"/>
+        <text name="psa_shop_idle" text="Boşta"/>
+        <text name="psa_shop_inputs" text="Malzeme eksik"/>
+        <text name="psa_shop_outputs" text="Ürün deposu dolu"/>
+        <text name="psa_shop_low" text="Rezervin üzerinde yetersiz elektrik"/>
+        <text name="psa_shop_switchedOff" text="Depolama birimi kapalı"/>
+        <text name="psa_shop_noBattery" text="Bağlı depolama birimi yok"/>
+        <text name="psa_shop_noBilling" text="Elektrik faturalandırması kullanılamıyor"/>
+        <text name="psa_shop_paused" text="Boost elektrik bekliyor"/>
+        <text name="psa_shop_ready" text="Depolanan elektriği kullanıyor"/>
+        <text name="psa_shop_active" text="Boost etkin"/>
+        <text name="psa_shop_prodTotal" text="Tesisler  %d      Boost açık  %d      Depolamadan tüketim  %s"/>
+        <text name="psa_shop_siteUse" text="Şimdi  %s      Dönem  %s"/>
+        <text name="psa_shop_estimate" text="Çalışırken tahmini ihtiyaç"/>
+        <text name="psa_shop_blocked" text="Elektrik üreten tesisler Boost kullanamaz."/>
+        <text name="psa_shop_enableHint" text="Sunucu sahibi veya yönetici, genişletilmiş elektrik kullanımını tüm çiftlikler için açabilir."/>
+        <text name="psa_shop_permission" text="Üretimleri yönetmek için çiftlik izni gerekir."/>
+        <text name="psa_shop_boostHint" text="Boost, etkin tarifleri %.0f %% hızlandırır ve saatte normalin %.0f× katı elektrik kullanır. Elektrik azalınca duraklar, depolama şarj olunca devam eder."/>
+        <text name="psa_shop_turnOn" text="Genişletilmiş elektrik kullanımı tüm çiftlikler için açılsın mı? Uygun üretimler işletme giderlerini depolanan elektrikle karşılar."/>
+        <text name="psa_shop_turnOff" text="Genişletilmiş elektrik kullanımı tüm çiftlikler için kapatılsın ve Boost kullanan tesisler Normale döndürülsün mü?"/>
+        <text name="psa_shop_waiting" text="Çiftlik sayaçları okunuyor…"/>
+        <text name="psa_shop_join" text="Elektrik ağını görmek için bir çiftliğe katılın."/>
+    </texts>
+</l10n>

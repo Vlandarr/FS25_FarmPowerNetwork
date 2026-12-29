@@ -1,0 +1,168 @@
+<?xml version='1.0' encoding='iso-8859-1'?>
+<i3D xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" name="cabinet" version="1.6" xsi:noNamespaceSchemaLocation="http://i3d.giants.ch/schema/i3d-1.6.xsd">
+  <Asset>
+    <Export program="i3dConverter" version="1.0" />
+  </Asset>
+  <Files>
+    <File fileId="1" filename="../textures/cabinetPrint_diffuse.dds" />
+    <File fileId="2" filename="../textures/matte_specular.dds" />
+    <File fileId="3" filename="../textures/casing_diffuse.dds" />
+    <File fileId="4" filename="../textures/casing_normal.dds" />
+    <File fileId="5" filename="../textures/casing_specular.dds" />
+    <File fileId="6" filename="../textures/lid_diffuse.dds" />
+    <File fileId="7" filename="../textures/lid_normal.dds" />
+    <File fileId="8" filename="../textures/lid_specular.dds" />
+    <File fileId="9" filename="../textures/packPrint_diffuse.dds" />
+    <File fileId="10" filename="../textures/palette_diffuse.dds" />
+    <File fileId="11" filename="../textures/palette_specular.dds" />
+    <File fileId="12" filename="../textures/screenDark_diffuse.dds" />
+    <File fileId="13" filename="../textures/screenDark_specular.dds" />
+    <File fileId="14" filename="../textures/screenLight_diffuse.dds" />
+    <File fileId="15" filename="../textures/screenLight_specular.dds" />
+  </Files>
+  <Materials>
+    <Material name="psaCabinetPrint" materialId="4" alphaBlending="true">
+      <Texture fileId="1" />
+      <Glossmap fileId="2" />
+    </Material>
+    <Material name="psaCasing" materialId="7">
+      <Texture fileId="3" />
+      <Normalmap fileId="4" />
+      <Glossmap fileId="5" />
+    </Material>
+    <Material name="psaHelper" materialId="1" />
+    <Material name="psaLid" materialId="8">
+      <Texture fileId="6" />
+      <Normalmap fileId="7" />
+      <Glossmap fileId="8" />
+    </Material>
+    <Material name="psaPackPrint" materialId="6" alphaBlending="true">
+      <Texture fileId="9" />
+      <Glossmap fileId="2" />
+    </Material>
+    <Material name="psaPalette" materialId="2">
+      <Texture fileId="10" />
+      <Glossmap fileId="11" />
+    </Material>
+    <Material name="psaScreenDark" materialId="5">
+      <Texture fileId="12" />
+      <Glossmap fileId="13" />
+    </Material>
+    <Material name="psaScreenLight" materialId="3">
+      <Texture fileId="14" />
+      <Glossmap fileId="15" />
+    </Material>
+  </Materials>
+  <Shapes externalShapesFile="cabinet.i3d.shapes">
+  </Shapes>
+  <Scene>
+    <TransformGroup name="batteryCabinet.001" nodeId="42">
+      <Shape name="cabinetCollision" shapeId="1" static="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" nodeId="43" castsShadows="false" receiveShadows="false" nonRenderable="true" materialIds="1" />
+      <TransformGroup name="clearArea" translation="-0.8 0 -0.8" nodeId="44">
+        <TransformGroup name="clearAreaHeight" translation="0 0 1.6" nodeId="45" />
+        <TransformGroup name="clearAreaWidth" translation="1.6 0 0" nodeId="46" />
+      </TransformGroup>
+      <TransformGroup name="climatePanel" translation="-0.495 1.655 0.545" nodeId="47" />
+      <Shape name="infoTrigger" shapeId="11" static="true" trigger="true" collisionFilterGroup="0x20000000" collisionFilterMask="0x100000" nodeId="58" castsShadows="false" receiveShadows="false" nonRenderable="true" materialIds="1" />
+      <TransformGroup name="levelArea" translation="-0.8 0 -0.8" nodeId="62">
+        <TransformGroup name="levelAreaHeight" translation="0 0 1.6" nodeId="63" />
+        <TransformGroup name="levelAreaWidth" translation="1.6 0 0" nodeId="64" />
+      </TransformGroup>
+      <TransformGroup name="testArea" translation="-0.65 0 -0.65" nodeId="94">
+        <TransformGroup name="testAreaEnd" translation="1.3 2.3 1.3" nodeId="95" />
+      </TransformGroup>
+      <TransformGroup name="tipOcclusionArea" translation="-0.65 0 -0.65" nodeId="96">
+        <TransformGroup name="tipOcclusionAreaEnd" translation="1.3 0 1.3" nodeId="97" />
+      </TransformGroup>
+      <TransformGroup name="unitLods" lodDistance="0 24 70" clipDistance="250" nodeId="145">
+        <TransformGroup name="near" nodeId="143">
+          <TransformGroup name="coolingDoor" translation="-0.639 1.17 0.638" nodeId="48">
+            <Shape name="coolingDoorVisual" shapeId="2" nodeId="49" castsShadows="true" receiveShadows="true" materialIds="2,3" clipDistance="250" />
+          </TransformGroup>
+          <Shape name="housing" shapeId="8" nodeId="55" castsShadows="true" receiveShadows="true" materialIds="2" clipDistance="250" />
+          <TransformGroup name="interior" lodDistance="0 10" clipDistance="50" nodeId="99">
+            <Shape name="interior_lod0" shapeId="12" nodeId="59" castsShadows="true" receiveShadows="true" materialIds="2,5" clipDistance="50" />
+            <Shape name="interior_lod1" shapeId="13" nodeId="60" castsShadows="true" receiveShadows="true" materialIds="2,5" clipDistance="50" />
+          </TransformGroup>
+          <TransformGroup name="pack01" translation="0.14 0.165 -0.063" nodeId="65">
+            <Shape name="packMeshPrint" shapeId="24" nodeId="103" castsShadows="false" receiveShadows="false" decalLayer="1" materialIds="6" clipDistance="15" />
+            <TransformGroup name="packMesh" lodDistance="0 6" clipDistance="50" nodeId="104">
+              <Shape name="packMesh_lod0" shapeId="25" nodeId="105" castsShadows="true" receiveShadows="true" materialIds="2,7,8" clipDistance="50" />
+              <Shape name="packMesh_lod1" shapeId="26" nodeId="106" castsShadows="true" receiveShadows="true" materialIds="2,7,8" clipDistance="50" />
+            </TransformGroup>
+          </TransformGroup>
+          <TransformGroup name="pack02" translation="0.14 0.416 -0.063" nodeId="66">
+            <Shape name="packMeshPrint" shapeId="24" nodeId="108" castsShadows="false" receiveShadows="false" decalLayer="1" materialIds="6" clipDistance="15" />
+            <TransformGroup name="packMesh" lodDistance="0 6" clipDistance="50" nodeId="109">
+              <Shape name="packMesh_lod0" shapeId="25" nodeId="110" castsShadows="true" receiveShadows="true" materialIds="2,7,8" clipDistance="50" />
+              <Shape name="packMesh_lod1" shapeId="26" nodeId="111" castsShadows="true" receiveShadows="true" materialIds="2,7,8" clipDistance="50" />
+            </TransformGroup>
+          </TransformGroup>
+          <TransformGroup name="pack03" translation="0.14 0.667 -0.063" nodeId="67">
+            <Shape name="packMeshPrint" shapeId="24" nodeId="113" castsShadows="false" receiveShadows="false" decalLayer="1" materialIds="6" clipDistance="15" />
+            <TransformGroup name="packMesh" lodDistance="0 6" clipDistance="50" nodeId="114">
+              <Shape name="packMesh_lod0" shapeId="25" nodeId="115" castsShadows="true" receiveShadows="true" materialIds="2,7,8" clipDistance="50" />
+              <Shape name="packMesh_lod1" shapeId="26" nodeId="116" castsShadows="true" receiveShadows="true" materialIds="2,7,8" clipDistance="50" />
+            </TransformGroup>
+          </TransformGroup>
+          <TransformGroup name="pack04" translation="0.14 0.918 -0.063" nodeId="68">
+            <Shape name="packMeshPrint" shapeId="24" nodeId="118" castsShadows="false" receiveShadows="false" decalLayer="1" materialIds="6" clipDistance="15" />
+            <TransformGroup name="packMesh" lodDistance="0 6" clipDistance="50" nodeId="119">
+              <Shape name="packMesh_lod0" shapeId="25" nodeId="120" castsShadows="true" receiveShadows="true" materialIds="2,7,8" clipDistance="50" />
+              <Shape name="packMesh_lod1" shapeId="26" nodeId="121" castsShadows="true" receiveShadows="true" materialIds="2,7,8" clipDistance="50" />
+            </TransformGroup>
+          </TransformGroup>
+          <TransformGroup name="pack05" translation="0.14 1.169 -0.063" nodeId="69">
+            <Shape name="packMeshPrint" shapeId="24" nodeId="123" castsShadows="false" receiveShadows="false" decalLayer="1" materialIds="6" clipDistance="15" />
+            <TransformGroup name="packMesh" lodDistance="0 6" clipDistance="50" nodeId="124">
+              <Shape name="packMesh_lod0" shapeId="25" nodeId="125" castsShadows="true" receiveShadows="true" materialIds="2,7,8" clipDistance="50" />
+              <Shape name="packMesh_lod1" shapeId="26" nodeId="126" castsShadows="true" receiveShadows="true" materialIds="2,7,8" clipDistance="50" />
+            </TransformGroup>
+          </TransformGroup>
+          <TransformGroup name="pack06" translation="0.14 1.42 -0.063" nodeId="70">
+            <Shape name="packMeshPrint" shapeId="24" nodeId="128" castsShadows="false" receiveShadows="false" decalLayer="1" materialIds="6" clipDistance="15" />
+            <TransformGroup name="packMesh" lodDistance="0 6" clipDistance="50" nodeId="129">
+              <Shape name="packMesh_lod0" shapeId="25" nodeId="130" castsShadows="true" receiveShadows="true" materialIds="2,7,8" clipDistance="50" />
+              <Shape name="packMesh_lod1" shapeId="26" nodeId="131" castsShadows="true" receiveShadows="true" materialIds="2,7,8" clipDistance="50" />
+            </TransformGroup>
+          </TransformGroup>
+          <TransformGroup name="pack07" translation="0.14 1.671 -0.063" nodeId="71">
+            <Shape name="packMeshPrint" shapeId="24" nodeId="133" castsShadows="false" receiveShadows="false" decalLayer="1" materialIds="6" clipDistance="15" />
+            <TransformGroup name="packMesh" lodDistance="0 6" clipDistance="50" nodeId="134">
+              <Shape name="packMesh_lod0" shapeId="25" nodeId="135" castsShadows="true" receiveShadows="true" materialIds="2,7,8" clipDistance="50" />
+              <Shape name="packMesh_lod1" shapeId="26" nodeId="136" castsShadows="true" receiveShadows="true" materialIds="2,7,8" clipDistance="50" />
+            </TransformGroup>
+          </TransformGroup>
+          <TransformGroup name="pack08" translation="0.14 1.922 -0.063" nodeId="72">
+            <Shape name="packMeshPrint" shapeId="24" nodeId="138" castsShadows="false" receiveShadows="false" decalLayer="1" materialIds="6" clipDistance="15" />
+            <TransformGroup name="packMesh" lodDistance="0 6" clipDistance="50" nodeId="139">
+              <Shape name="packMesh_lod0" shapeId="25" nodeId="140" castsShadows="true" receiveShadows="true" materialIds="2,7,8" clipDistance="50" />
+              <Shape name="packMesh_lod1" shapeId="26" nodeId="141" castsShadows="true" receiveShadows="true" materialIds="2,7,8" clipDistance="50" />
+            </TransformGroup>
+          </TransformGroup>
+          <Shape name="packCables01_01" shapeId="15" nodeId="73" castsShadows="true" receiveShadows="true" materialIds="2" clipDistance="30" />
+          <Shape name="packCables01_02" shapeId="16" nodeId="74" castsShadows="true" receiveShadows="true" materialIds="2" clipDistance="30" />
+          <Shape name="packCables02_03" shapeId="17" nodeId="75" castsShadows="true" receiveShadows="true" materialIds="2" clipDistance="30" />
+          <Shape name="packCables03_04" shapeId="18" nodeId="76" castsShadows="true" receiveShadows="true" materialIds="2" clipDistance="30" />
+          <Shape name="packCables04_05" shapeId="19" nodeId="77" castsShadows="true" receiveShadows="true" materialIds="2" clipDistance="30" />
+          <Shape name="packCables05_06" shapeId="20" nodeId="78" castsShadows="true" receiveShadows="true" materialIds="2" clipDistance="30" />
+          <Shape name="packCables06_07" shapeId="21" nodeId="79" castsShadows="true" receiveShadows="true" materialIds="2" clipDistance="30" />
+          <Shape name="packCables07_08" shapeId="22" nodeId="80" castsShadows="true" receiveShadows="true" materialIds="2" clipDistance="30" />
+          <Shape name="packCables08_08" shapeId="23" nodeId="81" castsShadows="true" receiveShadows="true" materialIds="2" clipDistance="30" />
+          <TransformGroup name="powerSwitch" translation="-0.547 0.604 0.4385" nodeId="87">
+            <Shape name="powerSwitchVisual" shapeId="28" nodeId="88" castsShadows="true" receiveShadows="true" materialIds="2" clipDistance="30" />
+          </TransformGroup>
+          <TransformGroup name="rackDoor" translation="0.639 1.17 0.638" nodeId="89">
+            <Shape name="rackDoorVisualPrint" shapeId="29" nodeId="90" castsShadows="false" receiveShadows="false" decalLayer="1" materialIds="4" />
+            <Shape name="rackDoorVisual" shapeId="30" nodeId="91" castsShadows="true" receiveShadows="true" materialIds="2" clipDistance="250" />
+          </TransformGroup>
+        </TransformGroup>
+        <TransformGroup name="farUnit" nodeId="144">
+          <Shape name="farShell" shapeId="6" nodeId="53" castsShadows="true" receiveShadows="true" materialIds="2,3" clipDistance="250" />
+          <Shape name="farShellPrint" shapeId="7" nodeId="54" castsShadows="false" receiveShadows="false" decalLayer="1" materialIds="4" clipDistance="250" />
+        </TransformGroup>
+        <Shape name="farBox" shapeId="5" nodeId="52" castsShadows="true" receiveShadows="true" materialIds="2" clipDistance="250" />
+      </TransformGroup>
+    </TransformGroup>
+  </Scene>
+</i3D>

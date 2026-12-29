@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="utf-8" standalone="no" ?>
+<!-- Charges 20 times as fast, 10 % of the power is lost. Model by Vlandarr (tools/make_chargers.py),
+     sound and light of the base game's charging station. Speed and loss are compared with storage/chargingStation.xml. See scripts/StorageChargingStation.lua -->
+<placeable type="storageChargingStation">
+    <storeData>
+        <name>$l10n_psa_ultraCharger_name</name>
+        <functions>
+            <function>$l10n_psa_ultraCharger_function</function>
+        </functions>
+        <image>store/chargerUltra.dds</image>
+        <price>25000</price>
+        <dailyUpkeep>40</dailyUpkeep>
+        <canBeSold>true</canBeSold>
+        <showInStore>true</showInStore>
+        <lifetime>1000</lifetime>
+        <rotation>0</rotation>
+        <brand>NONE</brand>
+        <species>PLACEABLE</species>
+        <category>placeableMisc</category>
+        <brush>
+            <type>placeable</type>
+            <category>psaPower</category>
+            <tab>psaPower</tab>
+        </brush>
+    </storeData>
+
+    <base>
+        <filename>models/chargerUltra.i3d</filename>
+        <canBeRenamed>true</canBeRenamed>
+        <boughtWithFarmland>false</boughtWithFarmland>
+    </base>
+
+    <placement useRandomYRotation="false" useManualYRotation="true">
+        <testAreas>
+            <testArea startNode="testArea" endNode="testAreaEnd"/>
+        </testAreas>
+        <sounds>
+            <place template="smallImp"/>
+        </sounds>
+    </placement>
+    <clearAreas>
+        <clearArea startNode="clearArea" widthNode="clearAreaWidth" heightNode="clearAreaHeight"/>
+    </clearAreas>
+    <leveling requireLeveling="true" maxSmoothDistance="3" maxSlope="75" maxEdgeAngle="30">
+        <levelAreas>
+            <levelArea startNode="levelArea" widthNode="levelAreaWidth" heightNode="levelAreaHeight" groundType="asphalt"/>
+        </levelAreas>
+    </leveling>
+    <indoorAreas/>
+    <tipOcclusionUpdateAreas>
+        <tipOcclusionUpdateArea startNode="tipOcclusionArea" endNode="tipOcclusionAreaEnd"/>
+    </tipOcclusionUpdateAreas>
+    <ai>
+        <updateAreas>
+            <updateArea startNode="tipOcclusionArea" endNode="tipOcclusionAreaEnd"/>
+        </updateAreas>
+    </ai>
+
+    <hotspots>
+        <hotspot type="ELECTRICITY" linkNode="hotspotNode" teleportNode="teleportNode"/>
+    </hotspots>
+
+    <chargingStation>
+        <chargeIndicator node="readyLight" light="chargeLight" blinkSpeed="1.5"/>
+        <sounds>
+            <fill template="electricChargingStation" innerRadius="3" outerRadius="30" volumeScale="1" pitchScale="0.85"/>
+        </sounds>
+    </chargingStation>
+    <buyingStation node="chargeTrigger" supportsExtension="false">
+        <loadTrigger triggerNode="chargeTrigger" fillTypes="ELECTRICCHARGE" fillLitersPerSecond="0.3" useTimeScale="true" autoStart="true" infiniteCapacity="true" startFillText="$l10n_action_startCharging" stopFillText="$l10n_action_stopCharging"/>
+        <fillType name="electricCharge" priceScale="1"/>
+    </buyingStation>
+    <storageChargingStation kWhPerLiter="1.11111"/>
+
+    <i3dMappings>
+        <i3dMapping id="clearArea" node="0>0"/>
+        <i3dMapping id="clearAreaWidth" node="0>0|0"/>
+        <i3dMapping id="clearAreaHeight" node="0>0|1"/>
+        <i3dMapping id="levelArea" node="0>1"/>
+        <i3dMapping id="levelAreaWidth" node="0>1|0"/>
+        <i3dMapping id="levelAreaHeight" node="0>1|1"/>
+        <i3dMapping id="testArea" node="0>2"/>
+        <i3dMapping id="testAreaEnd" node="0>2|0"/>
+        <i3dMapping id="tipOcclusionArea" node="0>3"/>
+        <i3dMapping id="tipOcclusionAreaEnd" node="0>3|0"/>
+        <i3dMapping id="chargeTrigger" node="0>4|0"/>
+        <i3dMapping id="chargeLight" node="0>4|1"/>
+        <i3dMapping id="hotspotNode" node="0>4|3"/>
+        <i3dMapping id="teleportNode" node="0>4|4"/>
+        <i3dMapping id="readyLight" node="0>5|1"/>
+    </i3dMappings>
+</placeable>

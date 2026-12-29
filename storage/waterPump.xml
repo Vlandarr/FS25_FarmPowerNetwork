@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="utf-8" standalone="no" ?>
+<!-- Well with an electric pump and its pressure tank. Model by Vlandarr (tools/make_water_pump.py), its origin is the axis of the tank on
+     the ground. Fills tankers like the game's water tower, but for power: 10 kWh for 1,000 litres. See scripts/WaterPump.lua -->
+<placeable type="waterPump">
+    <storeData>
+        <name>$l10n_psa_pump_name</name>
+        <functions>
+            <function>$l10n_psa_pump_function</function>
+        </functions>
+        <image>store/waterPump.dds</image>
+        <price>25000</price>
+        <dailyUpkeep>5</dailyUpkeep>
+        <canBeSold>true</canBeSold>
+        <showInStore>true</showInStore>
+        <lifetime>1000</lifetime>
+        <rotation>0</rotation>
+        <brand>NONE</brand>
+        <species>PLACEABLE</species>
+        <category>placeableMisc</category>
+        <brush>
+            <type>placeable</type>
+            <category>psaPower</category>
+            <tab>psaPower</tab>
+        </brush>
+    </storeData>
+
+    <base>
+        <filename>models/waterPump.i3d</filename>
+        <canBeRenamed>true</canBeRenamed>
+        <boughtWithFarmland>false</boughtWithFarmland>
+    </base>
+
+    <placement useRandomYRotation="false" useManualYRotation="true">
+        <testAreas>
+            <testArea startNode="testArea" endNode="testAreaEnd"/>
+        </testAreas>
+        <sounds>
+            <place template="smallImp"/>
+        </sounds>
+    </placement>
+    <clearAreas>
+        <clearArea startNode="clearArea" widthNode="clearAreaWidth" heightNode="clearAreaHeight"/>
+    </clearAreas>
+    <leveling requireLeveling="true" maxSmoothDistance="3" maxSlope="75" maxEdgeAngle="30">
+        <levelAreas>
+            <levelArea startNode="levelArea" widthNode="levelAreaWidth" heightNode="levelAreaHeight" groundType="gravel"/>
+        </levelAreas>
+    </leveling>
+    <indoorAreas/>
+    <tipOcclusionUpdateAreas>
+        <tipOcclusionUpdateArea startNode="tipOcclusionArea" endNode="tipOcclusionAreaEnd"/>
+    </tipOcclusionUpdateAreas>
+    <ai>
+        <updateAreas>
+            <updateArea startNode="tipOcclusionArea" endNode="tipOcclusionAreaEnd"/>
+        </updateAreas>
+    </ai>
+
+    <triggerMarkers>
+        <triggerMarker node="loadingMarker" filename="$data/shared/assets/marker/markerIconWater.i3d" adjustToGround="true"/>
+    </triggerMarkers>
+    <hotspots>
+        <hotspot type="LOADING" linkNode="fillTrigger" teleportNode="teleportNode"/>
+    </hotspots>
+
+    <buyingStation node="fillTrigger" supportsExtension="false">
+        <loadTrigger triggerNode="fillTrigger" aiNode="aiNode" fillTypes="WATER" fillLitersPerSecond="800" autoStart="true" infiniteCapacity="true">
+            <sounds>
+                <loading template="electricChargingStation" linkNode="soundNode" innerRadius="3" outerRadius="25" volumeScale="1" pitchScale="0.7"/>
+            </sounds>
+        </loadTrigger>
+        <fillType name="water" priceScale="1"/>
+    </buyingStation>
+    <storageChargingStation fillType="WATER" kWhPerLiter="0.01" storageText="$l10n_psa_pump_storage" gridText="$l10n_psa_pump_grid"/>
+    <waterPump handwheel="handwheel" needle="needle" restPressure="41" flowPressure="27"/>
+
+    <i3dMappings>
+        <i3dMapping id="clearArea" node="0>0"/>
+        <i3dMapping id="clearAreaWidth" node="0>0|0"/>
+        <i3dMapping id="clearAreaHeight" node="0>0|1"/>
+        <i3dMapping id="levelArea" node="0>1"/>
+        <i3dMapping id="levelAreaWidth" node="0>1|0"/>
+        <i3dMapping id="levelAreaHeight" node="0>1|1"/>
+        <i3dMapping id="testArea" node="0>2"/>
+        <i3dMapping id="testAreaEnd" node="0>2|0"/>
+        <i3dMapping id="tipOcclusionArea" node="0>3"/>
+        <i3dMapping id="tipOcclusionAreaEnd" node="0>3|0"/>
+        <i3dMapping id="fillTrigger" node="0>4|0"/>
+        <i3dMapping id="aiNode" node="0>4|1"/>
+        <i3dMapping id="loadingMarker" node="0>4|2"/>
+        <i3dMapping id="teleportNode" node="0>4|3"/>
+        <i3dMapping id="soundNode" node="0>4|4"/>
+        <i3dMapping id="handwheel" node="0>5|0|1|0|0"/>
+        <i3dMapping id="needle" node="0>5|0|2"/>
+    </i3dMappings>
+</placeable>

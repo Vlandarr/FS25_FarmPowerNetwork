@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!-- One 15 kWh pack on its own: what comes off a pallet or out of the 90 kWh cabinet.
+     It is carried like an ADS canister. Not in the shop, packs are bought on pallets. -->
+<vehicle type="portableBatteryPack">
+    <storeData>
+        <name>$l10n_psa_packSmall_name</name>
+        <functions>
+            <function>$l10n_psa_packSmall_function</function>
+        </functions>
+        <image>store/batteryPackSmall.dds</image>
+        <price>500</price>
+        <allowLeasing>false</allowLeasing>
+        <canBeSold>true</canBeSold>
+        <showInStore>false</showInStore>
+        <lifetime>240</lifetime>
+        <dailyUpkeep>0</dailyUpkeep>
+        <rotation>0</rotation>
+        <brand>NONE</brand>
+        <category>psaPower</category>
+        <financeCategory>OTHER</financeCategory>
+        <shopHeight>0.2</shopHeight>
+    </storeData>
+
+    <base>
+        <typeDesc>$l10n_psa_packSmall_name</typeDesc>
+        <filename>models/packSmall.i3d</filename>
+        <size width="0.54" length="0.64" height="0.18"/>
+        <input allowed="false"/>
+        <supportsPickUp>false</supportsPickUp>
+        <canBeReset>true</canBeReset>
+        <components>
+            <component centerOfMass="0 0.09 0" solverIterationCount="10" mass="110"/>
+        </components>
+    </base>
+
+    <batteryPackHolder kind="loose" packKind="BP15" numSlots="1">
+        <slot node="visual"/>
+    </batteryPackHolder>
+
+    <tensionBeltObject>
+        <meshNodes>
+            <meshNode node="beltPackage"/>
+        </meshNodes>
+    </tensionBeltObject>
+
+    <i3dMappings>
+        <i3dMapping id="visual" node="0&gt;1"/>
+        <i3dMapping id="beltPackage" node="0&gt;0"/>
+    </i3dMappings>
+</vehicle>

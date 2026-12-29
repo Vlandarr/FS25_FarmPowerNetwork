@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!-- The inverter for cabinets and skids, packed on its pallet. Swapped for the placeable by scripts/StorageDelivery.lua.
+     The price has to be the same in the placeable. -->
+<vehicle type="portableInverterTransport">
+    <storeData>
+        <name>$l10n_psa_inverterLarge_name</name>
+        <functions>
+            <function>$l10n_psa_inverterLarge_function</function>
+            <function>$l10n_psa_inverter_link</function>
+        </functions>
+        <image>store/inverterLargeTransport.dds</image>
+        <price>12000</price>
+        <allowLeasing>false</allowLeasing>
+        <canBeSold>true</canBeSold>
+        <showInStore>true</showInStore>
+        <lifetime>240</lifetime>
+        <dailyUpkeep>0</dailyUpkeep>
+        <rotation>0</rotation>
+        <brand>NONE</brand>
+        <category>psaPower</category>
+        <financeCategory>OTHER</financeCategory>
+        <shopHeight>1.02</shopHeight>
+    </storeData>
+
+    <base>
+        <typeDesc>$l10n_psa_inverterLarge_name</typeDesc>
+        <filename>models/inverterLargeTransport.i3d</filename>
+        <size width="1.2" length="0.8" height="1.02"/>
+        <input allowed="false"/>
+        <supportsPickUp>false</supportsPickUp>
+        <canBeReset>true</canBeReset>
+        <components>
+            <component centerOfMass="0 0.45 0" solverIterationCount="10" mass="140"/>
+        </components>
+    </base>
+
+    <storageDelivery mountPoint="mountPoint" placeable="storage/inverterLargeGround.xml"/>
+
+    <dynamicMount triggerNode="dynamicMountTrigger" triggerForceAcceleration="4" additionalMountDistance="1.02" jointTransY="0.131" jointLimitToRotY="true"/>
+    <tensionBeltObject>
+        <meshNodes>
+            <meshNode node="beltPackage"/>
+            <meshNode node="beltDeck"/>
+        </meshNodes>
+    </tensionBeltObject>
+
+    <i3dMappings>
+        <i3dMapping id="mountPoint" node="0&gt;5"/>
+        <i3dMapping id="dynamicMountTrigger" node="0&gt;2"/>
+        <i3dMapping id="beltPackage" node="0&gt;0"/>
+        <i3dMapping id="beltDeck" node="0&gt;8"/>
+    </i3dMappings>
+</vehicle>

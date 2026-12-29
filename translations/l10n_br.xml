@@ -1,0 +1,307 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<l10n>
+    <texts>
+        <text name="psa_pack_name" text="Módulo de bateria 50 kWh"/>
+        <text name="psa_pack_function" text="Um módulo de 50 kWh para um armário ou contêiner de baterias. Mantém a carga e o desgaste aonde quer que vá."/>
+        <text name="psa_packPallet_name" text="Módulos de bateria 50 kWh (palete)"/>
+        <text name="psa_packPallet_function" text="De um a três módulos de 50 kWh, entregues sem carga. Retire-os do palete um por um e coloque-os em um espaço vazio de um armário ou contêiner de baterias."/>
+        <text name="psa_packSmall_name" text="Módulo de bateria 15 kWh"/>
+        <text name="psa_packSmall_function" text="Um módulo de 15 kWh para o armário de baterias de 90 kWh. Mantém a carga e o desgaste aonde quer que vá."/>
+        <text name="psa_packSmallPallet_name" text="Módulos de bateria 15 kWh (palete)"/>
+        <text name="psa_packSmallPallet_function" text="De um a três módulos de 15 kWh, entregues sem carga. Retire-os do palete um por um e coloque-os em um espaço vazio de um armário de baterias de 90 kWh. Não servem nas unidades maiores."/>
+        <text name="psa_cabinet_name" text="Armário de baterias 400 kWh"/>
+        <text name="psa_cabinet_function" text="Armazena eletricidade do vento, do sol, da Heizo-ePower e do Used Oil Generator: 8 módulos de 50 kWh, entregues sem carga. Leve-o até o local com garfos e instale-o a pé. Com um inversor, alimenta equipamentos ADS e estações de recarga elétrica. Uma vez por ano é preciso limpar o filtro de ar (tamanho S), verificar os 30 l de refrigerante e balancear as baterias."/>
+        <text name="psa_cabinetSmall_name" text="Armário de baterias 90 kWh"/>
+        <text name="psa_cabinetSmall_function" text="O pequeno, para começar. Armazena eletricidade do vento, do sol, da Heizo-ePower e do Used Oil Generator: 6 módulos de 15 kWh, entregues sem carga. Leve-o até o local com garfos e instale-o a pé. O inversor híbrido de 12 kW é suficiente para ele. Uma vez por ano é preciso limpar o filtro de ar (tamanho S), verificar os 10 l de refrigerante e balancear as baterias."/>
+        <text name="psa_skid_name" text="Contêiner de baterias 2 MWh"/>
+        <text name="psa_skid_function" text="Armazena eletricidade do vento, do sol, da Heizo-ePower e do Used Oil Generator: 40 módulos de 50 kWh, entregues sem carga. Leve-o até o local e instale-o a pé. Com um inversor, alimenta equipamentos ADS e estações de recarga elétrica. O vento e o sol só o carregam por um inversor de 350 kW. Uma vez por ano é preciso limpar o filtro de ar (tamanho M), verificar os 150 l de refrigerante e balancear as baterias."/>
+        <text name="psa_config_amount" text="Quantidade"/>
+        <text name="psa_amount_1" text="1 módulo"/>
+        <text name="psa_amount_2" text="2 módulos"/>
+        <text name="psa_amount_3" text="3 módulos"/>
+        <text name="psa_info_packs" text="Módulos de bateria"/>
+        <text name="psa_info_stored" text="Armazenado"/>
+        <text name="psa_info_capacity" text="Capacidade atual / nova"/>
+        <text name="psa_info_replace" text="Módulos a substituir"/>
+        <text name="psa_info_weakest" text="Módulo que limita os outros"/>
+        <text name="psa_info_weakestDoor" text="DC %02d, nº %d de baixo para cima (%.0f %%)"/>
+        <text name="psa_info_weakestPack" text="Nº %d de baixo para cima (%.0f %%)"/>
+        <text name="psa_advice_good" text="Bom"/>
+        <text name="psa_advice_plan" text="Planejar substituição"/>
+        <text name="psa_advice_replace" text="Substituir"/>
+        <text name="psa_advice_worn" text="Desgastado"/>
+        <text name="psa_screen_discharged" text="Descarregado %s"/>
+        <text name="psa_screen_off" text="Desligado"/>
+        <text name="psa_screen_coolantLow" text="Refrigerante baixo"/>
+        <text name="psa_screen_noCoolant" text="Sem refrigerante"/>
+        <text name="psa_screen_coolantOld" text="Refrigerante velho"/>
+        <text name="psa_screen_filterClogged" text="Filtro entupido"/>
+        <text name="psa_screen_filterMissing" text="Filtro de ar ausente"/>
+        <text name="psa_screen_unbalanced" text="Modulos desbalanceados"/>
+        <text name="psa_info_health" text="Saúde das baterias"/>
+        <text name="psa_info_generators" text="Vento e sol, última hora"/>
+        <text name="psa_care_filter" text="Filtro de ar"/>
+        <text name="psa_care_coolant" text="Refrigerante"/>
+        <text name="psa_care_balancing" text="Balanceamento"/>
+        <text name="psa_care_fine" text="em ordem"/>
+        <text name="psa_care_due" text="a fazer"/>
+        <text name="psa_care_overdue" text="em atraso"/>
+        <text name="psa_care_attention" text="Requer atenção"/>
+        <text name="psa_care_wearHigher" text="Desgaste maior"/>
+        <text name="psa_care_coolantLow" text="Refrigerante baixo"/>
+        <text name="psa_care_noCoolant" text="Sem refrigerante"/>
+        <text name="psa_care_coolantOld" text="Refrigerante velho"/>
+        <text name="psa_care_filterClogged" text="Filtro entupido"/>
+        <text name="psa_care_filterMissing" text="Filtro de ar ausente"/>
+        <text name="psa_care_unbalanced" text="Módulos desbalanceados"/>
+        <text name="psa_care_switchOff" text="Desligue a unidade primeiro"/>
+        <text name="psa_care_level" text="Refrigerante: %.1f de %.0f l"/>
+        <text name="psa_care_filterTake" text="Retirar filtro de ar (%.0f %% entupido)"/>
+        <text name="psa_care_filterInsert" text="Colocar filtro de ar"/>
+        <text name="psa_care_filterSize" text="Precisa de um filtro de ar tamanho %s"/>
+        <text name="psa_care_balance" text="Balancear módulos de bateria"/>
+        <text name="psa_care_balanceRunning" text="Balanceando, fique aqui"/>
+        <text name="psa_care_balanceNone" text="Módulos balanceados"/>
+        <text name="psa_care_service" text="Manutenção completa: %s"/>
+        <text name="psa_care_show" text="Mostrar estado"/>
+        <text name="psa_care_serviceNone" text="Nada a fazer"/>
+        <text name="psa_care_serviceTitle" text="Manutenção da oficina"/>
+        <text name="psa_care_exactFilter" text="Filtro de ar: %.0f %% entupido"/>
+        <text name="psa_care_exactCoolant" text="Refrigerante: %.1f de %.0f l"/>
+        <text name="psa_care_exactBalance" text="Balanceado há %.0f ciclos completos"/>
+        <text name="psa_care_exactWear" text="Desgaste extra das baterias: %.0f %%"/>
+        <text name="psa_care_jobFilter" text="Filtro de ar novo: %s"/>
+        <text name="psa_care_jobTopUp" text="Completar refrigerante: %s"/>
+        <text name="psa_care_jobChange" text="Trocar refrigerante: %s"/>
+        <text name="psa_care_jobBalance" text="Balancear módulos: %s"/>
+        <text name="psa_care_total" text="Total: %s"/>
+        <text name="psa_care_noMoney" text="Dinheiro insuficiente."/>
+        <text name="psa_switch_on" text="Ligar"/>
+        <text name="psa_switch_off" text="Desligar"/>
+        <text name="psa_set_gridMode" text="Alterar recarga pela rede: %s"/>
+        <text name="psa_set_gridLimit" text="Alterar limite de recarga pela rede: %d %%"/>
+        <text name="psa_set_sourceLimit" text="Alterar limite de sol, vento e produções: %d %%"/>
+        <text name="psa_set_reserve" text="Alterar reserva: %d %%"/>
+        <text name="psa_grid_off" text="desligada"/>
+        <text name="psa_grid_night" text="à noite"/>
+        <text name="psa_grid_always" text="a qualquer hora"/>
+        <text name="psa_info_switch" text="Chave geral"/>
+        <text name="psa_info_off" text="Desligada"/>
+        <text name="psa_info_grid" text="Recarrega pela rede"/>
+        <text name="psa_info_sourceLimit" text="Limite de sol, vento e produções"/>
+        <text name="psa_info_reserve" text="Reserva"/>
+        <text name="psa_production_store" text="Carregar primeiro as baterias"/>
+        <text name="psa_production_sell" text="Vender energia diretamente"/>
+        <text name="psa_set_sellOff" text="Vender energia armazenada: não"/>
+        <text name="psa_set_sell" text="Vender energia armazenada acima de %d %%"/>
+        <text name="psa_info_sell" text="Venda"/>
+        <text name="psa_info_sellAbove" text="Acima de %d %%"/>
+        <text name="psa_info_sellNoInverter" text="Acima de %d %%, precisa de um inversor de 350 kW"/>
+        <text name="psa_power_title" text="Eletricidade"/>
+        <text name="psa_power_noInverter" text="Desperdiçada: sem inversor ao alcance"/>
+        <text name="psa_power_noStorage" text="Desperdiçada: sem baterias aqui, a venda exige um inversor de 350 kW ao alcance"/>
+        <text name="psa_power_tooLarge" text="Desperdiçada: as baterias aqui são grandes demais para carregar, isso exige um inversor de 350 kW"/>
+        <text name="psa_power_stored" text="Carrega as baterias"/>
+        <text name="psa_power_storedSold" text="Carrega as baterias, o resto é vendido"/>
+        <text name="psa_power_storedLost" text="Carrega as baterias, o resto é desperdiçado sem um inversor de 350 kW ao alcance"/>
+        <text name="psa_power_sold" text="Vendida"/>
+        <text name="psa_waste_noInverter" text="%s: há energia sendo desperdiçada. Ela precisa de um inversor ao alcance para ser armazenada e de um inversor de 350 kW para ser vendida."/>
+        <text name="psa_waste_noSale" text="%s: parte da energia é desperdiçada. O que não é armazenado só pode ser vendido com um inversor de 350 kW ao alcance."/>
+        <text name="psa_place_noInverter" text="Sem inversor ao alcance: a energia será desperdiçada"/>
+        <text name="psa_station_name" text="Estação de recarga elétrica"/>
+        <text name="psa_station_function" text="Farm Power Network (ADS): recarrega veículos elétricos com a energia das baterias, sem custo, quando a estação e as baterias têm cada um um inversor ao alcance. Sem energia armazenada, usa a rede se houver um EM-100 ou EM-150 a até 100 m, com cobrança pelo ADS."/>
+        <text name="psa_fastCharger_name" text="Carregador rápido 270 kW"/>
+        <text name="psa_fastCharger_function" text="Farm Power Network (ADS): recarrega veículos elétricos 5 vezes mais rápido que a estação de recarga elétrica, mas 5 % da energia se perde. Usa a energia armazenada sem custo quando o carregador e as baterias têm cada um um inversor ao alcance. Sem energia armazenada, usa a rede se houver um EM-100 ou EM-150 a até 100 m, com cobrança pelo ADS."/>
+        <text name="psa_ultraCharger_name" text="Carregador ultrarrápido 1080 kW"/>
+        <text name="psa_ultraCharger_function" text="Farm Power Network (ADS): recarrega veículos elétricos 20 vezes mais rápido que a estação de recarga elétrica, mas 10 % da energia se perde. Usa a energia armazenada sem custo quando o carregador e as baterias têm cada um um inversor ao alcance. Sem energia armazenada, usa a rede se houver um EM-100 ou EM-150 a até 100 m, com cobrança pelo ADS."/>
+        <text name="psa_station_noPower" text="Sem energia: nada armazenado e nenhum EM-100 ou EM-150 a até %d m"/>
+        <text name="psa_station_storage" text="Recarregando das baterias (grátis)"/>
+        <text name="psa_station_grid" text="Recarregando da rede (cobrado pelo ADS)"/>
+        <text name="psa_info_network" text="Todas as baterias nestes inversores"/>
+        <text name="psa_category" text="Eletricidade"/>
+        <text name="psa_wheel_title" text="Ajustes de energia"/>
+        <text name="psa_wheel_close" text="Fechar"/>
+        <text name="psa_wheel_hint" text="Clique: próximo, clique direito: anterior"/>
+        <text name="psa_dismantle_ask" text="Desmontar e embalar?"/>
+        <text name="psa_door_open" text="Abrir a porta"/>
+        <text name="psa_door_close" text="Fechar a porta"/>
+        <text name="psa_pack_insert" text="Colocar módulo de bateria"/>
+        <text name="psa_pack_insertAction" text="Colocar módulo de bateria"/>
+        <text name="psa_pack_wrongKind" text="Não serve: esta unidade usa módulos de %d kWh"/>
+        <text name="psa_pack_take" text="Retirar módulo de bateria (%.0f kWh, saúde %.0f %%)"/>
+        <text name="psa_pack_takeWeakest" text="Retirar módulo de bateria (%.0f kWh, saúde %.0f %%, limita os outros)"/>
+        <text name="psa_shopFull" text="Não há espaço livre na loja"/>
+        <text name="psa_inventory_contents" text="%d de %d módulos, %.0f kWh, saúde %.0f %%"/>
+        <text name="psa_reset_loses" text="O óleo no tanque e a energia armazenada serão perdidos."/>
+        <text name="psa_inventory_plant" text="Geração de energia"/>
+        <text name="psa_inventory_purpose" text="Armazenar energia"/>
+        <text name="psa_delivery_install" text="Instalar"/>
+        <text name="psa_delivery_confirm" text="Instalar aqui"/>
+        <text name="psa_delivery_cancel" text="Cancelar instalação"/>
+        <text name="psa_delivery_noRoom" text="Não cabe aqui"/>
+        <text name="psa_delivery_needsWrench" text="Pegue a chave de impacto para instalar"/>
+        <text name="psa_delivery_blocked" text="Não pode ser instalado aqui"/>
+        <text name="psa_delivery_otherFarm" text="Isto pertence a outra fazenda"/>
+        <text name="psa_delivery_notYourLand" text="Este terreno precisa ser seu"/>
+        <text name="psa_delivery_notFlat" text="O chão não é plano aqui"/>
+        <text name="psa_delivery_snap" text="Passos de 15°"/>
+        <text name="psa_snap_turnOn" text="Encaixe de ângulo: ligar"/>
+        <text name="psa_snap_turnOff" text="Encaixe de ângulo: desligar"/>
+        <text name="input_PSA_ROTATE" text="Girar bateria"/>
+        <text name="input_PSA_ROTATE_1" text="Girar bateria à esquerda"/>
+        <text name="input_PSA_ROTATE_2" text="Girar bateria à direita"/>
+        <text name="input_PSA_SNAP" text="Encaixar ângulo da bateria"/>
+        <text name="psa_station_noInverter" text="Sem energia: nenhum inversor ao alcance e nenhum EM-100 ou EM-150 a até %d m"/>
+        <text name="psa_info_inverter" text="Inversor"/>
+        <text name="psa_info_noInverter" text="Nenhum ao alcance, só armazena"/>
+        <text name="psa_inverter_name" text="Inversor string 100 kW"/>
+        <text name="psa_inverter_function" text="Conecta armários e contêineres de baterias: os equipamentos ADS e as estações de recarga elétrica usam a energia armazenada, e as turbinas eólicas, os painéis solares e as produções carregam as baterias, quando tudo está a até 100 m do inversor. Não pode carregar contêineres de baterias. Não pode vender: a energia que não cabe mais nas baterias se perde. Entregue em um palete. Leve-o até uma construção com garfos e pendure-o em uma parede a pé."/>
+        <text name="psa_inverter_range" text="Alcance"/>
+        <text name="psa_inverter_link" text="Inversores ao alcance uns dos outros funcionam como uma só rede. Ao alcance dele, as estufas recebem água se houver uma bomba de água na rede, 20 kWh por 1.000 litros, e com o uso ampliado de energia (configurações do jogo) as produções pagam 90 % dos custos de funcionamento com energia armazenada. De mãos vazias, você pode mostrar o alcance dele como um anel no chão. Inversores interligados transmitem a energia armazenada sem perdas. Ela também chega de outras redes da fazenda, a qualquer distância: enviada pela rede pública, com 20 % perdidos no caminho. Para as estufas, a rede pública ajuda quando falta energia armazenada e há um EM-100 ou EM-150 a até 100 m da bomba, com cobrança pelo ADS."/>
+        <text name="psa_inverter_storage" text="Baterias na rede dele"/>
+        <text name="psa_inverter_others" text="De outras redes"/>
+        <text name="psa_inverter_none" text="Nenhuma"/>
+        <text name="psa_info_smallInverter" text="Fornece energia, grande demais para carregar aqui"/>
+        <text name="psa_inverter_tooLarge" text="Grandes demais para carregar"/>
+        <text name="psa_inverterLarge_name" text="Inversor string 350 kW"/>
+        <text name="psa_inverterLarge_function" text="Conecta armários e contêineres de baterias: os equipamentos ADS e as estações de recarga elétrica usam a energia armazenada, e as turbinas eólicas, os painéis solares e as produções carregam as baterias, quando tudo está a até 150 m do inversor. Também vende a energia deles. Entregue em um palete. Leve-o até o local com garfos e monte-o no chão a pé."/>
+        <text name="psa_hybrid_name" text="Inversor híbrido 12 kW"/>
+        <text name="psa_hybrid_function" text="Inversor para o armário de baterias de 90 kWh, não pode vender. Também fornece energia de baterias maiores, mas não pode carregá-las. O alcance dele é de 50 m. Entregue em um palete, para parede ou com suporte. Instale-o a pé."/>
+        <text name="psa_config_mounting" text="Montagem"/>
+        <text name="psa_mounting_wall" text="Na parede"/>
+        <text name="psa_mounting_stand" text="Com suporte"/>
+        <text name="psa_box_water" text="Água das estufas"/>
+        <text name="psa_box_hasPump" text="Pronto"/>
+        <text name="psa_box_noPower" text="Sem energia"/>
+        <text name="psa_box_grid" text="Da rede"/>
+        <text name="psa_menu_title" text="Farm Power Network"/>
+        <text name="psa_menu_enhanced" text="Uso ampliado de energia"/>
+        <text name="psa_menu_enhancedHelp" text="%.0f %% dos custos de funcionamento das produções ao alcance de um inversor são pagos com energia armazenada em vez de dinheiro. O que as baterias não cobrem continua sendo pago em dinheiro."/>
+        <text name="psa_menu_ring" text="Mostrar alcance dos inversores"/>
+        <text name="psa_menu_ringHelp" text="Por quanto tempo o anel ao redor de um inversor fica visível quando você mostra o alcance dele de mãos vazias. Você também pode ocultá-lo antes no inversor. Só você vê o anel."/>
+        <text name="psa_menu_minutes" text="%d minutos"/>
+        <text name="psa_ring_show" text="Mostrar alcance (%.0f m)"/>
+        <text name="psa_ring_hide" text="Ocultar alcance"/>
+        <text name="psa_heizo_function" text="Produz 168 kWh de carga elétrica por hora em meses de um dia, e o mesmo por mês em meses mais longos, a partir de cavacos de madeira ou palha, com valor cerca de 10 % maior que o da venda do combustível. Com os dois ativos, produz metade de cada um. Defina a eletricidade para distribuir no menu de produção para carregar armários e contêineres de baterias em qualquer lugar do mapa. Despeje material solto ou solte fardos de palha na grelha da parte de trás."/>
+        <text name="psa_usedOil_line" text="Óleo usado"/>
+        <text name="psa_monitor_name" text="Monitor elétrico EM-150"/>
+        <text name="psa_monitor_function" text="Mostra na tela a eletricidade da sua fazenda: quanta está armazenada, entra, sai e é vendida neste momento, e os totais de hoje, de ontem e deste mês. Conta todo o armazenamento, onde quer que esteja pendurado. Entregue em uma caixa que pode ser carregada à mão. Pendure-o em uma parede a pé. Atrás da porta, MENU passa ao próximo período e RESET volta a hoje. Também liga à rede as estações de recarga e bombas de água a até 100 m, como um EM-100. As estufas a até 100 m dele também recebem água dessa bomba."/>
+        <text name="psa_pump_name" text="Bomba d'água elétrica VPT 750"/>
+        <text name="psa_pump_function" text="Farm Power Network (ADS): um poço que enche tanques com água, 800 litros por segundo, em troca de eletricidade em vez de dinheiro: 10 kWh por 1.000 litros. Usa a energia armazenada sem custo quando o poço e as baterias têm cada um um inversor ao alcance. Sem energia armazenada, usa a rede se houver um EM-100 ou EM-150 a até 100 m, com cobrança pelo ADS. Uma vez por hora também dá água às estufas na rede de um inversor perto dele, ou a até 100 m do mesmo EM-100 ou EM-150."/>
+        <text name="psa_pump_storage" text="Bombeando com energia armazenada (grátis)"/>
+        <text name="psa_pump_grid" text="Bombeando com energia da rede (cobrado pelo ADS)"/>
+        <text name="psa_usedOil_function" text="Produz 95 kWh de carga elétrica a partir de 8 litros de óleo usado, em uma hora em meses de um dia e o mesmo por mês em meses mais longos. O tanque comporta 946 litros e é abastecido à mão: com a pistola do carrinho distribuidor de óleo, com um galão, com a bomba manual LP-200 a partir de um tambor ao lado do bocal, ou direto de uma bandeja de drenagem, de uma bandeja móvel ou da mangueira de resíduos de um caminhão de serviço. Não aceita refrigerante usado nem fluidos misturados. Defina a eletricidade para distribuir no menu de produção para carregar armários e contêineres de baterias em qualquer lugar do mapa."/>
+        <text name="psa_usedOil_install" text="Chega da loja em uma única peça: leve-o até o local com garfos ou em um reboque e instale-o a pé. Só funciona depois de instalado. Vazio pesa 850 kg, com o tanque cheio cerca de 1,7 t."/>
+        <text name="psa_color_graphite" text="Grafite"/>
+        <text name="psa_color_navy" text="Azul-marinho"/>
+        <text name="psa_color_olive" text="Verde-oliva"/>
+        <text name="psa_usedOil_level" text="Tanque de óleo usado: %.0f de %.0f l"/>
+        <text name="psa_usedOil_pump" text="Bombear do tambor"/>
+        <text name="psa_usedOil_stop" text="Parar de bombear"/>
+        <text name="psa_delivery_noWall" text="Mire em uma parede ao alcance"/>
+<!-- VARIO V2 off
+        <text name="psa_info_operation" text="No reboque"/>
+        <text name="psa_operation_on" text="Fornecendo energia"/>
+        <text name="psa_operation_driving" text="Em movimento, só armazena"/>
+        <text name="psa_skid_vario" text="Também pode ficar travado em um Fliegl Vario V2 e funciona ali enquanto estiver parado."/>
+VARIO V2 end -->
+        <!-- Farm Power Network shop -->
+        <text name="psa_shop_overview" text="Visão geral"/>
+        <text name="psa_shop_inverters" text="Inversores"/>
+        <text name="psa_shop_productions" text="Produções"/>
+        <text name="psa_shop_today" text="Hoje"/>
+        <text name="psa_shop_yesterday" text="Ontem"/>
+        <text name="psa_shop_month" text="Este mês"/>
+        <text name="psa_shop_last" text="Última hora completa"/>
+        <text name="psa_shop_stored" text="Armazenado agora"/>
+        <text name="psa_shop_capacity" text="Capacidade  %s"/>
+        <text name="psa_shop_bought" text="Da rede  %s"/>
+        <text name="psa_shop_soldDirect" text="Vendas diretas  %s"/>
+        <text name="psa_shop_charged" text="Carregado"/>
+        <text name="psa_shop_used" text="Consumido"/>
+        <text name="psa_shop_sold" text="Vendido"/>
+        <text name="psa_shop_where" text="Para onde vai a energia"/>
+        <text name="psa_shop_destination" text="Destino"/>
+        <text name="psa_shop_share" text="Parcela"/>
+        <text name="psa_shop_energy" text="Energia usada"/>
+        <text name="psa_shop_charger" text="Estações de recarga"/>
+        <text name="psa_shop_ads" text="Equipamentos ADS"/>
+        <text name="psa_shop_pump" text="Bomba de água"/>
+        <text name="psa_shop_irrigation" text="Irrigação das estufas"/>
+        <text name="psa_shop_transmission" text="Perdas na transmissão"/>
+        <text name="psa_shop_empty" text="Nenhum registro neste período"/>
+        <text name="psa_shop_totalUse" text="Uso total das baterias   %s"/>
+        <text name="psa_shop_ofTotal" text="%s do uso das baterias"/>
+        <text name="psa_shop_partial" text="Os totais anteriores incluem energia registrada antes da medição detalhada."/>
+        <text name="psa_shop_useNote" text="Inclui perdas de recarga e de transmissão. Energia usada diretamente da rede não é contada."/>
+        <text name="psa_shop_net" text="Saldo das baterias   %s"/>
+        <text name="psa_shop_batteries" text="Baterias agora"/>
+        <text name="psa_shop_reserve" text="Reserva %s"/>
+        <text name="psa_shop_onMap" text="No mapa"/>
+        <text name="psa_shop_incoming" text="Energia recebida"/>
+        <text name="psa_shop_source" text="Fonte"/>
+        <text name="psa_shop_type" text="Tipo"/>
+        <text name="psa_shop_network" text="Rede"/>
+        <text name="psa_shop_made" text="Gerada"/>
+        <text name="psa_shop_direct" text="Venda direta"/>
+        <text name="psa_shop_lost" text="Não usada"/>
+        <text name="psa_shop_distribution" text="Energia desta fonte"/>
+        <text name="psa_shop_solar" text="Solar"/>
+        <text name="psa_shop_wind" text="Eólica"/>
+        <text name="psa_shop_plant" text="Geração de energia"/>
+        <text name="psa_shop_grid" text="Rede elétrica ADS"/>
+        <text name="psa_shop_purchase" text="Compra da rede"/>
+        <text name="psa_shop_farm" text="Toda a fazenda"/>
+        <text name="psa_shop_genTotal" text="Gerada  %s      Armazenada da própria geração  %s      Compras da rede  %s      Não usada  %s"/>
+        <text name="psa_shop_sales" text="Vendas diretas  %s      Vendas das baterias  %s"/>
+        <text name="psa_shop_power" text="Potência"/>
+        <text name="psa_shop_networks" text="Redes  %d"/>
+        <text name="psa_shop_members" text="Rede %s     Inversores %d     Baterias %d"/>
+        <text name="psa_shop_arriving" text="De outras redes  %s     Baterias %d"/>
+        <text name="psa_shop_saleYes" text="Pode vender o excedente"/>
+        <text name="psa_shop_saleNo" text="Nenhum inversor de venda nesta rede"/>
+        <text name="psa_shop_usable" text="Disponível agora  %s     Reserva definida  %s"/>
+        <text name="psa_shop_max" text="Maior inversor  %d kW"/>
+        <text name="psa_shop_excluded" text="Baterias grandes demais para carregar  %d"/>
+        <text name="psa_shop_legend" text="Laranja  12 kW / 50 m       Verde  100 kW / 100 m       Azul  350 kW / 150 m"/>
+        <text name="psa_shop_map" text="Mapa da fazenda"/>
+        <text name="psa_shop_ranges" text="Alcances"/>
+        <text name="psa_shop_links" text="Ligações"/>
+        <text name="psa_shop_fit" text="Mostrar tudo"/>
+        <text name="psa_shop_focus" text="Centralizar"/>
+        <text name="psa_shop_expand" text="Ampliar"/>
+        <text name="psa_shop_collapse" text="Reduzir"/>
+        <text name="psa_shop_noInverters" text="Nenhum inversor instalado"/>
+        <text name="psa_shop_site" text="Instalação"/>
+        <text name="psa_shop_product" text="Receitas ativas"/>
+        <text name="psa_shop_status" text="Estado da energia"/>
+        <text name="psa_shop_draw" text="Consumo atual"/>
+        <text name="psa_shop_speed" text="Velocidade de produção"/>
+        <text name="psa_shop_normal" text="Normal"/>
+        <text name="psa_shop_boost" text="Boost"/>
+        <text name="psa_shop_generator" text="Gerador de energia"/>
+        <text name="psa_shop_off" text="Uso ampliado de energia desligado"/>
+        <text name="psa_shop_range" text="Fora do alcance do inversor"/>
+        <text name="psa_shop_idle" text="Parada"/>
+        <text name="psa_shop_inputs" text="Faltam ingredientes"/>
+        <text name="psa_shop_outputs" text="Estoque de saída cheio"/>
+        <text name="psa_shop_low" text="Energia insuficiente acima da reserva"/>
+        <text name="psa_shop_switchedOff" text="Bateria desligada"/>
+        <text name="psa_shop_noBattery" text="Nenhuma bateria conectada"/>
+        <text name="psa_shop_noBilling" text="Cobrança de energia indisponível"/>
+        <text name="psa_shop_paused" text="Boost aguardando energia"/>
+        <text name="psa_shop_ready" text="Usando energia armazenada"/>
+        <text name="psa_shop_active" text="Boost ativo"/>
+        <text name="psa_shop_prodTotal" text="Instalações  %d      Com Boost  %d      Uso das baterias  %s"/>
+        <text name="psa_shop_siteUse" text="Agora  %s      Período  %s"/>
+        <text name="psa_shop_estimate" text="Demanda estimada em operação"/>
+        <text name="psa_shop_blocked" text="Instalações que geram eletricidade não podem usar o Boost."/>
+        <text name="psa_shop_enableHint" text="O host ou um administrador pode ativar o uso ampliado de energia para todas as fazendas."/>
+        <text name="psa_shop_permission" text="Gerenciar produções exige permissão da fazenda."/>
+        <text name="psa_shop_boostHint" text="O Boost acelera as receitas ativas em %.0f %% com %.0f× o consumo normal de energia por hora. Com pouca energia ele pausa e volta quando as baterias recarregam."/>
+        <text name="psa_shop_turnOn" text="Ativar o uso ampliado de energia para todas as fazendas? As produções compatíveis usarão energia armazenada para cobrir os custos de funcionamento."/>
+        <text name="psa_shop_turnOff" text="Desativar o uso ampliado de energia para todas as fazendas e voltar as produções com Boost para Normal?"/>
+        <text name="psa_shop_waiting" text="Lendo os medidores da fazenda…"/>
+        <text name="psa_shop_join" text="Entre em uma fazenda para ver a rede elétrica dela."/>
+    </texts>
+</l10n>

@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!-- The used oil generator as it is bought in the store: the same model, moved with forks or on a trailer. Swapped for the
+     placeable by scripts/StorageDelivery.lua. Its weight is the empty one, the oil in the tank is added (scripts/PlantTransport.lua).
+     The price has to be the same in both files. -->
+<vehicle type="portablePlantTransport">
+    <storeData>
+        <name>Used Oil Generator</name>
+        <functions>
+            <function>$l10n_psa_usedOil_function</function>
+            <function>$l10n_psa_usedOil_install</function>
+        </functions>
+        <image>store/usedOilGenerator.dds</image>
+        <price>30000</price>
+        <allowLeasing>false</allowLeasing>
+        <canBeSold>true</canBeSold>
+        <showInStore>true</showInStore>
+        <lifetime>1000</lifetime>
+        <dailyUpkeep>0</dailyUpkeep>
+        <rotation>0</rotation>
+        <brand>NONE</brand>
+        <category>psaPower</category>
+        <financeCategory>OTHER</financeCategory>
+        <shopHeight>3.33</shopHeight>
+    </storeData>
+
+    <base>
+        <typeDesc>$l10n_psa_usedOil_line</typeDesc>
+        <filename>models/usedOilGeneratorTransport.i3d</filename>
+        <size width="3.08" length="0.92" height="3.33"/>
+        <input allowed="false"/>
+        <supportsPickUp>false</supportsPickUp>
+        <canBeReset>true</canBeReset>
+        <components>
+            <component centerOfMass="0 0.9 0" solverIterationCount="10" mass="850"/>
+        </components>
+    </base>
+
+    <baseColorConfigurations title="$l10n_configuration_baseColor">
+        <baseColorConfiguration name="$l10n_psa_color_graphite" color="0.0725 0.0886 0.1128" saveId="GRAPHITE" isDefault="true"/>
+        <baseColorConfiguration name="$l10n_psa_color_navy" color="0.017 0.043 0.119" saveId="NAVY"/>
+        <baseColorConfiguration name="$l10n_psa_color_olive" color="0.073 0.084 0.030" saveId="OLIVE"/>
+        <baseColorConfiguration name="$l10n_ui_colorBlueDark" color="0.070 0.135 0.200" saveId="SLATE_BLUE"/>
+        <baseColorConfiguration name="$l10n_ui_colorRedCrimson" color="0.178 0.059 0.061" saveId="OXBLOOD"/>
+        <baseColorConfiguration name="$l10n_ui_colorBeige" color="0.290 0.236 0.172" saveId="WARM_SAND"/>
+        <baseColorConfiguration name="$l10n_ui_colorBlack" color="0.024 0.027 0.032" saveId="BLACK"/>
+        <baseColorConfiguration name="$l10n_ui_colorSilver" color="0.360 0.390 0.420" saveId="SILVER"/>
+        <baseColorConfiguration name="$l10n_ui_colorTurquoise" color="0.026 0.165 0.157" saveId="PETROL"/>
+        <baseColorConfiguration name="$l10n_ui_colorNatureGreen" color="0.123 0.178 0.101" saveId="MOSS"/>
+        <baseColorConfiguration name="$l10n_ui_colorOrange" color="0.315 0.137 0.084" saveId="COPPER"/>
+        <baseColorConfiguration name="$l10n_ui_colorPurple" color="0.168 0.098 0.172" saveId="PLUM"/>
+        <baseColorConfiguration name="$l10n_ui_colorGold" color="0.360 0.237 0.066" saveId="OCHRE"/>
+        <baseColorConfiguration name="$l10n_ui_colorWhite" color="0.590 0.553 0.470" saveId="IVORY"/>
+        <material materialSlotName="psaPaint" materialTemplateUseColorOnly="true"/>
+    </baseColorConfigurations>
+
+    <plantTransport fillType="ADS_USED_OIL" capacity="946"/>
+    <storageDelivery mountPoint="mountPoint" placeable="productions/usedOilGenerator.xml"/>
+
+    <dynamicMount triggerNode="dynamicMountTrigger" triggerForceAcceleration="4" additionalMountDistance="3.33" jointTransY="0.145" jointLimitToRotY="true"/>
+    <tensionBeltObject>
+        <meshNodes>
+            <meshNode node="beltPackage"/>
+        </meshNodes>
+    </tensionBeltObject>
+
+    <i3dMappings>
+        <i3dMapping id="mountPoint" node="0&gt;13"/>
+        <i3dMapping id="dynamicMountTrigger" node="0&gt;10"/>
+        <i3dMapping id="beltPackage" node="0&gt;0"/>
+    </i3dMappings>
+</vehicle>
